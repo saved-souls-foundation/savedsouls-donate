@@ -7,6 +7,7 @@ import { getDbPosts } from "@/lib/blog-db";
 import { ADOPT_LANDING_LOCALES, ADOPT_LANDING_SLUGS } from "@/lib/adopt-landing";
 import { NEWS_LANGS, WORLD_NEWS } from "@/data/world-news";
 import { newsLanguages, newsUrl } from "@/lib/news";
+import { THEME_SLUGS, themeLanguages, themeUrl } from "@/lib/themes";
 import { POSTER_PARTNERS } from "@/lib/partners";
 
 const BASE_URL = "https://www.savedsouls-foundation.org";
@@ -202,6 +203,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   for (const item of WORLD_NEWS) {
     for (const lang of NEWS_LANGS) {
       entries.push({ url: newsUrl(item.id, lang), lastModified: item.published, priority: 0.7, alternates: { languages: newsLanguages(item.id) } });
+    }
+  }
+
+  for (const slug of THEME_SLUGS) {
+    for (const lang of NEWS_LANGS) {
+      entries.push({ url: themeUrl(slug, lang), changeFrequency: "monthly", priority: 0.8, alternates: { languages: themeLanguages(slug) } });
     }
   }
 

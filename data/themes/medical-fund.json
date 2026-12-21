@@ -1,0 +1,140 @@
+{
+  "nl": {
+    "metaTitle": "Help mee: bloedtesten en medische zorg voor honden | Saved Souls",
+    "metaDescription": "Doneer voor bloedtesten, medicijnen, operaties en dierenartsapparatuur voor geredde honden en katten in Khon Kaen, Thailand.",
+    "title": "Help mee met medische zorg voor onze dieren",
+    "lead": "Een bloedtest laat zien wat je aan de buitenkant niet ziet. Met jouw gift help je mee aan testen, medicijnen, operaties en betere apparatuur voor honden en katten in onze opvang in Thailand.",
+    "alts": ["Magere pup met een verband ligt op een doek bij de dierenarts", "Dierenarts maakt een echo van een hond", "Vrolijke hond met een groen verband om zijn achterpoot"],
+    "photoNote": "",
+    "sections": [
+      { "h": "Waarom is medische hulp zo hard nodig?", "p": ["Geld voor medische zorg is wat we het meest missen. Elke dag krijgen we vragen om zwaargewonde honden en katten te helpen.", "Zonder geld moet een dier soms dagen of weken op een operatie wachten. Dat kan het verschil maken tussen herstellen en niet meer beter worden."] },
+      { "h": "Wat laat een bloedtest zien?", "p": ["Een ziek dier kan niet vertellen wat er mis is. Met een beetje bloed kan een dierenarts gerichter zoeken:"], "list": [["Bloedbeeld", "laat zien of er bloedarmoede is, of te weinig bloedplaatjes."], ["Test op bloedparasieten en tekenziekten", "zoekt naar infecties zoals ehrlichia en babesia."], ["Hartwormtest", "spoort hartworm op, een ziekte die muggen overbrengen."], ["Lever- en nierwaarden", "helpen om te zien hoe de organen werken, bijvoorbeeld voor een operatie."], ["Rabiës-antistoffentest", "is voor de meeste honden en katten uit Thailand verplicht om naar de EU te reizen."]] },
+      { "h": "Tekenziekten komen hier veel voor", "p": ["In Khon Kaen onderzochten wetenschappers bloed van 126 honden die bij een dierenarts kwamen. Bijna een op de drie had de bacterie Ehrlichia canis, die door teken wordt overgebracht.", "Besmette honden hadden vaker te weinig rode bloedcellen en bloedplaatjes. De ziekte wordt met bloedonderzoek vastgesteld en meestal met antibiotica behandeld. Hoe eerder je het weet, hoe beter."] },
+      { "h": "Wat doet onze dierenarts?", "p": ["Onze dierenarts helpt met onder meer sterilisaties, amputaties en de behandeling van bloedparasieten en leverziekten.", "Voor moeilijke operaties gaan we naar het dierenziekenhuis van de universiteit van Khon Kaen of naar een andere kliniek."] },
+      { "h": "Welke apparatuur helpt een dierenkliniek?", "p": ["Onze kliniek is klein en de apparatuur is beperkt. Dit zijn voorbeelden van apparaten waarmee een dierenarts sneller en beter kan helpen. Wat we als eerste kopen, hangt af van wat onze dierenarts nodig heeft."], "list": [["Bloedanalyseapparaat", "geeft uitslag in de eigen kliniek."], ["Microscoop", "maakt parasieten en afwijkende cellen zichtbaar."], ["Echoapparaat", "laat organen zien zonder operatie."], ["Röntgenapparaat", "toont botbreuken na een aanrijding."], ["Bewaking tijdens narcose", "houdt hartslag en zuurstof in de gaten."]] },
+      { "h": "Wat kost het?", "p": ["Aan medische spullen en medicijnen geven we ongeveer 15.000 baht per maand uit. Grote operaties en nieuwe apparatuur komen daar vaak nog bij.", "We verzamelen ook geld voor de verbouwing van onze kliniek. Daarvoor is € 10.000 nodig."] },
+      { "h": "Zo kun je helpen", "p": ["Elk bedrag helpt. Wil je dat je gift naar medische zorg gaat? Zet er dan 'medische zorg' bij als dat kan, of mail ons op info@savedsouls-foundation.org."], "list": [["Geef eenmalig of elke maand", "via onze donatiepagina."], ["Start een inzamelactie", "op je werk, school of sportclub."], ["Heb je apparatuur over?", "Ben je dierenarts of leverancier? Mail ons eerst. Dan kijken we samen of we het kunnen gebruiken en hoe het hier komt."]] }
+    ],
+    "faq": [
+      { "q": "Waar gaat mijn gift naartoe?", "a": "Je helpt mee aan testen, medicijnen, behandelingen en spullen voor de kliniek. Op onze pagina met het financieel overzicht zie je waar we geld aan uitgeven." },
+      { "q": "Kan ik oude dierenartsapparatuur doneren?", "a": "Misschien. Mail ons eerst met het merk, het type en een foto. Verzenden naar Thailand kan duur zijn en er gelden invoerregels, dus stuur niets zonder overleg." },
+      { "q": "Kan ik de medische zorg van één dier betalen?", "a": "Je kunt een dier sponsoren met een vast bedrag per maand. Daarmee help je mee aan voer, medische zorg en aandacht." },
+      { "q": "Welke bloedtest heeft een hond nodig om naar Europa te reizen?", "a": "Een test op antistoffen tegen rabiës. Het bloed wordt minstens 30 dagen na de vaccinatie afgenomen. Daarna moet de hond nog 90 dagen wachten voordat hij naar de EU mag." }
+    ]
+  },
+  "en": {
+    "metaTitle": "Donate for blood tests and vet care for rescue dogs | Saved Souls",
+    "metaDescription": "Help fund blood tests, medicine, surgery and veterinary equipment for rescued dogs and cats in Khon Kaen, Thailand.",
+    "title": "Help fund medical care for our animals",
+    "lead": "A blood test shows what you cannot see from the outside. Your gift helps pay for tests, medicine, surgery and better equipment for the dogs and cats at our shelter in Thailand.",
+    "alts": ["Thin puppy with a bandage lying on a cloth at the vet", "Vet doing an ultrasound scan on a dog", "Happy dog with a green bandage on its back leg"],
+    "photoNote": "",
+    "sections": [
+      { "h": "Why is medical help so urgent?", "p": ["Money for medical care is what we lack the most. Every day we get requests to help badly injured dogs and cats.", "Without funds, an animal sometimes has to wait days or weeks for surgery. That can decide whether it recovers or not."] },
+      { "h": "What does a blood test show?", "p": ["A sick animal cannot tell you what is wrong. A little blood helps a vet search in the right place:"], "list": [["Blood count", "shows anaemia or a low number of platelets."], ["Test for blood parasites and tick-borne disease", "looks for infections such as ehrlichia and babesia."], ["Heartworm test", "finds heartworm, a disease spread by mosquitoes."], ["Liver and kidney values", "help to see how the organs are working, for example before surgery."], ["Rabies antibody test", "is required for most dogs and cats from Thailand that travel to the EU."]] },
+      { "h": "Tick-borne disease is common here", "p": ["In Khon Kaen, scientists tested blood from 126 dogs that visited a vet. Almost one in three carried Ehrlichia canis, a bacterium spread by ticks.", "Infected dogs more often had low red blood cells and platelets. The disease is found with blood tests and usually treated with antibiotics. The sooner you know, the better."] },
+      { "h": "What does our vet do?", "p": ["Our vet's work includes sterilisations, amputations and treating blood parasites and liver disease.", "For difficult surgery we go to the Khon Kaen University Animal Hospital or another clinic."] },
+      { "h": "Which equipment helps an animal clinic?", "p": ["Our clinic is small and the equipment is limited. These are examples of devices that help a vet work faster and better. What we buy first depends on what our vet needs."], "list": [["Blood analyser", "gives results in the clinic itself."], ["Microscope", "makes parasites and abnormal cells visible."], ["Ultrasound scanner", "shows organs without surgery."], ["X-ray machine", "shows broken bones after a road accident."], ["Anaesthesia monitor", "keeps track of heart rate and oxygen."]] },
+      { "h": "What does it cost?", "p": ["We spend around 15,000 baht a month on medical supplies and medicine. Major surgery and new equipment often come on top of that.", "We are also raising money to renovate our clinic. For that we need €10,000."] },
+      { "h": "How you can help", "p": ["Every amount helps. Would you like your gift to go to medical care? Add 'medical care' where a message is possible, or email us at info@savedsouls-foundation.org."], "list": [["Give once or every month", "through our donation page."], ["Start a fundraiser", "at work, at school or with your sports club."], ["Do you have equipment to spare?", "Are you a vet or supplier? Email us first. Together we will see if we can use it and how to get it here."]] }
+    ],
+    "faq": [
+      { "q": "Where does my gift go?", "a": "You help pay for tests, medicine, treatment and clinic supplies. Our financial overview page shows what we spend money on." },
+      { "q": "Can I donate used veterinary equipment?", "a": "Maybe. Email us first with the brand, model and a photo. Shipping to Thailand can be expensive and import rules apply, so please do not send anything before we have talked." },
+      { "q": "Can I pay for one animal's medical care?", "a": "You can sponsor an animal with a fixed amount each month. That helps with food, medical care and attention." },
+      { "q": "Which blood test does a dog need to travel to Europe?", "a": "A rabies antibody test. The blood is taken at least 30 days after vaccination. After that the dog has to wait another 90 days before it can enter the EU." }
+    ]
+  },
+  "de": {
+    "metaTitle": "Spenden für Bluttests und Tierarztkosten | Saved Souls",
+    "metaDescription": "Helfen Sie mit Bluttests, Medikamenten, Operationen und Tierarztgeräten für gerettete Hunde und Katzen in Khon Kaen, Thailand.",
+    "title": "Helfen Sie bei der medizinischen Versorgung unserer Tiere",
+    "lead": "Ein Bluttest zeigt, was man von außen nicht sieht. Mit Ihrer Spende helfen Sie bei Tests, Medikamenten, Operationen und besseren Geräten für die Hunde und Katzen in unserem Tierheim in Thailand.",
+    "alts": ["Magerer Welpe mit Verband liegt beim Tierarzt auf einem Tuch", "Tierärztin macht einen Ultraschall bei einem Hund", "Fröhlicher Hund mit grünem Verband am Hinterbein"],
+    "photoNote": "",
+    "sections": [
+      { "h": "Warum ist medizinische Hilfe so dringend?", "p": ["Geld für die medizinische Versorgung fehlt uns am meisten. Jeden Tag werden wir gebeten, schwer verletzten Hunden und Katzen zu helfen.", "Ohne Geld muss ein Tier manchmal Tage oder Wochen auf eine Operation warten. Das kann darüber entscheiden, ob es wieder gesund wird."] },
+      { "h": "Was zeigt ein Bluttest?", "p": ["Ein krankes Tier kann nicht sagen, was ihm fehlt. Mit etwas Blut kann ein Tierarzt gezielter suchen:"], "list": [["Blutbild", "zeigt Blutarmut oder zu wenige Blutplättchen."], ["Test auf Blutparasiten und Zeckenkrankheiten", "sucht nach Infektionen wie Ehrlichien und Babesien."], ["Herzwurmtest", "findet Herzwürmer, die durch Mücken übertragen werden."], ["Leber- und Nierenwerte", "zeigen, wie die Organe arbeiten, zum Beispiel vor einer Operation."], ["Tollwut-Antikörpertest", "ist für die meisten Hunde und Katzen aus Thailand Pflicht, wenn sie in die EU reisen."]] },
+      { "h": "Zeckenkrankheiten sind hier häufig", "p": ["In Khon Kaen untersuchten Forscher das Blut von 126 Hunden, die beim Tierarzt waren. Fast jeder dritte trug Ehrlichia canis in sich, ein Bakterium, das Zecken übertragen.", "Infizierte Hunde hatten häufiger zu wenige rote Blutkörperchen und Blutplättchen. Die Krankheit wird mit Bluttests erkannt und meist mit Antibiotika behandelt. Je früher man es weiß, desto besser."] },
+      { "h": "Was macht unser Tierarzt?", "p": ["Zu den Aufgaben unseres Tierarztes gehören Kastrationen, Amputationen und die Behandlung von Blutparasiten und Leberkrankheiten.", "Für schwierige Operationen fahren wir in die Tierklinik der Universität Khon Kaen oder in eine andere Praxis."] },
+      { "h": "Welche Geräte helfen einer Tierklinik?", "p": ["Unsere Klinik ist klein und die Ausstattung begrenzt. Das sind Beispiele für Geräte, mit denen ein Tierarzt schneller und besser helfen kann. Was wir zuerst kaufen, hängt davon ab, was unser Tierarzt braucht."], "list": [["Blutanalysegerät", "liefert Ergebnisse direkt in der Klinik."], ["Mikroskop", "macht Parasiten und auffällige Zellen sichtbar."], ["Ultraschallgerät", "zeigt Organe ohne Operation."], ["Röntgengerät", "zeigt Knochenbrüche nach einem Unfall."], ["Narkoseüberwachung", "behält Herzschlag und Sauerstoff im Blick."]] },
+      { "h": "Was kostet das?", "p": ["Für medizinisches Material und Medikamente geben wir etwa 15.000 Baht im Monat aus. Große Operationen und neue Geräte kommen oft noch dazu.", "Wir sammeln auch für die Renovierung unserer Klinik. Dafür brauchen wir 10.000 €."] },
+      { "h": "So können Sie helfen", "p": ["Jeder Betrag hilft. Soll Ihre Spende in die medizinische Versorgung gehen? Schreiben Sie „medizinische Versorgung“ dazu, wenn eine Nachricht möglich ist, oder mailen Sie an info@savedsouls-foundation.org."], "list": [["Spenden Sie einmalig oder monatlich", "über unsere Spendenseite."], ["Starten Sie eine Sammelaktion", "bei der Arbeit, in der Schule oder im Verein."], ["Haben Sie Geräte übrig?", "Sind Sie Tierarzt oder Händler? Schreiben Sie uns zuerst. Dann klären wir gemeinsam, ob wir sie nutzen können und wie sie zu uns kommen."]] }
+    ],
+    "faq": [
+      { "q": "Wofür wird meine Spende verwendet?", "a": "Sie helfen bei Tests, Medikamenten, Behandlungen und Material für die Klinik. In unserer Finanzübersicht sehen Sie, wofür wir Geld ausgeben." },
+      { "q": "Kann ich gebrauchte Tierarztgeräte spenden?", "a": "Vielleicht. Schreiben Sie uns zuerst mit Marke, Modell und Foto. Der Versand nach Thailand kann teuer sein und es gelten Einfuhrregeln. Schicken Sie bitte nichts ohne Absprache." },
+      { "q": "Kann ich die Behandlung eines einzelnen Tieres bezahlen?", "a": "Sie können mit einem festen Betrag im Monat Pate eines Tieres werden. Das hilft bei Futter, medizinischer Versorgung und Zuwendung." },
+      { "q": "Welchen Bluttest braucht ein Hund für die Reise nach Europa?", "a": "Einen Test auf Tollwut-Antikörper. Das Blut wird frühestens 30 Tage nach der Impfung abgenommen. Danach muss der Hund noch 90 Tage warten, bevor er in die EU darf." }
+    ]
+  },
+  "fr": {
+    "metaTitle": "Don pour analyses de sang et soins vétérinaires | Saved Souls",
+    "metaDescription": "Aidez à financer analyses de sang, médicaments, opérations et matériel vétérinaire pour les chiens et chats sauvés à Khon Kaen, en Thaïlande.",
+    "title": "Aidez-nous à soigner nos animaux",
+    "lead": "Une analyse de sang montre ce qui ne se voit pas de l'extérieur. Votre don aide à payer des analyses, des médicaments, des opérations et un meilleur matériel pour les chiens et chats de notre refuge en Thaïlande.",
+    "alts": ["Chiot maigre avec un bandage, couché sur un tissu chez le vétérinaire", "Vétérinaire faisant une échographie à un chien", "Chien joyeux avec un bandage vert à la patte arrière"],
+    "photoNote": "",
+    "sections": [
+      { "h": "Pourquoi l'aide médicale est-elle si urgente ?", "p": ["L'argent pour les soins est ce qui nous manque le plus. Chaque jour, on nous demande d'aider des chiens et des chats gravement blessés.", "Sans argent, un animal attend parfois des jours ou des semaines avant d'être opéré. Cela peut décider de sa guérison."] },
+      { "h": "Que montre une analyse de sang ?", "p": ["Un animal malade ne peut pas dire ce qu'il a. Un peu de sang aide le vétérinaire à chercher au bon endroit :"], "list": [["Numération sanguine", "montre une anémie ou un manque de plaquettes."], ["Test des parasites du sang et des maladies à tiques", "recherche des infections comme l'ehrlichiose et la babésiose."], ["Test du ver du cœur", "détecte cette maladie transmise par les moustiques."], ["Valeurs du foie et des reins", "aident à voir comment fonctionnent les organes, par exemple avant une opération."], ["Test des anticorps contre la rage", "est obligatoire pour la plupart des chiens et chats de Thaïlande qui voyagent vers l'UE."]] },
+      { "h": "Les maladies à tiques sont fréquentes ici", "p": ["À Khon Kaen, des scientifiques ont analysé le sang de 126 chiens venus chez un vétérinaire. Près d'un sur trois portait Ehrlichia canis, une bactérie transmise par les tiques.", "Les chiens infectés manquaient plus souvent de globules rouges et de plaquettes. La maladie se détecte par analyse de sang et se soigne en général avec des antibiotiques. Plus on le sait tôt, mieux c'est."] },
+      { "h": "Que fait notre vétérinaire ?", "p": ["Notre vétérinaire réalise entre autres des stérilisations et des amputations, et traite les parasites du sang et les maladies du foie.", "Pour les opérations difficiles, nous allons à l'hôpital vétérinaire de l'université de Khon Kaen ou dans une autre clinique."] },
+      { "h": "Quel matériel aide une clinique vétérinaire ?", "p": ["Notre clinique est petite et le matériel limité. Voici des exemples d'appareils qui aident un vétérinaire à agir plus vite et mieux. Notre premier achat dépendra des besoins de notre vétérinaire."], "list": [["Analyseur de sang", "donne les résultats sur place."], ["Microscope", "rend visibles les parasites et les cellules anormales."], ["Échographe", "montre les organes sans opérer."], ["Appareil de radiographie", "montre les fractures après un accident."], ["Moniteur d'anesthésie", "surveille le rythme cardiaque et l'oxygène."]] },
+      { "h": "Combien cela coûte-t-il ?", "p": ["Nous dépensons environ 15 000 bahts par mois en fournitures médicales et médicaments. Les grosses opérations et le nouveau matériel s'y ajoutent souvent.", "Nous collectons aussi des fonds pour rénover notre clinique. Il nous faut 10 000 €."] },
+      { "h": "Comment aider", "p": ["Chaque montant compte. Vous voulez que votre don serve aux soins ? Indiquez « soins médicaux » si un message est possible, ou écrivez-nous à info@savedsouls-foundation.org."], "list": [["Donnez une fois ou chaque mois", "sur notre page de dons."], ["Lancez une collecte", "au travail, à l'école ou dans votre club."], ["Vous avez du matériel en trop ?", "Vous êtes vétérinaire ou fournisseur ? Écrivez-nous d'abord. Nous verrons ensemble s'il peut servir et comment l'acheminer."]] }
+    ],
+    "faq": [
+      { "q": "À quoi sert mon don ?", "a": "Vous aidez à payer des analyses, des médicaments, des traitements et du matériel pour la clinique. Notre page de bilan financier montre à quoi sert l'argent." },
+      { "q": "Puis-je donner du matériel vétérinaire d'occasion ?", "a": "Peut-être. Écrivez-nous d'abord avec la marque, le modèle et une photo. L'envoi en Thaïlande peut coûter cher et des règles d'importation s'appliquent. N'envoyez rien sans nous avoir parlé." },
+      { "q": "Puis-je payer les soins d'un seul animal ?", "a": "Vous pouvez parrainer un animal avec une somme fixe par mois. Cela aide pour la nourriture, les soins et l'attention." },
+      { "q": "Quelle analyse de sang faut-il pour qu'un chien vienne en Europe ?", "a": "Un test des anticorps contre la rage. Le sang est prélevé au moins 30 jours après le vaccin. Le chien doit ensuite attendre encore 90 jours avant d'entrer dans l'UE." }
+    ]
+  },
+  "es": {
+    "metaTitle": "Dona para análisis de sangre y veterinario | Saved Souls",
+    "metaDescription": "Ayuda a pagar análisis de sangre, medicinas, operaciones y equipo veterinario para perros y gatos rescatados en Khon Kaen, Tailandia.",
+    "title": "Ayúdanos a pagar la atención médica de nuestros animales",
+    "lead": "Un análisis de sangre muestra lo que no se ve por fuera. Con tu donativo ayudas a pagar pruebas, medicinas, operaciones y mejor equipo para los perros y gatos de nuestro refugio en Tailandia.",
+    "alts": ["Cachorro delgado con un vendaje tumbado sobre un paño en el veterinario", "Veterinaria haciendo una ecografía a un perro", "Perro alegre con un vendaje verde en la pata trasera"],
+    "photoNote": "",
+    "sections": [
+      { "h": "¿Por qué hace tanta falta la ayuda médica?", "p": ["El dinero para la atención médica es lo que más nos falta. Cada día nos piden ayuda para perros y gatos con heridas graves.", "Sin fondos, un animal a veces espera días o semanas para operarse. Eso puede decidir si se recupera o no."] },
+      { "h": "¿Qué muestra un análisis de sangre?", "p": ["Un animal enfermo no puede decir qué le pasa. Un poco de sangre ayuda al veterinario a buscar en el lugar correcto:"], "list": [["Hemograma", "muestra si hay anemia o pocas plaquetas."], ["Prueba de parásitos en sangre y enfermedades por garrapatas", "busca infecciones como la ehrlichiosis y la babesiosis."], ["Prueba del gusano del corazón", "detecta esta enfermedad que transmiten los mosquitos."], ["Valores del hígado y los riñones", "ayudan a ver cómo funcionan los órganos, por ejemplo antes de operar."], ["Prueba de anticuerpos contra la rabia", "es obligatoria para la mayoría de los perros y gatos de Tailandia que viajan a la UE."]] },
+      { "h": "Las enfermedades por garrapatas son frecuentes aquí", "p": ["En Khon Kaen, unos científicos analizaron la sangre de 126 perros que fueron al veterinario. Casi uno de cada tres tenía Ehrlichia canis, una bacteria que transmiten las garrapatas.", "Los perros infectados tenían con más frecuencia pocos glóbulos rojos y plaquetas. La enfermedad se detecta con análisis de sangre y suele tratarse con antibióticos. Cuanto antes se sepa, mejor."] },
+      { "h": "¿Qué hace nuestro veterinario?", "p": ["Nuestro veterinario hace, entre otras cosas, esterilizaciones y amputaciones, y trata parásitos en sangre y enfermedades del hígado.", "Para operaciones difíciles vamos al hospital veterinario de la Universidad de Khon Kaen o a otra clínica."] },
+      { "h": "¿Qué equipo ayuda a una clínica veterinaria?", "p": ["Nuestra clínica es pequeña y el equipo es limitado. Estos son ejemplos de aparatos que ayudan a un veterinario a trabajar mejor y más rápido. Lo primero que compremos dependerá de lo que necesite nuestro veterinario."], "list": [["Analizador de sangre", "da resultados en la propia clínica."], ["Microscopio", "permite ver parásitos y células anormales."], ["Ecógrafo", "muestra los órganos sin operar."], ["Aparato de rayos X", "muestra huesos rotos tras un atropello."], ["Monitor de anestesia", "controla el pulso y el oxígeno."]] },
+      { "h": "¿Cuánto cuesta?", "p": ["Gastamos unos 15.000 bahts al mes en material médico y medicinas. Las operaciones grandes y los aparatos nuevos suelen ir aparte.", "También recaudamos dinero para renovar nuestra clínica. Para eso necesitamos 10.000 €."] },
+      { "h": "Cómo puedes ayudar", "p": ["Cualquier cantidad ayuda. ¿Quieres que tu donativo vaya a la atención médica? Escribe «atención médica» si puedes añadir un mensaje, o envíanos un correo a info@savedsouls-foundation.org."], "list": [["Dona una vez o cada mes", "en nuestra página de donativos."], ["Organiza una colecta", "en el trabajo, el colegio o tu club."], ["¿Te sobra equipo?", "¿Eres veterinario o proveedor? Escríbenos primero. Veremos juntos si nos sirve y cómo traerlo."]] }
+    ],
+    "faq": [
+      { "q": "¿A qué se destina mi donativo?", "a": "Ayudas a pagar pruebas, medicinas, tratamientos y material para la clínica. En nuestra página de resumen financiero puedes ver en qué gastamos el dinero." },
+      { "q": "¿Puedo donar equipo veterinario usado?", "a": "Quizá. Escríbenos primero con la marca, el modelo y una foto. El envío a Tailandia puede ser caro y hay normas de importación, así que no mandes nada sin hablarlo antes." },
+      { "q": "¿Puedo pagar la atención médica de un solo animal?", "a": "Puedes apadrinar a un animal con una cantidad fija al mes. Así ayudas con la comida, la atención médica y el cariño." },
+      { "q": "¿Qué análisis de sangre necesita un perro para viajar a Europa?", "a": "Una prueba de anticuerpos contra la rabia. La sangre se toma al menos 30 días después de la vacuna. Después el perro debe esperar otros 90 días para entrar en la UE." }
+    ]
+  },
+  "th": {
+    "metaTitle": "ร่วมบริจาคค่าตรวจเลือดและรักษาสุนัขแมว | Saved Souls",
+    "metaDescription": "ร่วมบริจาคค่าตรวจเลือด ยา ผ่าตัด และเครื่องมือสัตวแพทย์ เพื่อสุนัขและแมวที่ได้รับการช่วยเหลือที่ขอนแก่น",
+    "title": "ช่วยค่ารักษาพยาบาลสัตว์ของเรา",
+    "lead": "การตรวจเลือดบอกสิ่งที่มองจากภายนอกไม่เห็น เงินบริจาคของคุณช่วยค่าตรวจ ค่ายา ค่าผ่าตัด และเครื่องมือที่ดีขึ้น เพื่อสุนัขและแมวในศูนย์พักพิงของเราที่ขอนแก่น",
+    "alts": ["ลูกสุนัขผอมพันผ้าพันแผลนอนบนผ้าที่คลินิก", "สัตวแพทย์กำลังอัลตราซาวด์สุนัข", "สุนัขยิ้มร่าเริงมีผ้าพันแผลสีเขียวที่ขาหลัง"],
+    "photoNote": "",
+    "sections": [
+      { "h": "ทำไมความช่วยเหลือด้านการรักษาจึงเร่งด่วน", "p": ["เงินค่ารักษาคือสิ่งที่เราขาดมากที่สุด ทุกวันมีคนขอให้เราช่วยสุนัขและแมวที่บาดเจ็บหนัก", "เมื่อไม่มีเงิน สัตว์บางตัวต้องรอผ่าตัดหลายวันหรือหลายสัปดาห์ ซึ่งอาจเป็นตัวตัดสินว่าจะหายหรือไม่"] },
+      { "h": "การตรวจเลือดบอกอะไรได้บ้าง", "p": ["สัตว์ป่วยบอกเราไม่ได้ว่าเป็นอะไร เลือดเพียงเล็กน้อยช่วยให้สัตวแพทย์หาสาเหตุได้ตรงจุด"], "list": [["ตรวจความสมบูรณ์ของเม็ดเลือด", "ดูภาวะโลหิตจางหรือเกล็ดเลือดต่ำ"], ["ตรวจพยาธิเม็ดเลือดและโรคจากเห็บ", "หาการติดเชื้อ เช่น เออร์ลิเชียและบาบีเซีย"], ["ตรวจพยาธิหนอนหัวใจ", "หาโรคที่มียุงเป็นพาหะ"], ["ตรวจค่าตับและไต", "ดูการทำงานของอวัยวะ เช่น ก่อนผ่าตัด"], ["ตรวจภูมิคุ้มกันโรคพิษสุนัขบ้า", "จำเป็นสำหรับสุนัขและแมวส่วนใหญ่จากไทยที่จะเดินทางไปสหภาพยุโรป"]] },
+      { "h": "โรคจากเห็บพบบ่อยที่นี่", "p": ["ที่ขอนแก่น นักวิทยาศาสตร์ตรวจเลือดสุนัข 126 ตัวที่มาพบสัตวแพทย์ พบว่าเกือบหนึ่งในสามติดเชื้อ Ehrlichia canis ซึ่งเป็นแบคทีเรียที่มีเห็บเป็นพาหะ", "สุนัขที่ติดเชื้อมักมีเม็ดเลือดแดงและเกล็ดเลือดต่ำ โรคนี้ตรวจพบได้จากเลือดและมักรักษาด้วยยาปฏิชีวนะ ยิ่งรู้เร็วยิ่งดี"] },
+      { "h": "สัตวแพทย์ของเราทำอะไรบ้าง", "p": ["งานของสัตวแพทย์มีทั้งทำหมัน ตัดขา และรักษาพยาธิเม็ดเลือดกับโรคตับ", "ถ้าเป็นการผ่าตัดที่ซับซ้อน เราจะพาไปโรงพยาบาลสัตว์ มหาวิทยาลัยขอนแก่น หรือคลินิกอื่น"] },
+      { "h": "เครื่องมือใดช่วยคลินิกสัตว์ได้", "p": ["คลินิกของเราเล็กและมีเครื่องมือจำกัด ต่อไปนี้เป็นตัวอย่างเครื่องมือที่ช่วยให้สัตวแพทย์ทำงานได้เร็วและดีขึ้น เราจะซื้ออะไรก่อนขึ้นอยู่กับความจำเป็นของสัตวแพทย์"], "list": [["เครื่องวิเคราะห์เลือด", "รู้ผลได้ในคลินิกเอง"], ["กล้องจุลทรรศน์", "ทำให้มองเห็นพยาธิและเซลล์ที่ผิดปกติ"], ["เครื่องอัลตราซาวด์", "ดูอวัยวะภายในโดยไม่ต้องผ่าตัด"], ["เครื่องเอกซเรย์", "ดูกระดูกหักหลังถูกรถชน"], ["เครื่องติดตามขณะวางยาสลบ", "ดูอัตราการเต้นของหัวใจและออกซิเจน"]] },
+      { "h": "มีค่าใช้จ่ายเท่าไร", "p": ["เราใช้เงินราว 15,000 บาทต่อเดือนสำหรับเวชภัณฑ์และยา การผ่าตัดใหญ่และเครื่องมือใหม่มักเป็นค่าใช้จ่ายเพิ่ม", "เรายังระดมทุนปรับปรุงคลินิกด้วย โดยต้องการ 10,000 ยูโร"] },
+      { "h": "คุณช่วยได้อย่างไร", "p": ["ทุกจำนวนมีค่า หากต้องการให้เงินใช้กับการรักษา โปรดเขียนว่า \"ค่ารักษา\" หากใส่ข้อความได้ หรืออีเมลถึง info@savedsouls-foundation.org"], "list": [["บริจาคครั้งเดียวหรือทุกเดือน", "ผ่านหน้าบริจาคของเรา"], ["จัดกิจกรรมระดมทุน", "ที่ทำงาน โรงเรียน หรือชมรมของคุณ"], ["มีเครื่องมือที่ไม่ได้ใช้ไหม", "หากคุณเป็นสัตวแพทย์หรือผู้จำหน่าย โปรดอีเมลหาเราก่อน เราจะดูด้วยกันว่าใช้ได้หรือไม่และจะส่งมาอย่างไร"]] }
+    ],
+    "faq": [
+      { "q": "เงินบริจาคของฉันนำไปใช้อะไร", "a": "ช่วยค่าตรวจ ค่ายา ค่ารักษา และของใช้ในคลินิก ดูรายจ่ายของเราได้ที่หน้าภาพรวมการเงิน" },
+      { "q": "บริจาคเครื่องมือสัตวแพทย์มือสองได้ไหม", "a": "อาจได้ โปรดอีเมลยี่ห้อ รุ่น และรูปถ่ายมาก่อน หากส่งจากต่างประเทศอาจมีค่าส่งสูงและมีกฎการนำเข้า กรุณาอย่าส่งก่อนพูดคุยกับเรา" },
+      { "q": "ช่วยค่ารักษาสัตว์ตัวใดตัวหนึ่งได้ไหม", "a": "คุณอุปถัมภ์สัตว์เป็นรายเดือนได้ เงินจะช่วยเรื่องอาหาร การรักษา และการดูแล" },
+      { "q": "สุนัขต้องตรวจเลือดอะไรก่อนไปยุโรป", "a": "ต้องตรวจภูมิคุ้มกันโรคพิษสุนัขบ้า โดยเจาะเลือดหลังฉีดวัคซีนอย่างน้อย 30 วัน จากนั้นต้องรออีก 90 วันจึงจะเข้าสหภาพยุโรปได้" }
+    ]
+  }
+}

@@ -79,6 +79,8 @@
   ],
   "volunteer": {
     "accommodation": "Free shared accommodation on-site",
+    "minimumAge": 20,
+    "minimumStay": "2 weeks",
     "privateOption": "Air-conditioned bungalows available at 550 THB/night",
     "tasks": [
       "Walking and socialising dogs",
@@ -107,6 +109,8 @@
     "adopt": "https://www.savedsouls-foundation.org/en/adopt",
     "sponsor": "https://www.savedsouls-foundation.org/en/sponsor",
     "volunteer": "https://www.savedsouls-foundation.org/en/volunteer",
+    "medicalFund": "https://www.savedsouls-foundation.org/en/medical-fund",
+    "assistanceDogsGuide": "https://www.savedsouls-foundation.org/en/assistance-dogs",
     "news": "https://www.savedsouls-foundation.org/en/blog"
   }
 }

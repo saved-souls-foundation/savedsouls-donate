@@ -40,7 +40,9 @@ Saved Souls Foundation is an animal sanctuary in Khon Kaen, Thailand. Since 2010
 - Contact: /contact
 - FAQ: /faq
 - Sponsor: /sponsor
-- Volunteer: /volunteer, /volunteer-signup
+- Volunteer: /volunteer (steps, visa, minimum age 20, minimum stay two weeks, helping from home), /volunteer-signup
+- Medical fund (nl, en, de, fr, es, th): /medical-fund (blood tests, vet care and veterinary equipment; donations via /donate)
+- Assistance dogs explained, with sources (nl, en, de, fr, es, th): /assistance-dogs. Saved Souls Foundation does not train or supply assistance dogs
 - School project: /school-project, /kids
 - Health guides: /health, /nutrition, /vaccinations, /heartworm, /first-aid, /general-health, /deworming, /flea-tick-parasite-guide, /vet-costs-comparison, /eye-ear-care, /microchipping, /sterilization
 - Pet care guides: /puppy-socialization, /dog-barking, /cat-indoor-outdoor, /dog-vomiting-diarrhea, /dog-and-cat-together, /dog-home-alone, /house-training, /walking-dog, /travel-with-pet, /moving-with-pet, /cat-hairball, /fireworks-pets, /pet-proof-house, /pet-and-children, /overheating, /pet-sitter, /pet-insurance, /pet-loss, /senior-pet, /toxic-plants, /pet-passport, /foster

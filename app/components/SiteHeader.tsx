@@ -28,6 +28,7 @@ import type { NavDropdownItem } from "./NavDropdown";
 import SiteSearch from "./SiteSearch";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { showSponsor } from "@/lib/features";
+import { themeLink } from "@/lib/theme-links";
 import { gtagReportConversion, resolveDonationNavigationUrl } from "@/lib/gtag";
 
 // Zorg dat LanguageSwitcher in de bundle blijft (voorkomt ReferenceError in client chunk)
@@ -132,10 +133,14 @@ export default function SiteHeader({ scrollToSection }: SiteHeaderProps) {
   }, []);
 
   const getInvolvedItems: NavDropdownItem[] = useMemo(() => {
+    const medical = themeLink("medical", locale);
+    const assistance = themeLink("assistance", locale);
     const all: NavDropdownItem[] = [
       { href: "/get-involved", label: t("getInvolved"), description: tNav("getInvolvedDesc"), icon: Home },
       { href: "/sponsor", label: t("sponsor"), description: tNav("sponsorDesc"), icon: Heart },
       { href: "/volunteer", label: t("volunteer"), description: tNav("volunteerDesc"), icon: Sun },
+      ...(medical ? [{ ...medical, icon: Heart }] : []),
+      ...(assistance ? [{ ...assistance, icon: Dog }] : []),
       { href: "/influencers", label: t("influencers"), description: tNav("influencerDesc"), icon: Megaphone, highlight: true },
       { href: "/dierenvriend-partner", label: t("dierenvriendPartner"), description: tNav("dierenvriendPartnerDesc"), icon: PawPrint },
       { href: "/gidsen", label: t("menuGidsenLabel"), description: tNav("guidesDesc"), icon: BookOpen, highlightYellow: true, badgeLabel: t("menuInformativeBadge") },
@@ -145,7 +150,7 @@ export default function SiteHeader({ scrollToSection }: SiteHeaderProps) {
     ];
     const withoutKids = all.filter((i) => i.href !== "/kids");
     return showSponsor ? withoutKids : withoutKids.filter((i) => i.href !== "/sponsor");
-  }, [showSponsor, t, tNav]);
+  }, [locale, t, tNav]);
 
   const navLinkClass = (path: string, mobile = false) => {
     const isActive = pathname === path || (path !== "/" && pathname.startsWith(path));

@@ -9,6 +9,10 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import ParallaxPage from "../../components/ParallaxPage";
 import Footer from "../../components/Footer";
 import ClinicActionButton from "../../components/ClinicActionButton";
+import ThemeSections from "@/app/components/ThemeSections";
+import { newsLang } from "@/data/world-news";
+import { hasThemeLang } from "@/lib/theme-links";
+import { VOLUNTEER_GUIDE, faqJsonLd } from "@/lib/themes";
 
 const GoogleReviewsSection = dynamic(() => import("@/app/components/GoogleReviewsSection"), { ssr: true });
 const DonationCtaBlock = dynamic(() => import("@/app/components/DonationCtaBlock"), { ssr: true });
@@ -17,6 +21,10 @@ const ACCENT_GREEN = "#2aa348";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
+  if (hasThemeLang(locale)) {
+    const { metaTitle, metaDescription } = VOLUNTEER_GUIDE.text[newsLang(locale)];
+    return { title: metaTitle, description: metaDescription };
+  }
   const t = await getTranslations({ locale, namespace: "volunteer" });
   // metaTitle bestaat nog niet in elke taal
   return t.has("metaTitle")
@@ -33,6 +41,9 @@ export default async function VolunteerPage({
   setRequestLocale(locale);
   const t = await getTranslations("volunteer");
   const tCommon = await getTranslations("common");
+  // De gids bestaat in zes talen; andere talen houden de pagina zonder Engels ertussen
+  const lang = newsLang(locale);
+  const guide = hasThemeLang(locale) ? VOLUNTEER_GUIDE.text[lang] : null;
 
   return (
     <ParallaxPage backgroundImage="/savedsoul-logo-bg.webp">
@@ -507,6 +518,19 @@ export default async function VolunteerPage({
               <p className="text-stone-600 dark:text-stone-400"><strong className="text-stone-800 dark:text-stone-100">{t("perks")}</strong> {t("perksText")}</p>
             </div>
           </div>
+
+          {/* Vrijwilliger worden: stappen, visum, vragen */}
+          {guide && (
+            <div id="guide" lang={lang} className="rounded-2xl p-6 md:p-8 bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-700 shadow-lg">
+              <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", ...faqJsonLd(guide.faq) }).replace(/</g, "\\u003c") }}
+              />
+              <h2 className="mb-6 text-3xl font-bold text-[#0a2a9c] dark:text-sky-200">{guide.title}</h2>
+              <Image src={VOLUNTEER_GUIDE.images[0].src} alt={guide.alts[0]} width={VOLUNTEER_GUIDE.images[0].width} height={VOLUNTEER_GUIDE.images[0].height} className="h-auto w-full rounded-xl" sizes="(max-width: 768px) 100vw, 704px" />
+              <ThemeSections theme={VOLUNTEER_GUIDE} lang={lang} nested />
+            </div>
+          )}
 
           {/* Ready to Jump In - CTA */}
           <div className="rounded-2xl p-8 md:p-10 bg-stone-100 dark:bg-stone-800/50 border-2 border-stone-200 dark:border-stone-700 text-center transition-all duration-300 hover:scale-[1.02] hover:shadow-xl hover:border-green-300 dark:hover:border-green-800/50">

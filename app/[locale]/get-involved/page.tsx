@@ -1,3 +1,4 @@
+import { themeLink } from "@/lib/theme-links";
 import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import type { Metadata } from "next";
@@ -67,6 +68,7 @@ export default async function GetInvolvedPage({ params }: { params: Promise<{ lo
   ];
 
   const moreWays = [
+    ...[themeLink("medical", locale), themeLink("assistance", locale)].filter((l) => l !== null),
     { href: "/kids", label: t("kids") },
     { href: "/feed-a-year", label: t("feedAYear") },
     { href: "/clinic-renovation", label: t("clinicRenovation") },

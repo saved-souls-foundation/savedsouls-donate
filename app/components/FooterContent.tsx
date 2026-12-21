@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import { useTranslations, useLocale } from "next-intl";
+import { themeLink } from "@/lib/theme-links";
 import { usePathname } from "@/i18n/navigation";
 import DonateQrSeal from "@/components/trust-impact/DonateQrSeal";
 import { TI_IMAGES } from "@/components/trust-impact/images";
@@ -89,6 +90,7 @@ export default function FooterContent() {
   useEffect(() => setMounted(true), []);
   const isTrustImpact = mounted && pathname.includes("/trust-impact");
   const base = `/${locale}`;
+  const themeLinks = [themeLink("medical", locale), themeLink("assistance", locale)].filter((l) => l !== null);
 
   return (
     <footer
@@ -238,6 +240,9 @@ export default function FooterContent() {
             <ul className="space-y-3">
               <li key="car-action"><a href={`${base}/car-action`} className="text-sm font-medium text-white/90 hover:text-white transition-colors"><span suppressHydrationWarning>{t("carAction")}</span></a></li>
               <li key="clinic-renovation"><a href={`${base}/clinic-renovation`} className="text-sm font-medium text-white/90 hover:text-white transition-colors"><span suppressHydrationWarning>{t("footerClinicAction")}</span></a></li>
+              {themeLinks.map(({ href, label }) => (
+                <li key={href}><a href={`${base}${href}`} className="text-sm font-medium text-white/90 hover:text-white transition-colors"><span suppressHydrationWarning>{label}</span></a></li>
+              ))}
             </ul>
           </div>
         </nav>

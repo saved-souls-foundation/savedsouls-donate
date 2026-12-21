@@ -4,6 +4,7 @@ import ParallaxPage from "../../../components/ParallaxPage";
 import Footer from "../../../components/Footer";
 import LanguageSwitcher from "../../../components/LanguageSwitcher";
 import TrackedDonateLink from "@/app/components/TrackedDonateLink";
+import { themeLink } from "@/lib/theme-links";
 
 const ACCENT_GREEN = "#2aa348";
 
@@ -15,6 +16,7 @@ export default async function DonateCausesPage({
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("donate");
+  const medicalPage = themeLink("medical", locale);
 
   return (
     <ParallaxPage>
@@ -136,6 +138,12 @@ export default async function DonateCausesPage({
                 {t("medical.totalCost")}
               </p>
             </div>
+
+            {medicalPage && (
+              <Link href={medicalPage.href} className="mb-6 block font-semibold text-[#0069a8] underline underline-offset-4 hover:no-underline dark:text-sky-400">
+                {medicalPage.label}
+              </Link>
+            )}
 
             <a
               href="https://paypal.me/savedsoulsfoundation"
