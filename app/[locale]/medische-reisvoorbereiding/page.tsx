@@ -118,8 +118,7 @@ export default async function MedicalTravelPage({ params }: { params: Promise<{ 
           </Link>
           <TrackedDonateLink
             href="/donate"
-            className="inline-flex items-center justify-center px-6 py-3 rounded-xl font-semibold transition-all hover:scale-105 hover:shadow-lg border-2"
-            style={{ borderColor: "#e11d48", color: "#e11d48", backgroundColor: "#fff1f2" }}
+            className="btn-donate inline-flex items-center justify-center px-6 py-3 rounded-xl font-semibold transition-all hover:scale-105 hover:shadow-lg"
           >
             ♥ Help ons meer zielen te redden
           </TrackedDonateLink>

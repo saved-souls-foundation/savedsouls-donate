@@ -74,20 +74,19 @@ export default async function EmergencyPage({ params }: Props) {
             </p>
             <TrackedGoFundMeAnchor
               href={GOFUNDME_URL}
-              className="inline-flex items-center gap-3 px-8 py-4 rounded-full text-base font-medium text-white transition-all hover:scale-[1.02] hover:opacity-95"
-              style={{ backgroundColor: "#7B1010" }}
+              className="btn-donate inline-flex items-center gap-3 px-8 py-4 rounded-full text-base font-medium transition-all hover:scale-[1.02]"
             >
-              <span className="w-2 h-2 rounded-full bg-white shrink-0 animate-pulse" />
+              <span className="w-2 h-2 rounded-full bg-current shrink-0 animate-pulse" />
               <svg width="36" height="14" viewBox="0 0 36 14" aria-hidden style={{ overflow: "visible" }}>
                 <polyline
                   points="0,7 4,7 6,2 8,12 10,2 12,7 16,7 20,7 22,2 24,12 26,2 28,7 36,7"
-                  fill="none" stroke="white" strokeWidth="1.5"
+                  fill="none" stroke="currentColor" strokeWidth="1.5"
                   strokeLinecap="round" strokeLinejoin="round"
                   strokeDasharray="60" strokeDashoffset="0"
                   style={{ animation: "ecg-scroll 1.8s linear infinite" }}
                 />
               </svg>
-              <Heart className="w-4 h-4 shrink-0 fill-white stroke-white" aria-hidden />
+              <Heart className="w-4 h-4 shrink-0 fill-current" aria-hidden />
               {t("heroDonateCta") ?? "Donate now"}
             </TrackedGoFundMeAnchor>
           </div>
@@ -231,10 +230,9 @@ export default async function EmergencyPage({ params }: Props) {
             <div className="text-center">
               <TrackedGoFundMeAnchor
                 href={GOFUNDME_URL}
-                className="inline-flex items-center gap-3 px-8 py-4 rounded-full text-sm font-medium text-white transition-all hover:scale-[1.02] hover:opacity-95"
-                style={{ backgroundColor: "#7B1010" }}
+                className="btn-donate inline-flex items-center gap-3 px-8 py-4 rounded-full text-sm font-medium transition-all hover:scale-[1.02]"
               >
-                <span className="w-2 h-2 rounded-full bg-white animate-pulse shrink-0" />
+                <span className="w-2 h-2 rounded-full bg-current animate-pulse shrink-0" />
                 Donate now — save their home
               </TrackedGoFundMeAnchor>
               <p className="text-xs text-stone-400 mt-3">

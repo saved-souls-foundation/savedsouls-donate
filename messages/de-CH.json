@@ -891,7 +891,11 @@
     "typeDog": "Hunde",
     "typeCat": "Katzen",
     "clear": "Zurücksetzen",
-    "pleaseHelpUs": "Bitte helft uns. Mit über 300 Hunden in unserer Obhut brauchen sie dringend eine Adoption. Heute haben wir Abschied von einem 10-jährigen Hund genommen, der leider seine letzten Tage im Shelter verbrachte. Kein Hund verdient es, sein Leben zu beenden, ohne zu wissen, wie sich ein echtes Zuhause anfühlt."
+    "pleaseHelpUs": "Bitte helft uns. Mit über 300 Hunden in unserer Obhut brauchen sie dringend eine Adoption. Heute haben wir Abschied von einem 10-jährigen Hund genommen, der leider seine letzten Tage im Shelter verbrachte. Kein Hund verdient es, sein Leben zu beenden, ohne zu wissen, wie sich ein echtes Zuhause anfühlt.",
+    "metaTitle": "Hund oder Katze aus Thailand adoptieren | Saved Souls",
+    "heading": "Adoptiere einen Hund oder eine Katze",
+    "tagline": "Jede Seele verdient ein liebevolles Zuhause",
+    "metaDescription": "Adoptiere einen geretteten Hund, Welpen, eine Katze oder ein Kätzchen von Saved Souls Foundation in Khon Kaen, Thailand. Alle Tiere mit Fotos und Geschichte."
   },
   "sponsorPage": {
     "title": "Hund oder Katze sponsern",
@@ -4632,13 +4636,13 @@
   },
   "emergency": {
     "metaTitle": "Notfallkampagne — Rettet das Land für 350 Hunde",
-    "metaDescription": "Wir brauchen €100.000, um das Land zu kaufen, auf dem 350 Hunde leben. 50 sind behindert. Spende über GoFundMe — jeder Euro zählt.",
+    "metaDescription": "Wir brauchen €120.000, um das Land zu kaufen, auf dem 350 Hunde leben. 50 sind behindert. Spende über GoFundMe — jeder Euro zählt.",
     "heroTitle": "Dringend: Rettet das Land für 350 Hunde",
-    "heroSubtitle": "Wir brauchen €100.000, um das Land zu kaufen, auf dem sie leben. Ohne das verlieren sie ihr Zuhause. 50 Hunde sind behindert — sie brauchen jetzt eure Hilfe.",
+    "heroSubtitle": "Wir brauchen €120.000, um das Land zu kaufen, auf dem sie leben. Ohne das verlieren sie ihr Zuhause. 50 Hunde sind behindert — sie brauchen jetzt eure Hilfe.",
     "heroDonateCta": "Jetzt spenden",
     "progressOf": "von",
     "donationsLabel": "Spenden",
-    "goalLandTitle": "Das Land kaufen — €100.000",
+    "goalLandTitle": "Das Land kaufen — €120.000",
     "goalLandDesc": "Ohne das verlieren wir das Land. 350 Hunde verlieren ihr Zuhause.",
     "goalFundTitle": "Notfallfonds",
     "goalFundDesc": "Futter, Medikamente und Personal für 350 Hunde.",
@@ -4652,7 +4656,7 @@
     "shareFacebook": "Facebook",
     "shareWhatsApp": "WhatsApp",
     "shareTwitter": "X (Twitter)",
-    "shareText": "Dringend: Helft, das Land für 350 Hunde der Saved Souls Foundation zu retten — €100.000 nötig. Spende über GoFundMe.",
+    "shareText": "Dringend: Helft, das Land für 350 Hunde der Saved Souls Foundation zu retten — €120.000 nötig. Spende über GoFundMe.",
     "photoGridAlt1": "Geretteter Hund bei Saved Souls Foundation",
     "photoGridAlt2": "Geretteter Hund bei Saved Souls Foundation"
   },

@@ -14,7 +14,7 @@
     },
     {
       "path": "/api/cron/scrape-gofundme",
-      "schedule": "0 20 1 * *"
+      "schedule": "0 20 1,15 * *"
     },
     {
       "path": "/api/cron/google-ads-reminder",
@@ -27,6 +27,10 @@
     {
       "path": "/api/cron/sync-facebook",
       "schedule": "0 8 * * *"
+    },
+    {
+      "path": "/api/cron/indexnow",
+      "schedule": "30 9 * * *"
     }
   ],
   "redirects": [

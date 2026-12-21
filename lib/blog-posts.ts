@@ -20,6 +20,8 @@ export type FacebookPost = {
   permalink: string;
   message: string;
   excerpt: string;
+  /** Extra foto's onder het bericht. */
+  images?: string[];
   source: "facebook";
 };
 
@@ -33,6 +35,7 @@ export type DbPost = {
   date: string; // YYYY-MM-DD afgeleid van gepubliceerd_op
   heroImage: string;
   listingImage?: string;
+  category?: string | null;
   source: "database";
 };
 
@@ -84,7 +87,7 @@ export function getAllBlogPosts(): BlogPostOrFacebook[] {
   const staticPosts = BLOG_POSTS.map((p) => ({ ...p, source: "static" as const }));
   const fbPosts = getFacebookPosts();
   const merged = [...staticPosts, ...fbPosts];
-  return merged.sort((a, b) => (b.date > a.date ? 1 : -1));
+  return merged.sort((a, b) => b.date.localeCompare(a.date));
 }
 
 export function isFacebookPost(post: BlogPostOrFacebook): post is FacebookPost {
@@ -95,7 +98,24 @@ export function isDbPost(post: BlogPostOrFacebook): post is DbPost {
   return post.source === "database";
 }
 
-const DEFAULT_BLOG_IMAGE = "/savedsoul-logo-bg.webp";
+/** Foto bij verhalen zonder eigen foto, op onderwerp. De eerste regel die past telt. */
+const TOPIC_IMAGES: [RegExp, string][] = [
+  [/swim|hydro/, "/dog-swimming.webp"],
+  [/wheelchair/, "/dog-wheelchair.webp"],
+  [/paraly|disabled/, "/dog-wheelchair-small.webp"],
+  [/volunteer|gap-year/, "/volunteers-with-dogs.png"],
+  [/adopt/, "/woman-hug-dog.webp"],
+  [/law|steril/, "/news/vet-dog.webp"],
+  [/donat|sponsor|giving|support/, "/shelter-food.webp"],
+  [/street|stray/, "/news/street-dog.webp"],
+  [/trauma|emotional/, "/founder-hug.webp"],
+  [/meat/, "/dog-sand-happy.webp"],
+];
+const DEFAULT_BLOG_IMAGE = "/shelter-care.webp";
+
+function imageForTopic(slug: string | null): string {
+  return TOPIC_IMAGES.find(([topic]) => slug && topic.test(slug))?.[1] ?? DEFAULT_BLOG_IMAGE;
+}
 
 /** Eerste bruikbare tijdstempel (lijst-API gebruikt `published_at`, detail-API `gepubliceerd_op`). */
 function pickPublishedTimestamp(row: {
@@ -122,11 +142,12 @@ export function toDbPost(row: {
   gepubliceerd_op?: string | null;
   published_at?: string | null;
   hero_image?: string | null;
+  category?: string | null;
 }): DbPost {
   const titel = row.titel ?? row.title ?? null;
   const iso = pickPublishedTimestamp(row);
   const date = iso.slice(0, 10);
-  const hero = row.hero_image?.trim() || DEFAULT_BLOG_IMAGE;
+  const hero = row.hero_image?.trim() || imageForTopic(row.slug);
   const gepubliceerdOpStored =
     row.gepubliceerd_op != null && String(row.gepubliceerd_op).trim() !== ""
       ? String(row.gepubliceerd_op).trim()
@@ -142,6 +163,36 @@ export function toDbPost(row: {
     date,
     heroImage: hero,
     listingImage: hero,
+    category: row.category ?? null,
     source: "database",
   };
+}
+
+/** Platte tekst voor samenvattingen en metadata. */
+export function plainExcerpt(text: string, max = 155): string {
+  const plain = text
+    .replace(/<[^>]+>/g, " ")
+    .replace(/!?\[([^\]]*)\]\([^)]*\)/g, "$1")
+    .replace(/^[-*_]{3,}\s*$/gm, " ")
+    .replace(/[#*_>`]+/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (plain.length <= max) return plain;
+  const cut = plain.slice(0, max);
+  const space = cut.lastIndexOf(" ");
+  return `${cut.slice(0, space > max * 0.6 ? space : max)}…`;
+}
+
+/** Berichten uit de database en van Facebook bestaan in één taal; die taal is de hoofdversie voor zoekmachines. */
+export function detectPostLanguage(text: string): "nl" | "en" | "th" | "ru" | "de" {
+  const letters = (re: RegExp) => (text.match(re) ?? []).length;
+  if (letters(/[\u0E00-\u0E7F]/g) > letters(/[a-z]/gi)) return "th";
+  if (/[\u0400-\u04FF]{8,}/.test(text)) return "ru";
+  const count = (re: RegExp) => (text.toLowerCase().match(re) ?? []).length;
+  const scores = {
+    en: count(/\b(the|and|is|are|with|for|you|of|to)\b/g),
+    nl: count(/\b(de|het|een|en|van|niet|voor|met|zijn)\b/g),
+    de: count(/\b(der|die|und|das|nicht|ein|eine|mit|ist)\b/g),
+  };
+  return (Object.keys(scores) as (keyof typeof scores)[]).reduce((a, b) => (scores[b] > scores[a] ? b : a));
 }

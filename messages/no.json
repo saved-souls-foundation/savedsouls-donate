@@ -1552,7 +1552,11 @@
     "typeDog": "Hunder",
     "typeCat": "Katter",
     "clear": "Tøm",
-    "pleaseHelpUs": "Hjelp oss, vær så snill. Med 300+ hunder i vår omsorg trenger de virkelig å bli adoptert. I dag tok vi farvel med en 10 år gammel hund som dessverre tilbrakte sine siste dager på internatet. Ingen hund fortjener å avslutte livet uten å vite hvordan et ekte hjem føles."
+    "pleaseHelpUs": "Hjelp oss, vær så snill. Med 300+ hunder i vår omsorg trenger de virkelig å bli adoptert. I dag tok vi farvel med en 10 år gammel hund som dessverre tilbrakte sine siste dager på internatet. Ingen hund fortjener å avslutte livet uten å vite hvordan et ekte hjem føles.",
+    "metaTitle": "Adopter en hund eller katt fra Thailand | Saved Souls",
+    "heading": "Adopter en hund eller katt",
+    "tagline": "Hver sjel fortjener et kjærlig hjem",
+    "metaDescription": "Adopter en reddet hund, valp, katt eller kattunge fra Saved Souls Foundation i Khon Kaen, Thailand. Se alle dyrene med bilder og historier."
   },
   "sponsorPage": {
     "title": "Sponsor a dog or cat",
@@ -5291,13 +5295,13 @@
   },
   "emergency": {
     "metaTitle": "Emergency campaign — Save the land for 350 dogs",
-    "metaDescription": "We need €100,000 to buy the land where 350 dogs live. 50 are disabled. Donate via GoFundMe — every euro counts.",
+    "metaDescription": "We need €120,000 to buy the land where 350 dogs live. 50 are disabled. Donate via GoFundMe — every euro counts.",
     "heroTitle": "Emergency: Save the land for 350 dogs",
-    "heroSubtitle": "We need €100,000 to buy the land where they live. Without it, they lose their home. 50 dogs are disabled — they need your help now.",
+    "heroSubtitle": "We need €120,000 to buy the land where they live. Without it, they lose their home. 50 dogs are disabled — they need your help now.",
     "heroDonateCta": "Donate now",
     "progressOf": "of",
     "donationsLabel": "donations",
-    "goalLandTitle": "Buy the land — €100,000",
+    "goalLandTitle": "Buy the land — €120,000",
     "goalLandDesc": "Without this we lose the land. 350 dogs would lose their home.",
     "goalFundTitle": "Emergency fund",
     "goalFundDesc": "Food, medicine and staff for 350 dogs.",
@@ -5311,7 +5315,7 @@
     "shareFacebook": "Facebook",
     "shareWhatsApp": "WhatsApp",
     "shareTwitter": "X (Twitter)",
-    "shareText": "Urgent: Help save the land for 350 dogs at Saved Souls Foundation — €100,000 needed. Donate via GoFundMe.",
+    "shareText": "Urgent: Help save the land for 350 dogs at Saved Souls Foundation — €120,000 needed. Donate via GoFundMe.",
     "photoGridAlt1": "Rescued dog at Saved Souls Foundation",
     "photoGridAlt2": "Rescued dog at Saved Souls Foundation"
   },

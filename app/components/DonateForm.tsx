@@ -4,7 +4,8 @@ import { useState, useEffect } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import DonateTrustLine from "./DonateTrustLine";
 
-const ORANGE = "#e8622a";
+const ORANGE = "#ff7a00";
+const ON_ORANGE = "#06164f";
 const BEIGE = "#f5f0e8";
 const PAYPAL_URL = "https://www.paypal.com/paypalme/savedsoulsfoundation";
 
@@ -89,7 +90,7 @@ export default function DonateForm({ showTrust = false }: Props) {
           className="flex-1 py-3 text-sm font-semibold transition-all hover:bg-orange-50"
           style={{
             background: isMonthly ? ORANGE : "#fff",
-            color: isMonthly ? "#fff" : "#6b7280",
+            color: isMonthly ? ON_ORANGE : "#6b7280",
           }}
         >
           {tP("tabMonthly")}
@@ -100,7 +101,7 @@ export default function DonateForm({ showTrust = false }: Props) {
           className="flex-1 py-3 text-sm font-medium transition-all hover:bg-orange-50"
           style={{
             background: isMonthly ? "#fff" : ORANGE,
-            color: isMonthly ? "#6b7280" : "#fff",
+            color: isMonthly ? "#6b7280" : ON_ORANGE,
           }}
         >
           {tP("tabOnce")}
@@ -126,7 +127,7 @@ export default function DonateForm({ showTrust = false }: Props) {
           >
             <div
               className="text-base font-semibold mb-1"
-              style={{ color: i === selectedIndex ? ORANGE : "#1a1a1a" }}
+              style={{ color: i === selectedIndex ? ON_ORANGE : "#1a1a1a" }}
             >
               {a.value}
             </div>
@@ -149,7 +150,7 @@ export default function DonateForm({ showTrust = false }: Props) {
         >
           <div
             className="text-base font-semibold mb-1"
-            style={{ color: selectedIndex === -1 ? ORANGE : "#1a1a1a" }}
+            style={{ color: selectedIndex === -1 ? ON_ORANGE : "#1a1a1a" }}
           >
             {tP("amountF")}
           </div>
@@ -180,8 +181,7 @@ export default function DonateForm({ showTrust = false }: Props) {
       {!mounted ? (
         /* Static placeholder shown during SSR — no hydration mismatch */
         <div
-          className="flex items-center justify-center w-full py-4 rounded-xl text-white font-semibold text-base"
-          style={{ background: "#e8622a" }}
+          className="flex items-center justify-center w-full py-4 rounded-xl btn-donate font-semibold text-base"
           aria-hidden="true"
         >
           ♥ {tP("tabMonthly")}
@@ -193,8 +193,7 @@ export default function DonateForm({ showTrust = false }: Props) {
             : (selectedIndex >= 0 ? paypalUrl : PAYPAL_URL)}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-center justify-center w-full py-4 rounded-xl text-white font-semibold text-base hover:opacity-90 active:scale-95 transition-all"
-          style={{ background: "#e8622a" }}
+          className="flex items-center justify-center w-full py-4 rounded-xl btn-donate font-semibold text-base active:scale-95 transition-all"
         >
           ♥ {isMonthly
             ? tP("ctaMonthly", { amount: selectedIndex >= 0 ? selectedAmount : "..." })

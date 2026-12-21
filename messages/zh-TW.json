@@ -1552,7 +1552,11 @@
     "typeDog": "狗",
     "typeCat": "貓",
     "clear": "清除",
-    "pleaseHelpUs": "請幫助我們。我們照顧 300 多隻狗，牠們真的需要被領養。今天，我們與一隻 10 歲的狗告別，牠悲慘地在收容所度過最後的日子。沒有任何狗應該在從未體會過真正家的感覺下結束生命。"
+    "pleaseHelpUs": "請幫助我們。我們照顧 300 多隻狗，牠們真的需要被領養。今天，我們與一隻 10 歲的狗告別，牠悲慘地在收容所度過最後的日子。沒有任何狗應該在從未體會過真正家的感覺下結束生命。",
+    "metaTitle": "領養泰國救援犬貓 | Saved Souls",
+    "heading": "領養一隻狗或貓",
+    "tagline": "每個生命都值得擁有溫暖的家",
+    "metaDescription": "從泰國孔敬的 Saved Souls Foundation 領養獲救的狗、幼犬、貓或小貓。查看所有動物的照片與故事。"
   },
   "sponsorPage": {
     "title": "Sponsor a dog or cat",
@@ -5291,13 +5295,13 @@
   },
   "emergency": {
     "metaTitle": "Emergency campaign — Save the land for 350 dogs",
-    "metaDescription": "We need €100,000 to buy the land where 350 dogs live. 50 are disabled. Donate via GoFundMe — every euro counts.",
+    "metaDescription": "We need €120,000 to buy the land where 350 dogs live. 50 are disabled. Donate via GoFundMe — every euro counts.",
     "heroTitle": "Emergency: Save the land for 350 dogs",
-    "heroSubtitle": "We need €100,000 to buy the land where they live. Without it, they lose their home. 50 dogs are disabled — they need your help now.",
+    "heroSubtitle": "We need €120,000 to buy the land where they live. Without it, they lose their home. 50 dogs are disabled — they need your help now.",
     "heroDonateCta": "Donate now",
     "progressOf": "of",
     "donationsLabel": "donations",
-    "goalLandTitle": "Buy the land — €100,000",
+    "goalLandTitle": "Buy the land — €120,000",
     "goalLandDesc": "Without this we lose the land. 350 dogs would lose their home.",
     "goalFundTitle": "Emergency fund",
     "goalFundDesc": "Food, medicine and staff for 350 dogs.",
@@ -5311,7 +5315,7 @@
     "shareFacebook": "Facebook",
     "shareWhatsApp": "WhatsApp",
     "shareTwitter": "X (Twitter)",
-    "shareText": "Urgent: Help save the land for 350 dogs at Saved Souls Foundation — €100,000 needed. Donate via GoFundMe.",
+    "shareText": "Urgent: Help save the land for 350 dogs at Saved Souls Foundation — €120,000 needed. Donate via GoFundMe.",
     "photoGridAlt1": "Rescued dog at Saved Souls Foundation",
     "photoGridAlt2": "Rescued dog at Saved Souls Foundation"
   },

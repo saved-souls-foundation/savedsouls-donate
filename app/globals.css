@@ -521,6 +521,16 @@ body h1 {
   pointer-events: none;
 }
 
+/* Doneerknop: overal dezelfde kleur, zodat bezoekers hem herkennen */
+.btn-donate {
+  background: #ff7a00;
+  color: #06164f;
+  transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+.btn-donate:hover {
+  background: #ff9330;
+}
+
 /* Print styles for course materials */
 @media print {
   .print\:hidden {

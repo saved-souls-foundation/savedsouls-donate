@@ -128,8 +128,7 @@ export default async function KidsPage({ params }: Props) {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <TrackedDonateLink
               href="/donate"
-              className="inline-flex items-center justify-center px-8 py-4 rounded-xl font-bold text-white text-lg transition-opacity hover:opacity-95"
-              style={{ backgroundColor: ACCENT_GREEN }}
+              className="btn-donate inline-flex items-center justify-center px-8 py-4 rounded-xl font-bold text-lg"
             >
               {t("ctaDonate")}
             </TrackedDonateLink>

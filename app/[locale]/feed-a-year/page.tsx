@@ -71,8 +71,7 @@ export default function FeedAYearPage() {
               </p>
               <button
                 onClick={handleDonate}
-                className="w-full py-4 rounded-xl font-bold text-lg uppercase tracking-wider text-white transition-all hover:scale-105 hover:shadow-lg"
-                style={{ backgroundColor: ACCENT_GREEN }}
+                className="btn-donate w-full py-4 rounded-xl font-bold text-lg uppercase tracking-wider transition-all hover:scale-105 hover:shadow-lg"
               >
                 {t("viewGift")}
               </button>
@@ -103,8 +102,7 @@ export default function FeedAYearPage() {
               </p>
               <button
                 onClick={handleDonate}
-                className="w-full py-4 rounded-xl font-bold text-lg uppercase tracking-wider text-white transition-all hover:scale-105 hover:shadow-lg"
-                style={{ backgroundColor: ACCENT_GREEN }}
+                className="btn-donate w-full py-4 rounded-xl font-bold text-lg uppercase tracking-wider transition-all hover:scale-105 hover:shadow-lg"
               >
                 {t("viewGift")}
               </button>

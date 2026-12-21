@@ -1,11 +1,6 @@
-import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 
-export const metadata: Metadata = {
-  robots: { index: false, follow: true },
-};
-
-/** Shell statisch: pagina wordt bij eerste bezoek gebouwd en daarna uit de cache geserveerd (data laadt client-side). */
+/** Pagina wordt bij eerste bezoek gebouwd en daarna uit de cache geserveerd. */
 export function generateStaticParams() {
   return [];
 }

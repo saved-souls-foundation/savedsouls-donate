@@ -116,10 +116,9 @@ export default function DonationLoop({
         {/* CTA */}
         <div className="text-center mb-8">
           <TrackedGoFundMeAnchor
-            className="inline-flex items-center gap-3 px-8 py-4 rounded-full text-white text-base font-medium transition-all hover:opacity-90 hover:scale-[1.02] active:scale-[0.98]"
-            style={{ backgroundColor: "#7B1010" }}
+            className="btn-donate inline-flex items-center gap-3 px-8 py-4 rounded-full text-base font-medium transition-all hover:scale-[1.02] active:scale-[0.98]"
           >
-            <span className="w-2 h-2 rounded-full bg-white animate-pulse shrink-0" />
+            <span className="w-2 h-2 rounded-full bg-current animate-pulse shrink-0" />
             Donate now — save their home
           </TrackedGoFundMeAnchor>
           <p className="text-xs text-stone-400 mt-3">Secure. Takes 30 seconds. Every euro counts.</p>

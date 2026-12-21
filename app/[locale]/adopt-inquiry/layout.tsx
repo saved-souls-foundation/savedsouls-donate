@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
-import { setRequestLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 
-export const metadata: Metadata = {
-  title: "Adoption Inquiry | Saved Souls Foundation",
-  description:
-    "Start your adoption journey. Fill out our adoption inquiry form and give a rescued dog or cat a second chance at a loving home.",
-};
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "adoptInquiry" });
+  return { title: `${t("formTitle")} | Saved Souls Foundation`, description: t("subtitle") };
+}
 
 export default async function AdoptInquiryLayout({
   children,

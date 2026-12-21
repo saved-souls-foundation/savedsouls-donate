@@ -1552,7 +1552,11 @@
     "typeDog": "狗",
     "typeCat": "猫",
     "clear": "清除",
-    "pleaseHelpUs": "请帮助我们。我们照顾着300多只狗，它们真的需要被领养。今天，我们送别了一只10岁的狗，它遗憾地在收容所度过了生命的最后日子。没有任何狗应该在不知道真正的家是什么样的情况下结束生命。"
+    "pleaseHelpUs": "请帮助我们。我们照顾着300多只狗，它们真的需要被领养。今天，我们送别了一只10岁的狗，它遗憾地在收容所度过了生命的最后日子。没有任何狗应该在不知道真正的家是什么样的情况下结束生命。",
+    "metaTitle": "领养泰国救助犬和救助猫 | Saved Souls",
+    "heading": "领养一只狗或猫",
+    "tagline": "每个生命都值得拥有温暖的家",
+    "metaDescription": "从泰国孔敬的 Saved Souls Foundation 领养获救的狗、幼犬、猫或小猫。查看所有动物的照片和故事。"
   },
   "sponsorPage": {
     "title": "赞助一只狗或猫",
@@ -5297,7 +5301,7 @@
     "heroDonateCta": "紧急捐款 ❤️",
     "progressOf": "的",
     "donationsLabel": "捐款",
-    "goalLandTitle": "购买土地 — €100,000",
+    "goalLandTitle": "购买土地 — €120,000",
     "goalLandDesc": "没有这个我们会失去土地。350只狗会失去家园。",
     "goalFundTitle": "应急基金",
     "goalFundDesc": "350只狗的食物、药物和员工费用。",
@@ -5311,7 +5315,7 @@
     "shareFacebook": "Facebook",
     "shareWhatsApp": "WhatsApp",
     "shareTwitter": "X (Twitter)",
-    "shareText": "紧急：帮助拯救 Saved Souls Foundation 的350只狗的土地 — 需要 €100,000。通过 GoFundMe 捐款。",
+    "shareText": "紧急：帮助拯救 Saved Souls Foundation 的350只狗的土地 — 需要 €120,000。通过 GoFundMe 捐款。",
     "photoGridAlt1": "在 Saved Souls Foundation 获救的狗",
     "photoGridAlt2": "在 Saved Souls Foundation 获救的狗"
   },

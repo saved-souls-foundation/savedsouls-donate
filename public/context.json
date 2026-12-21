@@ -22,7 +22,7 @@
   },
   "location": {
     "@type": "Place",
-    "name": "Ban Kok Gnam",
+    "name": "Ban Khok Ngam",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "133 Moo 4, Ban Khok Ngam, Ban Fang District",
@@ -106,6 +106,7 @@
     "donate": "https://www.savedsouls-foundation.org/en/donate",
     "adopt": "https://www.savedsouls-foundation.org/en/adopt",
     "sponsor": "https://www.savedsouls-foundation.org/en/sponsor",
-    "volunteer": "https://www.savedsouls-foundation.org/en/volunteer"
+    "volunteer": "https://www.savedsouls-foundation.org/en/volunteer",
+    "news": "https://www.savedsouls-foundation.org/en/blog"
   }
 }

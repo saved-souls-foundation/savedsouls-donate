@@ -368,12 +368,12 @@ export default function NavDropdown({
                 <Link
                   href={bottomCta.href}
                   onClick={(e) => onTrackedLinkClick(e, bottomCta.href)}
-                  className="flex items-center gap-3 px-3 py-2.5 rounded-xl bg-red-50 hover:bg-red-100/80 transition-colors duration-100"
+                  className={`flex items-center gap-3 px-3 py-2.5 rounded-xl ${bottomCta.href === "/donate" ? "btn-donate" : "bg-green-50 text-[#1a5c2e] hover:bg-green-100 transition-colors duration-100"}`}
                 >
-                  <Heart size={16} fill="#E53E3E" color="#E53E3E" aria-hidden />
+                  <Heart size={16} fill="currentColor" aria-hidden />
                   <div className="flex-1 min-w-0">
-                    <div className="font-semibold text-sm text-red-600">{bottomCta.label}</div>
-                    <div className="text-xs text-red-400">{bottomCta.subtext}</div>
+                    <div className="font-semibold text-sm">{bottomCta.label}</div>
+                    <div className="text-xs">{bottomCta.subtext}</div>
                   </div>
                 </Link>
               )}

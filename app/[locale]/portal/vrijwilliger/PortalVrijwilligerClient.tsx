@@ -175,8 +175,7 @@ export default function PortalVrijwilligerClient() {
         <div className="mb-4">
           <TrackedDonateLink
             href="/donate"
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-bold text-white shadow-md hover:opacity-90 transition-opacity"
-            style={{ backgroundColor: "#7B1010" }}
+            className="btn-donate inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-bold shadow-md"
           >
             ♥ Doneren
           </TrackedDonateLink>

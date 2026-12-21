@@ -180,11 +180,7 @@ export default function SoulSaverPage() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <TrackedDonateLink
                 href="/donate"
-                className="inline-flex items-center justify-center px-8 py-4 rounded-xl font-bold text-white transition-all hover:scale-105 hover:shadow-xl"
-                style={{
-                  background: `linear-gradient(135deg, ${CORAL}, #d96a3d)`,
-                  boxShadow: `0 4px 20px ${CORAL}50`,
-                }}
+                className="btn-donate inline-flex items-center justify-center px-8 py-4 rounded-xl font-bold transition-all hover:scale-105 hover:shadow-xl"
               >
                 {t("moreWays")}
               </TrackedDonateLink>
@@ -219,11 +215,7 @@ export default function SoulSaverPage() {
           </div>
           <TrackedDonateLink
             href="/donate"
-            className="inline-flex items-center justify-center gap-2 px-10 py-4 rounded-2xl font-black text-white text-lg transition-all hover:scale-105 hover:shadow-2xl"
-            style={{
-              background: `linear-gradient(135deg, ${ACCENT_GREEN}, #1e7a38)`,
-              boxShadow: `0 8px 30px ${ACCENT_GREEN}50`,
-            }}
+            className="btn-donate inline-flex items-center justify-center gap-2 px-10 py-4 rounded-2xl font-black text-lg transition-all hover:scale-105 hover:shadow-2xl"
           >
             <span>♥</span>
             {t("finalCta")}

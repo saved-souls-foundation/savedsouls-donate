@@ -891,7 +891,11 @@
     "typeDog": "Cachorros",
     "typeCat": "Gatos",
     "clear": "Limpar",
-    "pleaseHelpUs": "Por favor, nos ajude. Com mais de 300 cachorros sob nossos cuidados, eles realmente precisam ser adotados. Hoje nos despedimos de um cachorro de 10 anos que infelizmente passou seus últimos dias no abrigo. Nenhum cachorro merece terminar a vida sem saber como é um lar de verdade."
+    "pleaseHelpUs": "Por favor, nos ajude. Com mais de 300 cachorros sob nossos cuidados, eles realmente precisam ser adotados. Hoje nos despedimos de um cachorro de 10 anos que infelizmente passou seus últimos dias no abrigo. Nenhum cachorro merece terminar a vida sem saber como é um lar de verdade.",
+    "metaTitle": "Adotar um cachorro ou gato da Tailândia | Saved Souls",
+    "heading": "Adote um cachorro ou um gato",
+    "tagline": "Toda alma merece um lar cheio de amor",
+    "metaDescription": "Adote um cachorro, filhote ou gato resgatado pela Saved Souls Foundation em Khon Kaen, Tailândia. Veja todos os animais com fotos e histórias."
   },
   "sponsorPage": {
     "title": "Apadrina un perro o un gato",
@@ -4632,13 +4636,13 @@
   },
   "emergency": {
     "metaTitle": "Campaña de emergencia — Salva la tierra de 350 perros",
-    "metaDescription": "Necesitamos €100.000 para comprar la tierra donde viven 350 perros. 50 tienen discapacidad. Dona vía GoFundMe — cada euro cuenta.",
+    "metaDescription": "Necesitamos €120.000 para comprar la tierra donde viven 350 perros. 50 tienen discapacidad. Dona vía GoFundMe — cada euro cuenta.",
     "heroTitle": "Urgente: Salva la tierra de 350 perros",
-    "heroSubtitle": "Necesitamos €100.000 para comprar la tierra donde viven. Sin ello pierden su hogar. 50 perros tienen discapacidad — necesitan tu ayuda ahora.",
+    "heroSubtitle": "Necesitamos €120.000 para comprar la tierra donde viven. Sin ello pierden su hogar. 50 perros tienen discapacidad — necesitan tu ayuda ahora.",
     "heroDonateCta": "Dona ahora",
     "progressOf": "de",
     "donationsLabel": "donaciones",
-    "goalLandTitle": "Comprar la tierra — €100.000",
+    "goalLandTitle": "Comprar la tierra — €120.000",
     "goalLandDesc": "Sin esto perdemos la tierra. 350 perros perderían su hogar.",
     "goalFundTitle": "Fondo de emergencia",
     "goalFundDesc": "Comida, medicinas y personal para 350 perros.",
@@ -4652,7 +4656,7 @@
     "shareFacebook": "Facebook",
     "shareWhatsApp": "WhatsApp",
     "shareTwitter": "X (Twitter)",
-    "shareText": "Urgente: Ayuda a salvar la tierra para 350 perros en Saved Souls Foundation — €100.000 necesarios. Dona vía GoFundMe.",
+    "shareText": "Urgente: Ayuda a salvar la tierra para 350 perros en Saved Souls Foundation — €120.000 necesarios. Dona vía GoFundMe.",
     "photoGridAlt1": "Perro rescatado en Saved Souls Foundation",
     "photoGridAlt2": "Perro rescatado en Saved Souls Foundation"
   },

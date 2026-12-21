@@ -9,7 +9,6 @@ import TrackedDonateLink from "@/app/components/TrackedDonateLink";
 import { gtagReportConversion } from "@/lib/gtag";
 
 const ACCENT_BLUE = "#2563eb";
-const BUTTON_BLUE = "#2563eb";
 
 export default function CarActionPage() {
   const t = useTranslations("carAction");
@@ -134,8 +133,7 @@ export default function CarActionPage() {
           <div className="flex flex-wrap justify-center gap-4">
             <button
               onClick={handleDonate}
-              className="inline-flex items-center justify-center px-10 py-4 rounded-xl font-bold text-lg text-white transition-all hover:scale-105 hover:shadow-lg"
-              style={{ backgroundColor: BUTTON_BLUE }}
+              className="btn-donate inline-flex items-center justify-center px-10 py-4 rounded-xl font-bold text-lg transition-all hover:scale-105 hover:shadow-lg"
             >
               {t("ctaDonate")}
             </button>

@@ -1,15 +1,15 @@
 /**
  * Cron: scrapet GoFundMe campaign (raised, laatste donaties) en slaat op in campaign_stats.
  * Alleen toegankelijk met CRON_SECRET (Authorization: Bearer <CRON_SECRET>).
- * Schedule: 0 20 1 * * (1x per maand, de 1e om 20:00 UTC)
+ * Schedule: 0 20 1,15 * * (2x per maand, de 1e en 15e om 20:00 UTC; kost geen AI-tokens)
  * Vindt hij geen geldig bedrag, dan blijft het laatst opgeslagen bedrag staan.
  */
 import { NextRequest, NextResponse } from "next/server";
 import { createAdminClient } from "@/lib/supabase/admin";
+import { CAMPAIGN_STATS_ID } from "@/lib/campaign-stats";
 
 const GOFUNDME_URL =
   "https://www.gofundme.com/f/300-dogs-fighting-to-survive-in-thailand-be-their-hope";
-const CAMPAIGN_STATS_ID = "00000000-0000-0000-0000-000000000001";
 const GOAL_EUR = 120_000;
 
 type DonationEntry = { name: string; amount: number; currency: string };

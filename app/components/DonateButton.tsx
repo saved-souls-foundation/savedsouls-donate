@@ -5,8 +5,6 @@ import { useLocale } from "next-intl";
 import { Heart } from "lucide-react";
 import { gtagReportConversion, resolveDonationNavigationUrl } from "@/lib/gtag";
 
-const BTN_DONATE = "#7B1010";
-
 type DonateButtonProps = {
   href?: string;
   children: React.ReactNode;
@@ -39,10 +37,9 @@ export default function DonateButton({
         e.preventDefault();
         gtagReportConversion(resolveDonationNavigationUrl(href, locale));
       }}
-      className={`inline-flex items-center justify-center font-semibold text-white rounded-xl hover:opacity-90 transition-opacity ${sizeClasses[size]} ${className}`}
-      style={{ backgroundColor: BTN_DONATE }}
+      className={`btn-donate inline-flex items-center justify-center font-semibold rounded-xl ${sizeClasses[size]} ${className}`}
     >
-      <Heart className={`${iconSizes[size]} shrink-0 fill-white stroke-white`} aria-hidden />
+      <Heart className={`${iconSizes[size]} shrink-0 fill-current`} aria-hidden />
       {children}
     </Link>
   );

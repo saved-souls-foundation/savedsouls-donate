@@ -82,8 +82,8 @@ export default function CampaignBanner({ raised, goal, donations, locale }: Camp
           animation: shimmer 3s linear infinite;
         }
         .donate-btn {
-          background: white;
-          color: #7B1010;
+          background: #ff7a00;
+          color: #06164f;
           border: none;
           padding: 10px 22px;
           border-radius: 999px;
@@ -99,7 +99,7 @@ export default function CampaignBanner({ raised, goal, donations, locale }: Camp
         .donate-btn:hover {
           transform: translateY(-1px);
           box-shadow: 0 4px 20px rgba(0,0,0,0.3);
-          background: #fff5f5;
+          background: #ff9330;
         }
         @media (max-width: 640px) {
           .campaign-banner-inner {

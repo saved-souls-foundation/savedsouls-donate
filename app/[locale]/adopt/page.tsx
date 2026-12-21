@@ -13,7 +13,6 @@ import { showSponsor } from "@/lib/features";
 import TrackedDonateLink from "@/app/components/TrackedDonateLink";
 
 const ACCENT_GREEN = "#2aa348";
-const BUTTON_ORANGE = "#2aa348";
 
 type AnimalType = "dog" | "cat";
 type Gender = "male" | "female";
@@ -322,10 +321,10 @@ export default function AdoptPage() {
       <main className="max-w-6xl mx-auto px-4 pt-20 md:pt-24 pb-8 md:pb-12">
         <header className="text-center mb-10 md:mb-14">
           <h1 className="text-3xl md:text-4xl font-bold text-stone-800 dark:text-stone-100 mb-2">
-            Adopt a Dog or Cat
+            {t("heading")}
           </h1>
           <p className="text-lg text-stone-600 dark:text-stone-400" style={{ color: ACCENT_GREEN }}>
-            Every soul deserves a loving home
+            {t("tagline")}
           </p>
           <div className="mt-4 flex flex-wrap justify-center gap-3">
             <Link
@@ -350,6 +349,17 @@ export default function AdoptPage() {
               {t("dogNotEatingLink")}
             </Link>
           </div>
+          <nav className="mt-4 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-semibold">
+            {[
+              ["/adopt/puppies", t("ageGroup.puppy")],
+              ["/adopt/dogs", t("typeDog")],
+              ["/adopt/cats", t("typeCat")],
+            ].map(([href, label]) => (
+              <Link key={href} href={href} className="underline underline-offset-4 hover:no-underline" style={{ color: ACCENT_GREEN }}>
+                {label}
+              </Link>
+            ))}
+          </nav>
         </header>
 
         <section className="mb-12 p-6 md:p-10 rounded-2xl bg-gradient-to-br from-amber-50 via-white to-emerald-50/30 dark:from-stone-900 dark:via-stone-800 dark:to-emerald-950/20 border-2 border-amber-200 dark:border-amber-800 shadow-lg grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 md:items-start">
@@ -429,7 +439,7 @@ export default function AdoptPage() {
                   {t("happyFacesSponsor")}
                 </Link>
               )}
-              <TrackedDonateLink href="/donate" className="px-5 py-2.5 rounded-xl font-semibold text-white hover:opacity-90" style={{ backgroundColor: BUTTON_ORANGE }}>
+              <TrackedDonateLink href="/donate" className="btn-donate px-5 py-2.5 rounded-xl font-semibold">
                 {t("happyFacesDonate")}
               </TrackedDonateLink>
               <Link href="/volunteer" className="px-5 py-2.5 rounded-xl font-semibold border-2 border-stone-400 text-stone-700 dark:text-stone-300 hover:bg-stone-100 dark:hover:bg-stone-800">

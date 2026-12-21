@@ -1,10 +1,13 @@
 import type { MetadataRoute } from "next";
 import { routing } from "@/i18n/routing";
-import { fetchAnimalsFromApi } from "@/lib/animals-api";
+import { getCachedAnimals, isIndexableProfile } from "@/lib/animals-cached";
 import { fetchSponsorAnimalsFromApi } from "@/lib/sponsor-api";
-import { getAllBlogPosts } from "@/lib/blog-posts";
+import { detectPostLanguage, getAllBlogPosts, isFacebookPost } from "@/lib/blog-posts";
+import { getDbPosts } from "@/lib/blog-db";
+import { ADOPT_LANDING_LOCALES, ADOPT_LANDING_SLUGS } from "@/lib/adopt-landing";
+import { NEWS_LANGS, WORLD_NEWS } from "@/data/world-news";
+import { newsLanguages, newsUrl } from "@/lib/news";
 import { POSTER_PARTNERS } from "@/lib/partners";
-import { createAdminClient, isSupabaseAdminConfigured } from "@/lib/supabase/admin";
 
 const BASE_URL = "https://www.savedsouls-foundation.org";
 
@@ -116,18 +119,6 @@ const STATIC_PATHS = [
   "/blog",
 ];
 
-async function getAnimalIds(): Promise<{ dogs: string[]; cats: string[] }> {
-  try {
-    const { dogs, cats } = await fetchAnimalsFromApi();
-    return {
-      dogs: dogs.map((d) => d.id),
-      cats: cats.map((c) => c.id),
-    };
-  } catch {
-    return { dogs: [], cats: [] };
-  }
-}
-
 async function getSponsorAnimalIds(): Promise<{ dogs: string[]; cats: string[] }> {
   try {
     const { dogs, cats } = await fetchSponsorAnimalsFromApi();
@@ -140,63 +131,13 @@ async function getSponsorAnimalIds(): Promise<{ dogs: string[]; cats: string[] }
   }
 }
 
-async function getPublishedPostsFromSupabase(): Promise<
-  { slug: string; lastModified: Date }[]
-> {
-  if (!isSupabaseAdminConfigured()) return [];
-  try {
-    const admin = createAdminClient();
-    const { data: rows, error } = await admin
-      .from("posts")
-      .select("slug, gepubliceerd_op")
-      .in("status", ["published", "Gepubliceerd"])
-      .not("gepubliceerd_op", "is", null)
-      .not("slug", "is", null);
-
-    if (error) {
-      console.error("[sitemap] Supabase posts error:", error.message);
-      return [];
-    }
-
-    return (rows ?? [])
-      .map((row) => {
-        const slug = row.slug?.trim();
-        if (!slug || !row.gepubliceerd_op) return null;
-        const lastModified = new Date(row.gepubliceerd_op);
-        if (Number.isNaN(lastModified.getTime())) return null;
-        return { slug, lastModified };
-      })
-      .filter((row): row is { slug: string; lastModified: Date } => row !== null);
-  } catch (e) {
-    console.error("[sitemap] Supabase posts fetch failed:", e);
-    return [];
-  }
-}
-
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const now = new Date();
-  let dogs: string[] = [];
-  let cats: string[] = [];
-  let sponsorDogs: string[] = [];
-  let sponsorCats: string[] = [];
-  let blogPosts: { slug: string }[] = [];
-  let dbBlogPosts: { slug: string; lastModified: Date }[] = [];
-
-  try {
-    const [animalIds, sponsorIds, supabaseBlogPosts] = await Promise.all([
-      getAnimalIds(),
-      getSponsorAnimalIds(),
-      getPublishedPostsFromSupabase(),
-    ]);
-    dogs = animalIds.dogs;
-    cats = animalIds.cats;
-    sponsorDogs = sponsorIds.dogs;
-    sponsorCats = sponsorIds.cats;
-    dbBlogPosts = supabaseBlogPosts;
-    blogPosts = getAllBlogPosts();
-  } catch {
-    // Bij API/build-fouten toch een bruikbare sitemap leveren (alleen statische paden)
-  }
+  const [animals, sponsorIds, dbPosts] = await Promise.all([
+    getCachedAnimals().catch(() => ({ dogs: [], cats: [] })),
+    getSponsorAnimalIds(),
+    getDbPosts().catch(() => []),
+  ]);
+  const blogPosts = getAllBlogPosts();
 
   const MAIN_PATHS = new Set([
     "",
@@ -228,52 +169,51 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         fullPath === "/neneroyal-thailand" ? "monthly" : "weekly";
       entries.push({
         url: `${BASE_URL}${localePrefix}${path}`,
-        lastModified: now,
         changeFrequency,
         priority,
       });
     }
 
-    const staticBlogSlugs = new Set(blogPosts.map((post) => post.slug));
-
     for (const post of blogPosts) {
-      entries.push({
-        url: `${BASE_URL}${localePrefix}/blog/${post.slug}`,
-        lastModified: now,
-        changeFrequency: "weekly",
-        priority: 0.6,
-      });
+      if (isFacebookPost(post)) continue;
+      entries.push({ url: `${BASE_URL}${localePrefix}/blog/${post.slug}`, lastModified: post.date, priority: 0.6 });
     }
+  }
 
-    for (const post of dbBlogPosts) {
-      if (staticBlogSlugs.has(post.slug)) continue;
-      entries.push({
-        url: `${BASE_URL}${localePrefix}/blog/${post.slug}`,
-        lastModified: post.lastModified,
-        changeFrequency: "weekly",
-        priority: 0.6,
-      });
+  // Sponsorprofielen hebben dezelfde Engelse tekst in elke taal
+  for (const type of ["dog", "cat"] as const) {
+    for (const id of sponsorIds[`${type}s`]) {
+      entries.push({ url: `${BASE_URL}/en/sponsor/${type}/${id}`, changeFrequency: "weekly", priority: 0.5 });
     }
+  }
 
-    // Adopt profile pages are noindex + blocked in robots.txt; only overview is in sitemap via STATIC_PATHS
+  // Eén taal, dus één adres: anders bieden we 21 kopieën van hetzelfde artikel aan
+  const staticSlugs = new Set(blogPosts.map((post) => post.slug));
+  for (const post of blogPosts) {
+    if (!isFacebookPost(post)) continue;
+    entries.push({ url: `${BASE_URL}/${detectPostLanguage(post.message)}/blog/${post.slug}`, lastModified: post.date, priority: 0.5 });
+  }
+  for (const post of dbPosts) {
+    if (staticSlugs.has(post.slug)) continue;
+    const lang = detectPostLanguage(`${post.titel ?? ""}\n${post.inhoud ?? ""}`);
+    entries.push({ url: `${BASE_URL}/${lang}/blog/${post.slug}`, lastModified: post.date, priority: 0.6 });
+  }
 
-    for (const id of sponsorDogs) {
-      entries.push({
-        url: `${BASE_URL}${localePrefix}/sponsor/dog/${id}`,
-        lastModified: now,
-        changeFrequency: "weekly",
-        priority: 0.6,
-      });
+  for (const item of WORLD_NEWS) {
+    for (const lang of NEWS_LANGS) {
+      entries.push({ url: newsUrl(item.id, lang), lastModified: item.published, priority: 0.7, alternates: { languages: newsLanguages(item.id) } });
     }
+  }
 
-    for (const id of sponsorCats) {
-      entries.push({
-        url: `${BASE_URL}${localePrefix}/sponsor/cat/${id}`,
-        lastModified: now,
-        changeFrequency: "weekly",
-        priority: 0.6,
-      });
+  for (const locale of ADOPT_LANDING_LOCALES) {
+    for (const slug of ADOPT_LANDING_SLUGS) {
+      entries.push({ url: `${BASE_URL}/${locale}/adopt/${slug}`, changeFrequency: "daily", priority: 0.9 });
     }
+  }
+
+  // Dierprofielen zijn Engelstalig; alleen dieren met een eigen verhaal
+  for (const a of [...animals.dogs, ...animals.cats].filter(isIndexableProfile)) {
+    entries.push({ url: `${BASE_URL}/en/adopt/${a.type}/${a.id}`, changeFrequency: "weekly", priority: 0.7 });
   }
 
   return entries;

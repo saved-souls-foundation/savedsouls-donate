@@ -137,8 +137,7 @@ export default async function PosterPartnerPage({ params }: Props) {
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
           <Link
             href="/donate"
-            className="inline-flex items-center gap-2 px-8 py-3 rounded-full font-bold text-white shadow-lg hover:scale-105 transition-transform"
-            style={{ backgroundColor: PINK }}
+            className="btn-donate inline-flex items-center gap-2 px-8 py-3 rounded-full font-bold shadow-lg hover:scale-105 transition-transform"
           >
             {t("posterPartnerDonate")}
           </Link>

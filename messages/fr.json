@@ -1552,7 +1552,11 @@
     "typeDog": "Chiens",
     "typeCat": "Chats",
     "clear": "Effacer",
-    "pleaseHelpUs": "Aidez-nous. Avec plus de 300 chiens à notre charge, ils ont vraiment besoin d'être adoptés. Aujourd'hui, nous avons dit au revoir à un chien de 10 ans qui a malheureusement passé ses derniers jours au refuge. Aucun chien ne mérite de finir sa vie sans connaître ce que c'est qu'un vrai foyer."
+    "pleaseHelpUs": "Aidez-nous. Avec plus de 300 chiens à notre charge, ils ont vraiment besoin d'être adoptés. Aujourd'hui, nous avons dit au revoir à un chien de 10 ans qui a malheureusement passé ses derniers jours au refuge. Aucun chien ne mérite de finir sa vie sans connaître ce que c'est qu'un vrai foyer.",
+    "metaTitle": "Adopter un chien ou un chat de Thaïlande | Saved Souls",
+    "heading": "Adoptez un chien ou un chat",
+    "tagline": "Chaque âme mérite un foyer aimant",
+    "metaDescription": "Adoptez un chien, un chiot, un chat ou un chaton sauvé par Saved Souls Foundation à Khon Kaen, en Thaïlande. Photos et histoires de tous les animaux."
   },
   "sponsorPage": {
     "title": "Parrainer un chien ou un chat",
@@ -5293,13 +5297,13 @@
   },
   "emergency": {
     "metaTitle": "Campagne d'urgence — Sauvez la terre pour 350 chiens",
-    "metaDescription": "Nous avons besoin de 100 000 € pour acheter la terre où vivent 350 chiens. 50 sont handicapés. Donnez via GoFundMe — chaque euro compte.",
+    "metaDescription": "Nous avons besoin de 120 000 € pour acheter la terre où vivent 350 chiens. 50 sont handicapés. Donnez via GoFundMe — chaque euro compte.",
     "heroTitle": "Urgent : Sauvez la terre pour 350 chiens",
-    "heroSubtitle": "Nous avons besoin de 100 000 € pour acheter la terre où ils vivent. Sans cela, ils perdent leur foyer. 50 chiens sont handicapés — ils ont besoin de votre aide maintenant.",
+    "heroSubtitle": "Nous avons besoin de 120 000 € pour acheter la terre où ils vivent. Sans cela, ils perdent leur foyer. 50 chiens sont handicapés — ils ont besoin de votre aide maintenant.",
     "heroDonateCta": "Donner maintenant",
     "progressOf": "sur",
     "donationsLabel": "dons",
-    "goalLandTitle": "Acheter la terre — 100 000 €",
+    "goalLandTitle": "Acheter la terre — 120 000 €",
     "goalLandDesc": "Sans cela nous perdons la terre. 350 chiens perdraient leur foyer.",
     "goalFundTitle": "Fonds d'urgence",
     "goalFundDesc": "Nourriture, médicaments et personnel pour 350 chiens.",
@@ -5313,7 +5317,7 @@
     "shareFacebook": "Facebook",
     "shareWhatsApp": "WhatsApp",
     "shareTwitter": "X (Twitter)",
-    "shareText": "Urgent : Aidez à sauver la terre pour 350 chiens à Saved Souls Foundation — 100 000 € nécessaires. Donnez via GoFundMe.",
+    "shareText": "Urgent : Aidez à sauver la terre pour 350 chiens à Saved Souls Foundation — 120 000 € nécessaires. Donnez via GoFundMe.",
     "photoGridAlt1": "Chien secouru à Saved Souls Foundation",
     "photoGridAlt2": "Chien secouru à Saved Souls Foundation"
   },

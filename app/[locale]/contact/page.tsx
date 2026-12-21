@@ -11,10 +11,11 @@ import NewsletterSignup from "@/components/NewsletterSignup";
 const ACCENT_GREEN = "#2aa348";
 const BUTTON_ORANGE = "#2aa348";
 
-export const metadata: Metadata = {
-  title: "Contact | Saved Souls Foundation",
-  description: "Contact Saved Souls Foundation in Khon Kaen, Thailand. Email, phone, address and opening hours.",
-};
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "contactPage" });
+  return { title: `${t("title")} | Saved Souls Foundation`, description: t("subtitle") };
+}
 
 type Props = { params: Promise<{ locale: string }> };
 

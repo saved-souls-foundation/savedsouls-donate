@@ -108,7 +108,7 @@ export default function Hero() {
           facts plainly, so you don&apos;t have to take our word for it.
         </p>
         <div className="ti-hero-actions">
-          <TrackedDonateLink href="/donate" className="ti-btn ti-btn-primary">
+          <TrackedDonateLink href="/donate" className="ti-btn ti-btn-primary !bg-[#ff7a00] !text-[#06164f] hover:!bg-[#ff9330]">
             Support a rescue →
           </TrackedDonateLink>
           <a href="#facts" className="ti-btn ti-btn-ghost">

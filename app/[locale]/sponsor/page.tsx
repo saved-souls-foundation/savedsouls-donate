@@ -247,8 +247,7 @@ export default function SponsorPage() {
             <div className="mt-8 mb-4">
               <TrackedDonateLink
                 href="/donate"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold text-white transition-all hover:scale-105 hover:shadow-lg"
-                style={{ backgroundColor: ACCENT_GREEN }}
+                className="btn-donate inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold transition-all hover:scale-105 hover:shadow-lg"
               >
                 {t("donateCta")}
               </TrackedDonateLink>

@@ -71,8 +71,7 @@ export default function MinorHotelsPage() {
             </a>
             <TrackedDonateLink
               href="/#donate"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-bold text-white transition-all hover:opacity-90 border-2"
-              style={{ backgroundColor: ACCENT_GREEN, borderColor: ACCENT_GREEN }}
+              className="btn-donate inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-bold transition-all"
             >
               {t("ctaDonate")} →
             </TrackedDonateLink>
@@ -84,8 +83,7 @@ export default function MinorHotelsPage() {
           <p className="text-stone-600 dark:text-stone-400 mb-6 max-w-xl mx-auto">{t("ctaText")}</p>
           <TrackedDonateLink
             href="/#donate"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-xl font-bold text-white transition-all hover:opacity-90 text-lg"
-            style={{ backgroundColor: ACCENT_GREEN }}
+            className="btn-donate inline-flex items-center gap-2 px-8 py-4 rounded-xl font-bold transition-all text-lg"
           >
             {t("ctaButton")} →
           </TrackedDonateLink>

@@ -4,6 +4,7 @@
  */
 import { NextResponse } from "next/server";
 import { createAdminClient, isSupabaseAdminConfigured } from "@/lib/supabase/admin";
+import { CAMPAIGN_STATS_ID } from "@/lib/campaign-stats";
 
 export const dynamic = "force-dynamic";
 
@@ -25,8 +26,7 @@ export async function GET() {
   const { data, error } = await admin
     .from("campaign_stats")
     .select("raised_eur, goal_eur, donations, updated_at")
-    .order("updated_at", { ascending: false })
-    .limit(1)
+    .eq("id", CAMPAIGN_STATS_ID)
     .maybeSingle();
 
   if (error) {

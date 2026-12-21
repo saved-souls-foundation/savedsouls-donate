@@ -8,7 +8,6 @@ import Footer from "@/app/components/Footer";
 import TrackedDonateLink from "@/app/components/TrackedDonateLink";
 
 const ACCENT_GREEN = "#2aa348";
-const BUTTON_ORANGE = "#2aa348";
 /** Plaats afbeelding in public/blog/microchipping-hero.webp */
 const HERO_IMAGE = "/blog/microchipping-hero.webp";
 
@@ -78,8 +77,7 @@ export default function MicrochippingPage() {
             </Link>
             <TrackedDonateLink
               href="/donate"
-              className="inline-flex items-center justify-center px-8 py-4 rounded-xl font-bold border-2 transition-all hover:scale-105 hover:shadow-lg"
-              style={{ borderColor: BUTTON_ORANGE, color: BUTTON_ORANGE }}
+              className="btn-donate inline-flex items-center justify-center px-8 py-4 rounded-xl font-bold transition-all hover:scale-105 hover:shadow-lg"
             >
               {tCommon("donate")}
             </TrackedDonateLink>

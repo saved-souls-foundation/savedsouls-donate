@@ -8,7 +8,6 @@ import Footer from "@/app/components/Footer";
 import TrackedDonateLink from "@/app/components/TrackedDonateLink";
 
 const ACCENT_GREEN = "#2aa348";
-const BUTTON_ORANGE = "#2aa348";
 /** Plaats afbeelding in public/blog/overheating-hero.webp */
 const HERO_IMAGE = "/blog/overheating-hero.webp";
 
@@ -75,8 +74,7 @@ export default function OverheatingPage() {
           <p className="text-stone-600 dark:text-stone-400 mb-6">{t("ctaText")}</p>
           <TrackedDonateLink
             href="/donate"
-            className="inline-flex items-center justify-center px-8 py-4 rounded-xl font-bold text-white transition-all hover:scale-105 hover:shadow-lg"
-            style={{ backgroundColor: ACCENT_GREEN }}
+            className="btn-donate inline-flex items-center justify-center px-8 py-4 rounded-xl font-bold transition-all hover:scale-105 hover:shadow-lg"
           >
             {tCommon("donate")}
           </TrackedDonateLink>

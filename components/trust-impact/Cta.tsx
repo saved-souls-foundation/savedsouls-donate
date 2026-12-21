@@ -37,7 +37,7 @@ export default function Cta() {
         <Reveal>
           <div className="ti-cta-row">
             <div className="ti-hero-actions justify-center md:justify-start">
-              <TrackedDonateLink href="/donate" className="ti-btn ti-btn-primary !bg-ink hover:!bg-[#0d1a17]">
+              <TrackedDonateLink href="/donate" className="ti-btn ti-btn-primary !bg-[#ff7a00] !text-[#06164f] hover:!bg-[#ff9330]">
                 Donate now →
               </TrackedDonateLink>
               <Link href="/sponsor" className="ti-btn ti-btn-ghost !border-[rgba(247,241,227,0.5)]">

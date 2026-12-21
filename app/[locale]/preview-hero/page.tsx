@@ -10,7 +10,6 @@ import { Link } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
 
 const ACCENT_GREEN = "#2aa348";
-const BUTTON_ORANGE = "#2aa348";
 
 const HERO_IMAGES = [
   { src: "/team-dogs.webp", alt: "Saved Souls team at the sanctuary" },
@@ -102,8 +101,7 @@ export default function PreviewHeroPage() {
                   href="https://paypal.me/savedsoulsfoundation"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center px-8 py-3 rounded-xl font-semibold text-white text-base transition-all hover:scale-105 hover:shadow-lg"
-                  style={{ backgroundColor: BUTTON_ORANGE }}
+                  className="btn-donate inline-flex items-center justify-center px-8 py-3 rounded-xl font-semibold text-base transition-all hover:scale-105 hover:shadow-lg"
                 >
                   {tHome("cta")}
                 </a>

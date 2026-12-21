@@ -1552,7 +1552,11 @@
     "typeDog": "Chó",
     "typeCat": "Mèo",
     "clear": "Xóa",
-    "pleaseHelpUs": "Vui lòng giúp chúng tôi. Với hơn 300 con chó đang chăm sóc, chúng thực sự cần được nhận nuôi. Hôm nay, chúng tôi đã nói lời tạm biệt với một con chó 10 tuổi, người đã đáng tiếc dành những ngày cuối cùng của nó tại trại. Không có con chó nào xứng đáng kết thúc cuộc đời của mình mà không biết cảm giác của một ngôi nhà thực sự."
+    "pleaseHelpUs": "Vui lòng giúp chúng tôi. Với hơn 300 con chó đang chăm sóc, chúng thực sự cần được nhận nuôi. Hôm nay, chúng tôi đã nói lời tạm biệt với một con chó 10 tuổi, người đã đáng tiếc dành những ngày cuối cùng của nó tại trại. Không có con chó nào xứng đáng kết thúc cuộc đời của mình mà không biết cảm giác của một ngôi nhà thực sự.",
+    "metaTitle": "Nhận nuôi chó mèo từ Thái Lan | Saved Souls",
+    "heading": "Nhận nuôi một chú chó hoặc mèo",
+    "tagline": "Mỗi sinh linh đều xứng đáng có một mái ấm",
+    "metaDescription": "Nhận nuôi chó, chó con, mèo hoặc mèo con được Saved Souls Foundation cứu hộ tại Khon Kaen, Thái Lan. Xem ảnh và câu chuyện của từng bé."
   },
   "sponsorPage": {
     "title": "Tài trợ một chú chó hoặc mèo",
@@ -5297,7 +5301,7 @@
     "heroDonateCta": "Quyên Góp Khẩn Cấp ❤️",
     "progressOf": "trên",
     "donationsLabel": "quyên góp",
-    "goalLandTitle": "Mua đất đai — €100,000",
+    "goalLandTitle": "Mua đất đai — €120,000",
     "goalLandDesc": "Nếu không có điều này, chúng tôi sẽ mất đất đai. 350 chú chó sẽ mất nhà.",
     "goalFundTitle": "Quỹ khẩn cấp",
     "goalFundDesc": "Thức ăn, thuốc và nhân viên cho 350 chú chó.",
@@ -5311,7 +5315,7 @@
     "shareFacebook": "Facebook",
     "shareWhatsApp": "WhatsApp",
     "shareTwitter": "X (Twitter)",
-    "shareText": "Khẩn cấp: Giúp cứu đất đai cho 350 chú chó tại Saved Souls Foundation — cần €100,000. Quyên góp qua GoFundMe.",
+    "shareText": "Khẩn cấp: Giúp cứu đất đai cho 350 chú chó tại Saved Souls Foundation — cần €120,000. Quyên góp qua GoFundMe.",
     "photoGridAlt1": "Chú chó được cứu tại Saved Souls Foundation",
     "photoGridAlt2": "Chú chó được cứu tại Saved Souls Foundation"
   },

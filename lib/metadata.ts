@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 
-const BASE_URL = "https://www.savedsouls-foundation.org";
-const LOCALES = ["nl", "en", "es", "ru", "th", "de", "fr", "pl", "sv", "cs", "de-CH", "ko", "ja", "da", "no", "zh-TW", "it", "pt-BR"] as const;
+import { routing } from "@/i18n/routing";
+
+export const SITE_URL = "https://www.savedsouls-foundation.org";
+const BASE_URL = SITE_URL;
 
 /**
  * Genereert hreflang-alternates voor meertalige SEO.
@@ -10,12 +12,14 @@ const LOCALES = ["nl", "en", "es", "ru", "th", "de", "fr", "pl", "sv", "cs", "de
  */
 export function alternatesForPath(
   pathWithoutLocale: string,
-  currentLocale: string
+  currentLocale: string,
+  /** Alleen de talen waarin de pagina echt bestaat. */
+  locales: readonly string[] = routing.locales
 ): Metadata["alternates"] {
   const path = pathWithoutLocale === "/" ? "" : pathWithoutLocale.startsWith("/") ? pathWithoutLocale : `/${pathWithoutLocale}`;
   const pathSegment = path === "" ? "" : path;
   const languages: Record<string, string> = {};
-  for (const locale of LOCALES) {
+  for (const locale of locales) {
     languages[locale] = `${BASE_URL}/${locale}${pathSegment}`;
   }
   languages["x-default"] = `${BASE_URL}/en${pathSegment}`;

@@ -10,6 +10,8 @@ const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
 const SITE = "https://www.savedsouls-foundation.org";
 const HREFLANG_LOCALES = ["nl", "en", "es", "ru", "th", "de", "de-CH", "fr", "pl", "sv", "cs", "ko", "ja", "da", "no", "zh-TW", "it", "pt-BR", "zh", "ms", "vi"];
 const LOCALE_RE = "nl|en|pt-BR|de-CH|de|es|th|ru|fr|pl|sv|cs|ko|ja|da|no|zh-TW|it|zh|ms|vi";
+// Deze pagina's bestaan niet in elke taal en zetten hun canonical/hreflang zelf in de HTML
+const OWN_CANONICAL = "(?!blog/|news/|adopt/(?:dog|cat|dogs|cats|puppies)(?:/|$))";
 function seoLinkHeader(rest: string) {
   const parts = [`<${SITE}/:locale${rest}>; rel="canonical"`];
   for (const l of HREFLANG_LOCALES) parts.push(`<${SITE}/${l}${rest}>; rel="alternate"; hreflang="${l}"`);
@@ -50,7 +52,7 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       { source: `/:locale(${LOCALE_RE})`, headers: [{ key: "Link", value: seoLinkHeader("") }] },
-      { source: `/:locale(${LOCALE_RE})/:path+`, headers: [{ key: "Link", value: seoLinkHeader("/:path+") }] },
+      { source: `/:locale(${LOCALE_RE})/:path(${OWN_CANONICAL}.+)`, headers: [{ key: "Link", value: seoLinkHeader("/:path") }] },
       {
         source: "/_next/static/:path*",
         headers: [

@@ -65,7 +65,7 @@ export default function Faq() {
                     <p className="ti-faq-inline-cta__text">
                       Convinced? Every answer above is backed by a dog waiting for you.
                     </p>
-                    <TrackedDonateLink href="/donate" className="ti-btn ti-btn-primary ti-btn-sm">
+                    <TrackedDonateLink href="/donate" className="ti-btn ti-btn-primary ti-btn-sm !bg-[#ff7a00] !text-[#06164f] hover:!bg-[#ff9330]">
                       Donate now →
                     </TrackedDonateLink>
                   </aside>
@@ -84,7 +84,7 @@ export default function Faq() {
                 <Link href="/contact" className="ti-btn ti-btn-ghost ti-btn-sm ti-faq-outro__btn">
                   Ask us directly
                 </Link>
-                <TrackedDonateLink href="/donate" className="ti-btn ti-btn-primary ti-btn-sm">
+                <TrackedDonateLink href="/donate" className="ti-btn ti-btn-primary ti-btn-sm !bg-[#ff7a00] !text-[#06164f] hover:!bg-[#ff9330]">
                   Support a rescue
                 </TrackedDonateLink>
               </div>

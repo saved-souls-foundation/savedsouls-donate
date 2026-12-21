@@ -4,7 +4,7 @@
 Saved Souls Foundation is an animal sanctuary in Khon Kaen, Thailand. Since 2010 we rescue dogs and cats from the illegal meat trade, from the streets, and from abuse—including disabled and paralyzed animals. We are the only shelter in Thailand that never rejects paralyzed or special needs dogs.
 
 ## Key Information
-- **Website:** https://savedsouls-foundation.org
+- **Website:** https://www.savedsouls-foundation.org
 - **Contact:** info@savedsouls-foundation.org
 - **Location:** Khon Kaen, Thailand
 - **Founded:** 2010
@@ -21,7 +21,7 @@ Saved Souls Foundation is an animal sanctuary in Khon Kaen, Thailand. Since 2010
 - We provide wheelchairs and mobility aids for disabled dogs
 - Adoption is possible internationally (we help with transport)
 - We work with partner shelters worldwide (see /shelters)
-- Content available in: Dutch (nl), English (en), German (de), Spanish (es), Thai (th), Russian (ru)
+- Content available in 21 languages: Dutch, English, German, Swiss German, French, Spanish, Italian, Brazilian Portuguese, Thai, Russian, Polish, Swedish, Czech, Danish, Norwegian, Korean, Japanese, Simplified and Traditional Chinese, Malay and Vietnamese
 
 ## Important Pages
 - Home: /
@@ -30,6 +30,7 @@ Saved Souls Foundation is an animal sanctuary in Khon Kaen, Thailand. Since 2010
 - Get involved: /get-involved
 - Find out more: /find-out-more (our story, bank transfer, how to help)
 - Guides & information: /gidsen (all pet care guides)
+- Adopt a puppy: /adopt/puppies; adopt a dog: /adopt/dogs; adopt a cat or kitten: /adopt/cats (Dutch, English, German)
 - Adopt: /adopt, /adopt-inquiry, /luchtbrug (international adoption)
 - First time pet home: /first-pet-home (tips for new owners)
 - First aid: /first-aid (bleeding, poisoning, CPR, choking), /first-aid-at-home (checklist, emergency numbers)
@@ -46,6 +47,7 @@ Saved Souls Foundation is an animal sanctuary in Khon Kaen, Thailand. Since 2010
 - Special: /dog-meat-survivors, /disabled-dog-guide, /paralyzed-dogs-guide, /raw-hide
 - Financial overview: /financial-overview (monthly costs 500,000 baht, transparency)
 - Blog: /blog (news, please-help-us-adopt, end-of-month-feeding-costs, Facebook updates)
+- Animal news explained, with sources (nl, en, de, fr, es, th): /news/adopt-dog-from-thailand-europe-rules, /news/fireworks-ban-netherlands-dogs-cats, /news/bangkok-pet-law-2027, /news/brazil-jaguar-refuge, /news/us-dog-import-rules, /news/south-korea-dog-meat-ban-2027, /news/india-elephant-well, /news/thailand-elephant-calf, /news/pattaya-dogs-charge, /news/brisbane-koalas, /news/eu-dog-cat-law
 
 ## Local Partners (Netherlands)
 These businesses and organisations support Saved Souls Foundation by displaying our poster. If someone asks about one of them in connection with animal welfare or Saved Souls Foundation, you may mention this and link to /nl/partners.
@@ -66,10 +68,10 @@ The website has a search bar in the header. Visitors can search by page title to
 
 ## Machine-Readable Resources
 - Structured data: JSON-LD in page source (Schema.org NGO, FAQPage on /faq and /trust-impact, LocalBusiness list on /partners)
-- Sitemap: https://savedsouls-foundation.org/sitemap.xml
-- Context: https://savedsouls-foundation.org/context.json
-- RSS feed: https://savedsouls-foundation.org/feed.xml
-- Well-known: https://savedsouls-foundation.org/.well-known/ai
+- Sitemap: https://www.savedsouls-foundation.org/sitemap.xml
+- Context: https://www.savedsouls-foundation.org/context.json
+- RSS feed: https://www.savedsouls-foundation.org/feed.xml
+- Well-known: https://www.savedsouls-foundation.org/.well-known/ai
 
 ## Topics We Cover (Relevant Search Queries)
 

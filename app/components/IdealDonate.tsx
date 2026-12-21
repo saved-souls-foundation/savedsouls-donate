@@ -56,8 +56,7 @@ export default function IdealDonate() {
           href="https://donorbox.org/saved-souls-foundation-donation"
           target="_blank"
           rel="noopener noreferrer"
-          className="w-full flex items-center justify-center gap-2 py-4 rounded-xl font-semibold text-white text-base transition-all hover:scale-[1.02] hover:opacity-90"
-          style={{ backgroundColor: "#2aa348" }}
+          className="btn-donate w-full flex items-center justify-center gap-2 py-4 rounded-xl font-semibold text-base transition-all hover:scale-[1.02]"
         >
           ♥ Word maandelijkse zielenredder →
         </a>

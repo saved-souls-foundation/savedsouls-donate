@@ -8,7 +8,6 @@ import Footer from "@/app/components/Footer";
 import TrackedDonateLink from "@/app/components/TrackedDonateLink";
 
 const ACCENT_GREEN = "#2aa348";
-const BUTTON_ORANGE = "#2aa348";
 
 const BARF_WIKI_URL = "https://en.wikipedia.org/wiki/Raw_feeding";
 
@@ -559,8 +558,7 @@ export default function NutritionPage() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <TrackedDonateLink
                 href="/#donate"
-                className="inline-flex items-center justify-center px-8 py-4 rounded-xl font-bold text-white transition-all hover:scale-105 hover:shadow-lg"
-                style={{ backgroundColor: BUTTON_ORANGE }}
+                className="btn-donate inline-flex items-center justify-center px-8 py-4 rounded-xl font-bold transition-all hover:scale-105 hover:shadow-lg"
               >
                 {t("donateCtaButton")}
               </TrackedDonateLink>

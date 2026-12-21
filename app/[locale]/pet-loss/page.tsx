@@ -65,8 +65,7 @@ export default function PetLossPage() {
           <p className="text-stone-600 dark:text-stone-400 mb-6 max-w-xl mx-auto">{t("memorialText")}</p>
           <TrackedDonateLink
             href="/donate"
-            className="inline-flex items-center justify-center px-8 py-4 rounded-xl font-bold text-white transition-all hover:scale-105 hover:shadow-lg"
-            style={{ backgroundColor: ACCENT_GREEN }}
+            className="btn-donate inline-flex items-center justify-center px-8 py-4 rounded-xl font-bold transition-all hover:scale-105 hover:shadow-lg"
           >
             {t("memorialCta")}
           </TrackedDonateLink>
@@ -82,8 +81,7 @@ export default function PetLossPage() {
           </Link>
           <TrackedDonateLink
             href="/donate"
-            className="inline-flex items-center justify-center px-6 py-3 rounded-xl font-semibold text-white transition-opacity hover:opacity-90"
-            style={{ backgroundColor: ACCENT_GREEN }}
+            className="btn-donate inline-flex items-center justify-center px-6 py-3 rounded-xl font-semibold"
           >
             {tCommon("donate")}
           </TrackedDonateLink>

@@ -5,7 +5,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "travelWithPet" });
   return {
-    title: `${t("metaTitle")} | Saved Souls Foundation`,
+    title: t("metaTitle"),
     description: t("metaDescription"),
     openGraph: { title: t("metaTitle"), description: t("metaDescription") },
   };

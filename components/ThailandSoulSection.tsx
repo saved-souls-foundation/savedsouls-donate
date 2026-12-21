@@ -57,7 +57,7 @@ export default function ThailandSoulSection({
               </Link>
               <a
                 href={`/${locale}/donate`}
-                className="inline-flex items-center justify-center px-7 py-3.5 rounded-full text-base font-semibold border-2 border-white/40 text-white transition-colors hover:bg-white/10"
+                className="btn-donate inline-flex items-center justify-center px-7 py-3.5 rounded-full text-base font-semibold transition-colors"
               >
                 {t("ctaSecondary", { name: heroAnimal.name })}
               </a>

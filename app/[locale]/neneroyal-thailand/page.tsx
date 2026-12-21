@@ -266,8 +266,7 @@ export default async function NeneroyalThailandPage({ params }: Props) {
             <p className="not-prose">
               <a
                 href={`/${locale}/donate`}
-                className="inline-flex items-center justify-center px-8 py-4 rounded-full text-base font-semibold text-white shadow-lg hover:opacity-95"
-                style={{ backgroundColor: "#7B1010" }}
+                className="btn-donate inline-flex items-center justify-center px-8 py-4 rounded-full text-base font-semibold shadow-lg"
               >
                 {tNeneroyal("ssfCta")}
               </a>

@@ -93,8 +93,7 @@ export default function KofiStyleDonate() {
               onClick={() => {
                 gtagReportConversion("https://paypal.me/savedsoulsfoundation", { navigate: "new-tab" });
               }}
-              className="w-full py-3 px-4 rounded-xl font-semibold text-white transition-all hover:opacity-90"
-              style={{ backgroundColor: "#2aa348" }}
+              className="btn-donate w-full py-3 px-4 rounded-xl font-semibold transition-all"
             >
               {t("monthlyCta")}
             </button>
@@ -173,8 +172,7 @@ export default function KofiStyleDonate() {
             <button
               type="submit"
               disabled={!isValid}
-              className="w-full py-3.5 rounded-xl font-bold text-white transition-all hover:opacity-90 disabled:opacity-50 disabled:cursor-not-allowed"
-              style={{ backgroundColor: "#2aa348" }}
+              className="w-full py-3.5 rounded-xl font-bold btn-donate disabled:opacity-50 disabled:cursor-not-allowed"
             >
               {isThai ? t("tipButtonThb", { amount: effectiveAmount.toLocaleString("th-TH") }) : t("tipButton", { amount: effectiveAmount })}
             </button>

@@ -40,7 +40,6 @@ const AdoptCatIcon = Cat;
 
 type SiteHeaderProps = {
   scrollToSection?: (id: string) => void;
-  scrollY?: number;
 };
 
 const ICON_GREEN = "#2d7a3a";
@@ -48,7 +47,7 @@ const CHEVRON_GRAY = "#d1d5db";
 
 /** Vaste classNames voor header-rechterkant om hydration mismatch te voorkomen (server/client moeten identiek zijn) */
 const HEADER_RIGHT_WRAPPER = "flex items-center gap-2 md:gap-6 shrink-0";
-const HEADER_DESKTOP_ACTIONS = "hidden md:flex items-center gap-6 lg:gap-8";
+const HEADER_DESKTOP_ACTIONS = "hidden min-[1100px]:flex items-center gap-4 xl:gap-6";
 const LANG_DROPDOWN_PANEL =
   "absolute right-0 top-full mt-2 bg-white rounded-2xl shadow-xl border border-stone-100 p-2 min-w-[180px] z-[200]";
 const LANG_DROPDOWN_PANEL_MOBILE = `${LANG_DROPDOWN_PANEL} max-h-[60vh] overflow-y-auto overscroll-contain`;
@@ -100,7 +99,7 @@ const LOCALE_FLAGS: Record<string, string> = {
   vi: "🇻🇳",
 };
 
-export default function SiteHeader({ scrollToSection, scrollY = 999 }: SiteHeaderProps) {
+export default function SiteHeader({ scrollToSection }: SiteHeaderProps) {
   const pathname = usePathname();
   const router = useRouter();
   const locale = useLocale();
@@ -168,23 +167,17 @@ export default function SiteHeader({ scrollToSection, scrollY = 999 }: SiteHeade
     }
   };
 
-  const [mounted, setMounted] = useState(false);
-  useEffect(() => { setMounted(true); }, []);
-  const isHomePage = !!scrollToSection;
-  const isOverlay = mounted && isHomePage && scrollY < 80;
 
-  const textOverlay = "text-white hover:text-white/90";
-  const textScrolled = "text-[#1a1a1a] dark:text-stone-100 hover:text-stone-600 dark:hover:text-stone-300";
+  const navText = "text-[#1a1a1a] dark:text-stone-100 hover:text-stone-600 dark:hover:text-stone-300";
 
-  const navBg = isOverlay
-    ? "bg-transparent border-transparent shadow-none"
-    : "bg-white dark:bg-stone-900 border-stone-200/80 dark:border-stone-700/80 shadow-[0_2px_12px_rgba(0,0,0,0.08)] dark:shadow-[0_2px_12px_rgba(0,0,0,0.3)]";
+  const navBg =
+    "bg-white dark:bg-stone-900 border-stone-200/80 dark:border-stone-700/80 shadow-[0_2px_12px_rgba(0,0,0,0.08)] dark:shadow-[0_2px_12px_rgba(0,0,0,0.3)]";
 
   return (
     <>
       <style
         dangerouslySetInnerHTML={{
-          __html: `@keyframes ss-pulse-icon{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.6;transform:scale(0.88)}}.ss-pulse-icon{animation:ss-pulse-icon 2.4s ease-in-out infinite;display:inline-flex}@keyframes heartbeat{0%,100%{transform:scale(1)}14%{transform:scale(1.2)}28%{transform:scale(1)}42%{transform:scale(1.15)}70%{transform:scale(1)}}.mobile-donate-btn{background-color:#E87B3A}.mobile-donate-btn:hover{background-color:#d06a2a}`,
+          __html: `@keyframes ss-pulse-icon{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.6;transform:scale(0.88)}}.ss-pulse-icon{animation:ss-pulse-icon 2.4s ease-in-out infinite;display:inline-flex}@keyframes heartbeat{0%,100%{transform:scale(1)}14%{transform:scale(1.2)}28%{transform:scale(1)}42%{transform:scale(1.15)}70%{transform:scale(1)}}.mobile-donate-btn{background-color:#ff7a00;color:#06164f}.mobile-donate-btn:hover{background-color:#ff9330}`,
         }}
       />
       <nav
@@ -212,21 +205,13 @@ export default function SiteHeader({ scrollToSection, scrollY = 999 }: SiteHeade
           <span className="flex flex-col leading-tight" suppressHydrationWarning>
             <span
               suppressHydrationWarning
-              className={`font-semibold text-sm md:text-base whitespace-nowrap ${
-                mounted
-                  ? isOverlay ? "text-white" : "text-[#1a1a1a] dark:text-stone-100"
-                  : "text-[#1a1a1a] dark:text-stone-100"
-              }`}
+              className={`font-semibold text-sm md:text-base whitespace-nowrap text-[#1a1a1a] dark:text-stone-100`}
             >
               Saved Souls
             </span>
             <span
               suppressHydrationWarning
-              className={`font-normal text-[10px] md:text-xs whitespace-nowrap tracking-wide ${
-                mounted
-                  ? isOverlay ? "text-white/70" : "opacity-70 text-[#1a1a1a] dark:text-stone-100"
-                  : "opacity-70 text-[#1a1a1a] dark:text-stone-100"
-              }`}
+              className={`font-normal text-[10px] md:text-xs whitespace-nowrap tracking-wide opacity-70 text-[#1a1a1a] dark:text-stone-100`}
             >
               Foundation
             </span>
@@ -234,7 +219,7 @@ export default function SiteHeader({ scrollToSection, scrollY = 999 }: SiteHeade
         </Link>
 
         {/* Center: Nav links (desktop only) – overflow-visible zodat dropdowns niet worden afgeknipt */}
-        <div className="hidden md:flex items-center justify-center gap-2 lg:gap-3 flex-1 min-w-0 overflow-visible">
+        <div className="hidden min-[1100px]:flex items-center justify-center gap-3 xl:gap-5 flex-1 min-w-0 overflow-visible">
           <NavDropdown
             label={tNav("aboutUsNav")}
             layout="involved"
@@ -253,7 +238,7 @@ export default function SiteHeader({ scrollToSection, scrollY = 999 }: SiteHeade
                 ))}
               </div>
             }
-            buttonClassName={`text-xs md:text-sm font-medium transition-colors duration-300 hover:underline underline-offset-4 flex items-center gap-0.5 ${isOverlay ? textOverlay : textScrolled}`}
+            buttonClassName={`text-xs md:text-sm font-medium whitespace-nowrap transition-colors duration-300 hover:underline underline-offset-4 flex items-center gap-0.5 ${navText}`}
             align="left"
             open={isOverOnsOpen}
             onOpenChange={(open) => setOpenMenu(open ? "over-ons" : null)}
@@ -267,7 +252,7 @@ export default function SiteHeader({ scrollToSection, scrollY = 999 }: SiteHeade
               { href: "/adopt?type=cat", label: t("menuAdoptCat"), description: t("menuAdoptCatSubtext"), icon: AdoptCatIcon, iconBg: "#f0f7ff", badgeLabel: tNav("badgeCats"), badgeBg: "#e8f5ec", badgeColor: "#1a5c2e" },
             ]}
             bottomCta={{ href: "/adopt", label: t("menuAdoptMain"), subtext: tNav("adoptFooter") }}
-            buttonClassName={`text-xs md:text-sm font-medium transition-colors duration-300 hover:underline underline-offset-4 flex items-center gap-0.5 ${isOverlay ? textOverlay : textScrolled}`}
+            buttonClassName={`text-xs md:text-sm font-medium whitespace-nowrap transition-colors duration-300 hover:underline underline-offset-4 flex items-center gap-0.5 ${navText}`}
             align="left"
             dropdownStyle={{ zIndex: 200 }}
           />
@@ -275,14 +260,14 @@ export default function SiteHeader({ scrollToSection, scrollY = 999 }: SiteHeade
             label={t("getInvolved")}
             layout="two-col"
             items={getInvolvedItems}
-            buttonClassName={`text-xs md:text-sm font-medium transition-colors duration-300 hover:underline underline-offset-4 flex items-center gap-0.5 ${isOverlay ? textOverlay : textScrolled}`}
+            buttonClassName={`text-xs md:text-sm font-medium whitespace-nowrap transition-colors duration-300 hover:underline underline-offset-4 flex items-center gap-0.5 ${navText}`}
             align="right"
             bottomCta={{ href: "/donate", label: t("menuDonateNow"), subtext: t("menuDonateSubtext") }}
             dropdownStyle={{ zIndex: 200 }}
           />
           <Link
             href="/contact"
-            className={`text-xs md:text-sm font-medium transition-colors duration-300 hover:underline underline-offset-4 ${isOverlay ? textOverlay : textScrolled}`}
+            className={`text-xs md:text-sm font-medium whitespace-nowrap transition-colors duration-300 hover:underline underline-offset-4 ${navText}`}
           >
             {t("contact")}
           </Link>
@@ -292,17 +277,13 @@ export default function SiteHeader({ scrollToSection, scrollY = 999 }: SiteHeade
         <div className={HEADER_RIGHT_WRAPPER} suppressHydrationWarning>
           {/* Desktop: search, language, soul saver, donate */}
           <div className={HEADER_DESKTOP_ACTIONS} suppressHydrationWarning>
-            <SiteSearch desktopIconOnly overlay={mounted ? isOverlay : false} />
+            <SiteSearch desktopIconOnly />
             {/* Inline language switcher – globe + flag + dropdown */}
             <div ref={langRefDesktop} className="relative">
               <button
                 type="button"
                 onClick={() => setLangOpen((o) => !o)}
-                className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl border transition-all text-sm font-medium ${
-                  isOverlay
-                    ? "backdrop-blur-sm bg-white/10 border-white/20 text-white"
-                    : "bg-white/80 border-stone-200 text-stone-700"
-                }`}
+                className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl border transition-all text-sm font-medium bg-white/80 border-stone-200 text-stone-700`}
                 aria-expanded={langOpen}
                 aria-haspopup="listbox"
               >
@@ -333,75 +314,34 @@ export default function SiteHeader({ scrollToSection, scrollY = 999 }: SiteHeade
                 </div>
               )}
             </div>
-            <Link
-              href="/emergency"
-              className="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-xl text-sm font-medium text-white transition-all hover:scale-[1.02]"
-              style={{ backgroundColor: "#C0392B" }}
-            >
-              <span className="w-1.5 h-1.5 rounded-full bg-white shrink-0 animate-pulse" aria-hidden />
-              <svg width="36" height="14" viewBox="0 0 36 14" className="shrink-0" aria-hidden style={{ overflow: "visible" }}>
-                <polyline
-                  points="0,7 4,7 6,2 8,12 10,2 12,7 16,7 20,7 22,2 24,12 26,2 28,7 36,7"
-                  fill="none"
-                  stroke="white"
-                  strokeWidth="1.5"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeDasharray="60"
-                  strokeDashoffset="0"
-                  style={{ animation: "ecg-scroll 1.8s linear infinite" }}
-                />
-              </svg>
-              <span style={{ display: "flex", flexDirection: "column", lineHeight: 1.2 }}>
-                <span style={{ fontSize: "13px", fontWeight: 600 }}>
-                  {t("menuEmergency") ?? "Noodhulp"}
-                </span>
-                <span style={{ fontSize: "10px", opacity: 0.75 }}>
-                  {t("menuEmergencySub") ?? "350 honden in gevaar"}
-                </span>
-              </span>
+            <Link href="/emergency" className={`text-sm font-medium whitespace-nowrap hover:underline underline-offset-4 ${navText}`}>
+              {t("menuEmergency")}
             </Link>
-            <Link
-              href="/get-involved"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium border-2 transition-opacity hover:opacity-90"
-              style={{
-                borderColor: isOverlay ? "white" : "#1a5c2e",
-                color: isOverlay ? "white" : "#1a5c2e",
-                backgroundColor: "transparent"
-              }}
-              suppressHydrationWarning
-            >
-              <span suppressHydrationWarning>
-                {locale === "nl" ? "Vrijwilliger" : locale === "de" ? "Freiwilliger" : locale === "es" ? "Voluntario" : locale === "fr" ? "Bénévole" : locale === "ru" ? "Волонтёр" : locale === "th" ? "อาสาสมัคร" : "Volunteer"}
-              </span>
+            <Link href="/get-involved" className={`hidden xl:inline text-sm font-medium whitespace-nowrap hover:underline underline-offset-4 ${navText}`}>
+              {locale === "nl" ? "Vrijwilliger" : locale === "de" ? "Freiwilliger" : locale === "es" ? "Voluntario" : locale === "fr" ? "Bénévole" : locale === "ru" ? "Волонтёр" : locale === "th" ? "อาสาสมัคร" : "Volunteer"}
             </Link>
             <a
               href={`/${locale}/donate`}
-              className="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-full text-sm font-semibold transition-all hover:scale-[1.02] hover:opacity-90 text-white"
-              style={{ backgroundColor: "#7B1010" }}
+              className="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-full text-sm font-semibold whitespace-nowrap transition-colors bg-[#ff7a00] text-[#06164f] hover:bg-[#ff9330]"
               title={t("donateTooltip")}
               onClick={(e) => {
                 e.preventDefault();
                 gtagReportConversion(resolveDonationNavigationUrl("/donate", locale));
               }}
             >
-              <span style={{ display: "inline-block", animation: "heartbeat 2.5s ease-in-out infinite" }}>
-                <Heart className="w-4 h-4 shrink-0 fill-white stroke-white" aria-hidden />
-              </span>
+              <Heart className="w-4 h-4 shrink-0 fill-current" aria-hidden />
               {t("donate")}
             </a>
           </div>
           {/* Mobile: search, language, hamburger */}
-          <div className="flex md:hidden items-center gap-1.5 shrink-0">
-            <SiteSearch mobileIcon overlay={isOverlay} />
+          <div className="flex min-[1100px]:hidden items-center gap-1.5 shrink-0">
+            <SiteSearch mobileIcon />
             {/* Mobile language switcher – same globe dropdown */}
             <div ref={langRefMobile} className="relative">
               <button
                 type="button"
                 onClick={() => setLangOpen((o) => !o)}
-                className={`flex items-center gap-1.5 px-2 py-1.5 rounded-xl border transition-all text-sm font-medium ${
-                  isOverlay ? "backdrop-blur-sm bg-white/10 border-white/20 text-white" : "bg-white/80 border-stone-200 text-stone-700"
-                }`}
+                className={`flex items-center gap-1.5 px-2 py-1.5 rounded-xl border transition-all text-sm font-medium bg-white/80 border-stone-200 text-stone-700`}
                 aria-expanded={langOpen}
               >
                 <Globe className="w-4 h-4 shrink-0" aria-hidden />
@@ -428,11 +368,7 @@ export default function SiteHeader({ scrollToSection, scrollY = 999 }: SiteHeade
             <button
               type="button"
               onClick={() => setMobileMenuOpen((o) => !o)}
-              className={`p-2 rounded-lg border transition-colors duration-300 ${
-                isOverlay
-                  ? "border-white/60 bg-white/10 text-white"
-                  : "border-stone-300 dark:border-stone-600 bg-stone-100 dark:bg-stone-800 text-stone-600 dark:text-stone-400"
-              }`}
+              className={`p-2 rounded-lg border transition-colors duration-300 border-stone-300 dark:border-stone-600 bg-stone-100 dark:bg-stone-800 text-stone-600 dark:text-stone-400`}
               aria-label={mobileMenuOpen ? tHome("menuClose") : tHome("menuOpen")}
               aria-expanded={mobileMenuOpen}
             >
@@ -452,7 +388,7 @@ export default function SiteHeader({ scrollToSection, scrollY = 999 }: SiteHeade
       <button
         type="button"
         onClick={closeMobileMenu}
-        className={`md:hidden fixed inset-0 top-14 z-[45] bg-black/40 backdrop-blur-sm transition-opacity duration-200 ${
+        className={`min-[1100px]:hidden fixed inset-0 top-14 md:top-16 z-[45] bg-black/40 backdrop-blur-sm transition-opacity duration-200 ${
           mobileMenuOpen ? "opacity-100" : "opacity-0 pointer-events-none"
         }`}
         aria-hidden
@@ -460,7 +396,7 @@ export default function SiteHeader({ scrollToSection, scrollY = 999 }: SiteHeade
 
       {/* Mobile dropdown menu – category cards */}
       <div
-        className={`md:hidden fixed inset-x-0 top-14 z-[46] max-h-[calc(100vh-56px)] overflow-y-auto bg-white transition-opacity duration-300 ease-out ${
+        className={`min-[1100px]:hidden fixed inset-x-0 top-14 md:top-16 z-[46] max-h-[calc(100vh-56px)] overflow-y-auto bg-white transition-opacity duration-300 ease-out ${
           mobileMenuOpen ? "opacity-100 visible" : "opacity-0 invisible pointer-events-none"
         }`}
       >
@@ -501,14 +437,14 @@ export default function SiteHeader({ scrollToSection, scrollY = 999 }: SiteHeade
             <TrackedDonateLink
               href="/donate"
               onClick={() => closeMobileMenu()}
-              className="mobile-donate-btn flex items-center gap-3 px-4 py-3.5 rounded-2xl active:opacity-90 transition-colors text-white mb-6"
+              className="mobile-donate-btn flex items-center gap-3 px-4 py-3.5 rounded-2xl active:opacity-90 transition-colors mb-6"
             >
-              <Heart size={18} className="shrink-0 text-white" aria-hidden />
+              <Heart size={18} className="shrink-0" aria-hidden />
               <div className="flex-1 min-w-0">
-                <span className="font-medium text-[15px] text-white block">{t("donate")}</span>
-                <span className="text-xs text-white/65 block">350 monden te voeden vandaag</span>
+                <span className="font-medium text-[15px] block">{t("donate")}</span>
+                <span className="text-xs block">350 monden te voeden vandaag</span>
               </div>
-              <ChevronRight size={16} className="shrink-0 text-white/60" aria-hidden />
+              <ChevronRight size={16} className="shrink-0" aria-hidden />
             </TrackedDonateLink>
           </div>
 

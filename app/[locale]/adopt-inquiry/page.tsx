@@ -2,7 +2,7 @@
 
 import { Link } from "@/i18n/navigation";
 import { Suspense } from "react";
-import { useSearchParams } from "next/navigation";
+import { useClientSearchParams } from "@/hooks/useClientSearchParams";
 import { useTranslations } from "next-intl";
 import Footer from "../../components/Footer";
 import SiteHeader from "../../components/SiteHeader";
@@ -14,7 +14,7 @@ const ACCENT_AMBER = "#f59e0b";
 
 function AdoptInquiryPageContent() {
   const t = useTranslations("adoptInquiry");
-  const searchParams = useSearchParams();
+  const searchParams = useClientSearchParams();
   const animalName = searchParams.get("animal") || "";
   const animalId = searchParams.get("id") || "";
 

@@ -173,8 +173,7 @@ export default async function StreetDogsThailandPage({ params }: Props) {
             <div className="flex justify-center mb-8">
               <TrackedDonateLink
                 href="/donate"
-                className="inline-flex items-center justify-center px-10 py-4 rounded-xl font-semibold text-lg text-white transition-opacity hover:opacity-95"
-                style={{ backgroundColor: ACCENT_GREEN }}
+                className="btn-donate inline-flex items-center justify-center px-10 py-4 rounded-xl font-semibold text-lg"
               >
                 {t("btnDonate")}
               </TrackedDonateLink>
@@ -184,8 +183,7 @@ export default async function StreetDogsThailandPage({ params }: Props) {
           <div className="flex flex-col sm:flex-row flex-wrap gap-4 justify-center mt-12">
             <TrackedDonateLink
               href="/donate"
-              className="inline-flex items-center justify-center px-8 py-4 rounded-xl font-semibold text-white transition-opacity hover:opacity-95"
-              style={{ backgroundColor: ACCENT_GREEN }}
+              className="btn-donate inline-flex items-center justify-center px-8 py-4 rounded-xl font-semibold"
             >
               {t("btnDonate")}
             </TrackedDonateLink>

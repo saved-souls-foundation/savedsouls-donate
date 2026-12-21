@@ -15,11 +15,14 @@ const DonationCtaBlock = dynamic(() => import("@/app/components/DonationCtaBlock
 
 const ACCENT_GREEN = "#2aa348";
 
-export const metadata: Metadata = {
-  title: "Volunteer | Saved Souls Foundation",
-  description:
-    "Join the Furry Revolution! Volunteer with Saved Souls Foundation in Khon Kaen, Thailand. Minimum 2 weeks. Help rescued dogs and cats. Apply now.",
-};
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "volunteer" });
+  // metaTitle bestaat nog niet in elke taal
+  return t.has("metaTitle")
+    ? { title: t("metaTitle"), description: t("metaDescription") }
+    : { title: "Volunteer with dogs and cats in Thailand | Saved Souls Foundation", description: t("subtitle") };
+}
 
 export default async function VolunteerPage({
   params,

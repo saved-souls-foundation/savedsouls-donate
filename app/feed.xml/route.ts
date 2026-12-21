@@ -1,21 +1,12 @@
 import { NextResponse } from "next/server";
+import { getAllBlogPosts, detectPostLanguage, isFacebookPost, plainExcerpt } from "@/lib/blog-posts";
+import { getDbPosts } from "@/lib/blog-db";
+import { WORLD_NEWS } from "@/data/world-news";
+import { getNewsArticle, newsUrl } from "@/lib/news";
 
-const BASE_URL = "https://savedsouls-foundation.org";
+export const revalidate = 3600;
 
-const FEED_ITEMS = [
-  { path: "/donate", title: "Donate", description: "Support Saved Souls Foundation. Every donation saves lives." },
-  { path: "/adopt", title: "Adopt", description: "Adopt a dog or cat from our sanctuary in Khon Kaen, Thailand." },
-  { path: "/sponsor", title: "Sponsor", description: "Sponsor a disabled or wheelchair dog with monthly support." },
-  { path: "/volunteer", title: "Volunteer", description: "Volunteer at our sanctuary. Help dogs and cats in need." },
-  { path: "/press", title: "Press & Media", description: "Press kit, logos, and media contact for journalists." },
-  { path: "/contact", title: "Contact", description: "Get in touch with Saved Souls Foundation." },
-  { path: "/shelters", title: "Shelters", description: "Partner shelters and animal rescues worldwide." },
-  { path: "/faq", title: "FAQ", description: "Pet care FAQ: dog adoption, dog care, dog food, cat health. Hond adopteren, hond verzorgen, beste hondenvoer, hond ontwormen, kat steriliseren. Saved Souls Foundation." },
-  { path: "/get-involved", title: "Get Involved", description: "Donate, sponsor, volunteer or adopt. All ways to support Saved Souls Foundation in Khon Kaen, Thailand." },
-  { path: "/financial-overview", title: "Financial Overview", description: "Monthly costs, transparency, where your donation goes. 500,000 baht needed per month. Help us close the gap." },
-  { path: "/health", title: "Health", description: "Dog & cat health: vaccinations, fleas, ticks, deworming, eye care, skin. Hond inenten, hond vlooien, hond heeft diarree, kat vlooien. Practical pet health guides." },
-  { path: "/nutrition", title: "Nutrition", description: "Pet nutrition: BARF, raw feeding, best dog food, best cat food. Rauw voer hond, hond barf dieet, hond mag niet eten, kat nat of droogvoer. Recipes and feeding tips." },
-];
+const BASE_URL = "https://www.savedsouls-foundation.org";
 
 function escapeXml(str: string): string {
   return str
@@ -28,24 +19,38 @@ function escapeXml(str: string): string {
 
 export async function GET() {
   const now = new Date().toUTCString();
+  const facebook = getAllBlogPosts().filter(isFacebookPost).map((p) => ({
+    link: `${BASE_URL}/${detectPostLanguage(p.message)}/blog/${p.slug}`, date: p.date, title: p.message.split("\n")[0], text: p.message,
+  }));
+  const articles = (await getDbPosts().catch(() => [])).map((p) => {
+    const text = `${p.titel ?? ""}\n${p.inhoud ?? ""}`;
+    return { link: `${BASE_URL}/${detectPostLanguage(text)}/blog/${p.slug}`, date: p.date, title: p.titel ?? "Blog", text };
+  });
+  const news = WORLD_NEWS.map((n) => ({
+    link: newsUrl(n.id, "en"), date: n.published, title: n.title.en, text: getNewsArticle(n.id, "en").summary,
+  }));
 
-  const items = FEED_ITEMS.map(
-    (item) => `
+  const items = [...news, ...facebook, ...articles]
+    .sort((a, b) => b.date.localeCompare(a.date))
+    .slice(0, 30)
+    .map(({ link, ...p }) => {
+      return `
     <item>
-      <title>${escapeXml(item.title)}</title>
-      <link>${BASE_URL}${item.path}</link>
-      <description>${escapeXml(item.description)}</description>
-      <pubDate>${now}</pubDate>
-      <guid isPermaLink="true">${BASE_URL}${item.path}</guid>
-    </item>`
-  ).join("");
+      <title>${escapeXml(p.title)}</title>
+      <link>${link}</link>
+      <description>${escapeXml(plainExcerpt(p.text, 280))}</description>
+      <pubDate>${new Date(p.date).toUTCString()}</pubDate>
+      <guid isPermaLink="true">${link}</guid>
+    </item>`;
+    })
+    .join("");
 
   const rss = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Saved Souls Foundation</title>
     <link>${BASE_URL}</link>
-    <description>Saved Souls Foundation - Animal sanctuary in Khon Kaen, Thailand. Pet care, dog adoption, dog food, cat health. Rescue, adopt, donate, volunteer. Huisdieren verzorging, hond adopteren, beste hondenvoer.</description>
+    <description>News and stories from Saved Souls Foundation, animal sanctuary in Khon Kaen, Thailand.</description>
     <language>en</language>
     <lastBuildDate>${now}</lastBuildDate>
     <atom:link href="${BASE_URL}/feed.xml" rel="self" type="application/rss+xml"/>

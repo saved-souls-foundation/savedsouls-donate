@@ -309,12 +309,8 @@ export default function GiftAnimation({
             </Link>
             <Link
               href={`/${locale}/donate`}
-              className="inline-flex items-center justify-center rounded-[50px] px-7 py-3.5 text-base font-semibold text-white"
-              style={{
-                background: "linear-gradient(135deg, #1a5c2e, #2aa348)",
-                boxShadow: "0 4px 20px rgba(26,92,46,0.4)",
-                animation: showText ? "fadeInScale 0.6s ease 0.4s both" : undefined,
-              }}
+              className="btn-donate inline-flex items-center justify-center rounded-[50px] px-7 py-3.5 text-base font-semibold"
+              style={{ animation: showText ? "fadeInScale 0.6s ease 0.4s both" : undefined }}
             >
               {donateAgain}
             </Link>

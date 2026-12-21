@@ -82,6 +82,7 @@ function FooterVerifiedBadge() {
 
 export default function FooterContent() {
   const t = useTranslations("common");
+  const tAdopt = useTranslations("adoptPage");
   const locale = useLocale();
   const pathname = usePathname();
   const [mounted, setMounted] = useState(false);
@@ -216,6 +217,13 @@ export default function FooterContent() {
               <span suppressHydrationWarning>{t("footerColInfo")}</span>
             </p>
             <ul className="space-y-3">
+              {[
+                ["puppies", tAdopt("ageGroup.puppy")],
+                ["dogs", tAdopt("typeDog")],
+                ["cats", tAdopt("typeCat")],
+              ].map(([slug, label]) => (
+                <li key={slug}><a href={`${base}/adopt/${slug}`} className="text-sm text-white/70 hover:text-white transition-colors"><span suppressHydrationWarning>{label}</span></a></li>
+              ))}
               <li key="gidsen"><a href={`${base}/gidsen`} className="text-sm text-white/70 hover:text-white transition-colors"><span suppressHydrationWarning>{t("gidsen")}</span></a></li>
               <li key="dog-not-eating"><a href={`${base}/dog-not-eating`} className="text-sm text-white/70 hover:text-white transition-colors"><span suppressHydrationWarning>{t("dogNotEating")}</span></a></li>
               <li key="links"><a href={`${base}/links`} className="text-sm text-white/70 hover:text-white transition-colors"><span suppressHydrationWarning>{t("usefulLinks")}</span></a></li>

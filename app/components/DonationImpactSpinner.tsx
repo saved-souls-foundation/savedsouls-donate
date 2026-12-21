@@ -58,8 +58,7 @@ export default function DonationImpactSpinner() {
 
       <TrackedDonateLink
         href="/donate"
-        className="inline-flex items-center justify-center w-full sm:w-auto px-8 py-4 rounded-xl font-semibold text-white transition-opacity hover:opacity-95"
-        style={{ backgroundColor: ACCENT_GREEN }}
+        className="btn-donate inline-flex items-center justify-center w-full sm:w-auto px-8 py-4 rounded-xl font-semibold"
       >
         {t("btnDonate")}
       </TrackedDonateLink>

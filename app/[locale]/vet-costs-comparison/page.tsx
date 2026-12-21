@@ -7,7 +7,6 @@ import Footer from "@/app/components/Footer";
 import TrackedDonateLink from "@/app/components/TrackedDonateLink";
 
 const ACCENT_GREEN = "#2aa348";
-const BUTTON_ORANGE = "#2aa348";
 
 export default function VetCostsComparisonPage() {
   const t = useTranslations("vetCosts");
@@ -294,8 +293,7 @@ export default function VetCostsComparisonPage() {
           <div className="flex flex-wrap justify-center gap-4">
             <TrackedDonateLink
               href="/donate"
-              className="inline-flex items-center justify-center px-8 py-4 rounded-xl font-bold text-white transition-all hover:scale-105 hover:shadow-lg"
-              style={{ backgroundColor: BUTTON_ORANGE }}
+              className="btn-donate inline-flex items-center justify-center px-8 py-4 rounded-xl font-bold transition-all hover:scale-105 hover:shadow-lg"
             >
               {t("ctaDonate")}
             </TrackedDonateLink>

@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "blog" });
   return {
-    title: `${t("metaTitle")} | Saved Souls Foundation`,
+    title: t("metaTitle"),
     description: t("metaDescription"),
     alternates: alternatesForPath("/blog", locale),
   };

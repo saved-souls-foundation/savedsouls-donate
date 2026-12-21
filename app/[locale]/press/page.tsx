@@ -7,7 +7,6 @@ import PressBanner from "../../components/PressBanner";
 import PressBanners from "../../components/PressBanners";
 
 const ACCENT_GREEN = "#2aa348";
-const BUTTON_ORANGE = "#2aa348";
 
 export const metadata: Metadata = {
   title: "Press | Saved Souls Foundation",
@@ -190,8 +189,7 @@ export default async function PressPage({ params }: { params: Promise<{ locale: 
             href="https://paypal.me/savedsoulsfoundation"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center px-6 py-3 rounded-xl font-semibold text-white transition-all hover:scale-105 hover:shadow-lg"
-            style={{ backgroundColor: BUTTON_ORANGE }}
+            className="btn-donate inline-flex items-center justify-center px-6 py-3 rounded-xl font-semibold transition-all hover:scale-105 hover:shadow-lg"
           >
             Donate to support our work
           </a>

@@ -8,6 +8,7 @@ import { Heart, ChevronDown } from "lucide-react";
 import Footer from "../components/Footer";
 import HeroFadeIn from "../components/HeroFadeIn";
 import SiteHeader from "../components/SiteHeader";
+import NewsBand from "../components/NewsBand";
 import TrustStatsBar from "../components/TrustStatsBar";
 import CampaignBanner from "@/app/components/CampaignBanner";
 import NewsletterSignup from "@/components/NewsletterSignup";
@@ -26,7 +27,6 @@ const SpotlightSection = dynamic(() => import("../components/SpotlightSection"),
 });
 
 const ACCENT_GREEN = "#2aa348";
-const BTN_DONATE = "#7B1010";
 const BUTTON_ORANGE = "#2aa348";
 const BTN_VOLUNTEER = "#1a5c2e";
 
@@ -65,7 +65,6 @@ function getThemeFromTime(): "light" | "dark" {
 export default function DonatePage() {
   const [theme, setTheme] = useState<"light" | "dark">("light");
   const [useAutoTheme, setUseAutoTheme] = useState(true);
-  const [scrollY, setScrollY] = useState(0);
   const scrollRef = useRef<HTMLDivElement>(null);
 
   const miraclesRef = useRef<HTMLElement>(null);
@@ -79,15 +78,6 @@ export default function DonatePage() {
 
   useEffect(() => {
     getCampaignStats().then(setCampaignStats);
-  }, []);
-
-  useEffect(() => {
-    const el = scrollRef.current;
-    if (!el) return;
-    const onScroll = () => setScrollY(el.scrollTop);
-    onScroll();
-    el.addEventListener("scroll", onScroll, { passive: true });
-    return () => el.removeEventListener("scroll", onScroll);
   }, []);
 
   const scrollToSection = (id: string) => {
@@ -148,11 +138,14 @@ export default function DonatePage() {
       `}</style>
       <SiteHeader
         scrollToSection={(id) => document.getElementById(id)?.scrollIntoView({ behavior: "smooth" })}
-        scrollY={scrollY}
       />
 
       {/* Hero – static fullscreen, desktop AND mobile, scroll-triggered fade-in */}
-      <header>
+      <header className="relative">
+        {/* Nieuwsband direct onder het menu: meteen zichtbaar, los van de doneerbalk onderaan */}
+        <div className="absolute inset-x-0 top-14 z-20 md:top-16">
+          <NewsBand />
+        </div>
         <HeroFadeIn className="relative flex min-h-[100svh] md:min-h-[100vh] flex-col items-center justify-end pb-24 text-center px-6">
           {/* Hero: <picture> zodat browser alleen 1 afbeelding laadt (mobiel 57KB, desktop 170KB) – geen dubbele request */}
           <div className="absolute inset-0">
@@ -186,8 +179,7 @@ export default function DonatePage() {
             <div className="hero-animate-ctas flex flex-col sm:flex-row gap-4 justify-center items-center">
               <a
                 href={`/${locale}/donate`}
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-base font-semibold transition-all hover:scale-[1.02] text-white shadow-lg hover:opacity-95"
-                style={{ backgroundColor: "#7B1010" }}
+                className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-base font-semibold transition-colors bg-[#ff7a00] text-[#06164f] shadow-lg hover:bg-[#ff9330]"
                 onClick={(e) => {
                   e.preventDefault();
                   gtagReportConversion(resolveDonationNavigationUrl("/donate", locale));
@@ -200,7 +192,7 @@ export default function DonatePage() {
                     marginRight: 8,
                   }}
                 >
-                  <Heart className="w-5 h-5 shrink-0 fill-white stroke-white" aria-hidden />
+                  <Heart className="w-5 h-5 shrink-0 fill-current" aria-hidden />
                 </span>
                 {tHome("heroCtaAnimal", { name: heroAnimal.name })}
               </a>
@@ -370,8 +362,7 @@ export default function DonatePage() {
               </Link>
               <TrackedDonateLink
                 href="/donate"
-                className="px-6 py-3 rounded-lg font-semibold border-2 transition-opacity hover:opacity-90"
-                style={{ borderColor: ACCENT_GREEN, color: ACCENT_GREEN }}
+                className="btn-donate px-6 py-3 rounded-lg font-semibold"
               >
                 {tHome("donateMonthly")}
               </TrackedDonateLink>

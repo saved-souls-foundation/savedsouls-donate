@@ -251,8 +251,7 @@ export default function PortalAdoptantPage() {
               )}
               <TrackedDonateLink
                 href="/donate"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-white shadow-lg hover:opacity-95 transition-opacity"
-                style={{ backgroundColor: "#7B1010" }}
+                className="btn-donate inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold shadow-lg"
               >
                 <span aria-hidden>♥</span>
                 {t("portalAdoptionCompleteDonate")}

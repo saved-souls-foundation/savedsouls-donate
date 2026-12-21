@@ -147,8 +147,7 @@ export default function ThaiDonatePage() {
           </TrackedDonateLink>
           <TrackedDonateLink
             href="/#donate"
-            className="inline-flex items-center justify-center px-6 py-3 rounded-lg font-semibold text-white transition-opacity hover:opacity-90"
-            style={{ backgroundColor: ACCENT_GREEN }}
+            className="btn-donate inline-flex items-center justify-center px-6 py-3 rounded-lg font-semibold"
           >
             {t("btnDonateHomepage")}
           </TrackedDonateLink>

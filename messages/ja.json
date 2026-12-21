@@ -1553,7 +1553,11 @@
     "typeDog": "犬",
     "typeCat": "猫",
     "clear": "クリア",
-    "pleaseHelpUs": "どうかお力を貸してください。300頭以上の犬をケアしており、本当に里親が必要です。今日、10歳の犬がシェルターで最後の日を過ごし、お別れしました。本当の家がどんなものか知らないまま人生を終える犬は、一匹もいるべきではありません。"
+    "pleaseHelpUs": "どうかお力を貸してください。300頭以上の犬をケアしており、本当に里親が必要です。今日、10歳の犬がシェルターで最後の日を過ごし、お別れしました。本当の家がどんなものか知らないまま人生を終える犬は、一匹もいるべきではありません。",
+    "metaTitle": "タイの保護犬・保護猫の里親募集 | Saved Souls",
+    "heading": "犬や猫の里親になる",
+    "tagline": "すべての命に愛情あふれる家を",
+    "metaDescription": "タイ・コンケンのSaved Souls Foundationで保護された犬、子犬、猫、子猫の里親になりませんか。写真とそれぞれの物語をご覧ください。"
   },
   "sponsorPage": {
     "title": "Sponsor a dog or cat",
@@ -5292,13 +5296,13 @@
   },
   "emergency": {
     "metaTitle": "Emergency campaign — Save the land for 350 dogs",
-    "metaDescription": "We need €100,000 to buy the land where 350 dogs live. 50 are disabled. Donate via GoFundMe — every euro counts.",
+    "metaDescription": "We need €120,000 to buy the land where 350 dogs live. 50 are disabled. Donate via GoFundMe — every euro counts.",
     "heroTitle": "Emergency: Save the land for 350 dogs",
-    "heroSubtitle": "We need €100,000 to buy the land where they live. Without it, they lose their home. 50 dogs are disabled — they need your help now.",
+    "heroSubtitle": "We need €120,000 to buy the land where they live. Without it, they lose their home. 50 dogs are disabled — they need your help now.",
     "heroDonateCta": "Donate now",
     "progressOf": "of",
     "donationsLabel": "donations",
-    "goalLandTitle": "Buy the land — €100,000",
+    "goalLandTitle": "Buy the land — €120,000",
     "goalLandDesc": "Without this we lose the land. 350 dogs would lose their home.",
     "goalFundTitle": "Emergency fund",
     "goalFundDesc": "Food, medicine and staff for 350 dogs.",
@@ -5312,7 +5316,7 @@
     "shareFacebook": "Facebook",
     "shareWhatsApp": "WhatsApp",
     "shareTwitter": "X (Twitter)",
-    "shareText": "Urgent: Help save the land for 350 dogs at Saved Souls Foundation — €100,000 needed. Donate via GoFundMe.",
+    "shareText": "Urgent: Help save the land for 350 dogs at Saved Souls Foundation — €120,000 needed. Donate via GoFundMe.",
     "photoGridAlt1": "Rescued dog at Saved Souls Foundation",
     "photoGridAlt2": "Rescued dog at Saved Souls Foundation"
   },

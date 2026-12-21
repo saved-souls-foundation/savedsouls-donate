@@ -6,7 +6,6 @@ import LanguageSwitcher from "../../../components/LanguageSwitcher";
 import TrackedDonateLink from "@/app/components/TrackedDonateLink";
 
 const ACCENT_GREEN = "#2aa348";
-const BUTTON_ORANGE = "#2aa348";
 
 export default async function DonateCausesPage({
   params,
@@ -66,8 +65,7 @@ export default async function DonateCausesPage({
               href="https://paypal.me/savedsoulsfoundation"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center px-8 py-4 rounded-lg font-semibold text-white transition-opacity hover:opacity-90"
-              style={{ backgroundColor: BUTTON_ORANGE }}
+              className="btn-donate inline-flex items-center justify-center px-8 py-4 rounded-lg font-semibold"
             >
               {t("dogFood.cta")}
             </a>
@@ -106,8 +104,7 @@ export default async function DonateCausesPage({
               href="https://paypal.me/savedsoulsfoundation"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center px-8 py-4 rounded-lg font-semibold text-white transition-opacity hover:opacity-90"
-              style={{ backgroundColor: BUTTON_ORANGE }}
+              className="btn-donate inline-flex items-center justify-center px-8 py-4 rounded-lg font-semibold"
             >
               {t("catFood.cta")}
             </a>
@@ -144,8 +141,7 @@ export default async function DonateCausesPage({
               href="https://paypal.me/savedsoulsfoundation"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center px-8 py-4 rounded-lg font-semibold text-white transition-opacity hover:opacity-90"
-              style={{ backgroundColor: BUTTON_ORANGE }}
+              className="btn-donate inline-flex items-center justify-center px-8 py-4 rounded-lg font-semibold"
             >
               {t("medical.cta")}
             </a>
@@ -182,8 +178,7 @@ export default async function DonateCausesPage({
               href="https://paypal.me/savedsoulsfoundation"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center px-8 py-4 rounded-lg font-semibold text-white transition-opacity hover:opacity-90"
-              style={{ backgroundColor: BUTTON_ORANGE }}
+              className="btn-donate inline-flex items-center justify-center px-8 py-4 rounded-lg font-semibold"
             >
               {t("maintenance.cta")}
             </a>
@@ -211,8 +206,7 @@ export default async function DonateCausesPage({
               href="https://paypal.me/savedsoulsfoundation"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center px-8 py-4 rounded-lg font-semibold text-white transition-opacity hover:opacity-90"
-              style={{ backgroundColor: BUTTON_ORANGE }}
+              className="btn-donate inline-flex items-center justify-center px-8 py-4 rounded-lg font-semibold"
             >
               {t("staff.cta")}
             </a>
@@ -226,8 +220,7 @@ export default async function DonateCausesPage({
         <div className="mt-16 flex flex-col sm:flex-row gap-4 justify-center">
           <TrackedDonateLink
             href="/donate"
-            className="inline-flex items-center justify-center px-8 py-4 rounded-lg font-semibold text-white transition-opacity hover:opacity-90"
-            style={{ backgroundColor: ACCENT_GREEN }}
+            className="btn-donate inline-flex items-center justify-center px-8 py-4 rounded-lg font-semibold"
           >
             {t("btnDonateDirect")}
           </TrackedDonateLink>
