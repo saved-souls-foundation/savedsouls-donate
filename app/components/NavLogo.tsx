@@ -11,6 +11,7 @@ export default function NavLogo() {
       <div className="shrink-0 rounded overflow-hidden border border-stone-200 dark:border-stone-600" style={{ width: 70, height: 70 }}>
         <video
           src="/savedsouls-foundation-logo.mp4"
+          poster="/savedsouls-foundation-logo-poster.webp"
           width={70}
           height={70}
           className="block w-full h-full object-cover"

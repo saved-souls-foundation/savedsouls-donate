@@ -188,9 +188,11 @@ export default function SiteHeader({ scrollToSection }: SiteHeaderProps) {
           href="/"
           className="flex items-center gap-2.5 shrink-0 hover:opacity-90 transition-opacity"
         >
-          <div className="shrink-0 rounded-full overflow-hidden w-11 h-11">
+          {/* Stilstaand logo eronder: het filmpje kan laat laden of niet vanzelf starten */}
+          <div className="shrink-0 rounded-full overflow-hidden w-11 h-11 bg-cover bg-center" style={{ backgroundImage: "url(/savedsouls-foundation-logo-poster.webp)" }}>
             <video
               src="/savedsouls-foundation-logo.mp4"
+              poster="/savedsouls-foundation-logo-poster.webp"
               width={44}
               height={44}
               className="block w-full h-full object-cover"

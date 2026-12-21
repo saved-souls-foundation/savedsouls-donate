@@ -46,6 +46,7 @@ export default async function ContactPage({ params }: Props) {
               <div className="flex-shrink-0 w-16 h-16 md:w-20 md:h-20 rounded-xl overflow-hidden border border-stone-200 dark:border-stone-600 bg-stone-100 dark:bg-stone-800">
                 <video
                   src="/savedsouls-foundation-logo.mp4"
+                  poster="/savedsouls-foundation-logo-poster.webp"
                   className="w-full h-full object-cover"
                   autoPlay
                   muted
