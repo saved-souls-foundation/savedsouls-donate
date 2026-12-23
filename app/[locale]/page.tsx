@@ -10,6 +10,7 @@ import HeroFadeIn from "../components/HeroFadeIn";
 import SiteHeader from "../components/SiteHeader";
 import NewsBand from "../components/NewsBand";
 import TrustStatsBar from "../components/TrustStatsBar";
+import FeedingHome from "@/app/components/feeding/FeedingHome";
 import CampaignBanner from "@/app/components/CampaignBanner";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import OurWorkSection from "@/app/components/OurWorkSection";
@@ -232,6 +233,9 @@ export default function DonatePage() {
 
       {/* Trust / stats bar – below hero */}
       <TrustStatsBar />
+
+      {/* Voedingsgids – eerste blok na de hero */}
+      <FeedingHome />
 
       <CampaignBanner
         raised={campaignStats.raised}

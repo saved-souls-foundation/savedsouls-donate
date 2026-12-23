@@ -10,6 +10,7 @@ import TrackedDonateLink from "@/app/components/TrackedDonateLink";
 
 const ACCENT_GREEN = "#2aa348";
 
+const WSAVA_RAW_URL = "https://wsava.org/wp-content/uploads/2020/05/WSAVA-Global-Nutrition-Committee-Statement-on-Risks-of-Raw-Meat.pdf";
 const BARF_WIKI_URL = "https://en.wikipedia.org/wiki/Raw_feeding";
 
 export default function NutritionPage() {
@@ -154,237 +155,17 @@ export default function NutritionPage() {
               <h3 className="font-bold text-stone-800 dark:text-stone-100 mb-2">{t.rich("barfRawWhat", barfRawRich)}</h3>
               <p className="text-stone-600 dark:text-stone-400 text-base">{t.rich("barfRawWhatText", barfRawRich)}</p>
             </div>
-            <div className="p-4 rounded-xl bg-stone-50 dark:bg-stone-800/50 border border-stone-200 dark:border-stone-600">
-              <h3 className="font-bold text-stone-800 dark:text-stone-100 mb-2">{t("barfRawKvv")}</h3>
-              <p className="text-stone-600 dark:text-stone-400 text-base">{t.rich("barfRawKvvText", barfRawRich)}</p>
-            </div>
             <div>
-              <h3 className="font-bold text-stone-800 dark:text-stone-100 mb-3">{t.rich("barfRawTips", barfRawRich)}</h3>
-              <ul className="space-y-2 text-stone-600 dark:text-stone-400 text-base">
-                <li className="flex gap-2">• {t("barfRawTip1")}</li>
-                <li className="flex gap-2">• {t("barfRawTip2")}</li>
-                <li className="flex gap-2">• {t("barfRawTip3")}</li>
-                <li className="flex gap-2">• {t("barfRawTip4")}</li>
-                <li className="flex gap-2">• {t("barfRawTip5")}</li>
-              </ul>
-            </div>
-          </div>
-        </section>
-
-        {/* BARF Complete Guide – Waarom kiezen */}
-        <section className="mb-16 rounded-2xl p-6 md:p-10 bg-gradient-to-br from-emerald-50 to-teal-50 dark:from-emerald-950/30 dark:to-teal-950/30 border-2 border-stone-200 dark:border-stone-700 shadow-lg">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6" style={{ color: ACCENT_GREEN }}>
-            🌟 {t("barfGuideWhyTitle")}
-          </h2>
-          <p className="text-stone-600 dark:text-stone-400 mb-6 leading-relaxed">
-            {t("barfGuideWhyIntro")}
-          </p>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {[1, 2, 3, 4, 5].map((i) => (
-              <div key={i} className="p-4 rounded-xl bg-white/80 dark:bg-stone-800/50 border border-stone-200 dark:border-stone-600">
-                <p className="font-bold text-stone-800 dark:text-stone-100 text-sm">✨ {t(`barfGuideWhy${i}`)}</p>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        {/* BARF vs PMR vs Whole Prey */}
-        <section className="mb-16 rounded-2xl p-6 md:p-10 bg-white dark:bg-stone-900 border-2 border-stone-200 dark:border-stone-700 shadow-lg">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6" style={{ color: ACCENT_GREEN }}>
-            {t("barfGuideCompareTitle")}
-          </h2>
-          <div className="grid md:grid-cols-3 gap-6">
-            <div className="p-5 rounded-xl bg-stone-50 dark:bg-stone-800/50 border-2 border-stone-200 dark:border-stone-600">
-              <div className="text-2xl mb-2">🥩</div>
-              <h3 className="font-bold text-stone-800 dark:text-stone-100 mb-2">{t("barfGuideBarf")}</h3>
-              <p className="text-stone-600 dark:text-stone-400 text-base">{t("barfGuideBarfText")}</p>
-            </div>
-            <div className="p-5 rounded-xl bg-stone-50 dark:bg-stone-800/50 border-2 border-stone-200 dark:border-stone-600">
-              <div className="text-2xl mb-2">🦌</div>
-              <h3 className="font-bold text-stone-800 dark:text-stone-100 mb-2">{t("barfGuidePmr")}</h3>
-              <p className="text-stone-600 dark:text-stone-400 text-base">{t("barfGuidePmrText")}</p>
-            </div>
-            <div className="p-5 rounded-xl bg-stone-50 dark:bg-stone-800/50 border-2 border-stone-200 dark:border-stone-600">
-              <div className="text-2xl mb-2">🐀</div>
-              <h3 className="font-bold text-stone-800 dark:text-stone-100 mb-2">{t("barfGuideWholePrey")}</h3>
-              <p className="text-stone-600 dark:text-stone-400 text-base">{t("barfGuideWholePreyText")}</p>
-            </div>
-          </div>
-        </section>
-
-        {/* BARF samenstelling – hond & kat */}
-        <section className="mb-16 rounded-2xl p-6 md:p-10 bg-white dark:bg-stone-900 border-2 border-stone-200 dark:border-stone-700 shadow-lg">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6" style={{ color: ACCENT_GREEN }}>
-            📋 {t("barfGuideCompositionTitle")}
-          </h2>
-          <div className="grid md:grid-cols-2 gap-8">
-            <div className="p-5 rounded-xl bg-amber-50/50 dark:bg-amber-950/20 border border-amber-200 dark:border-amber-800">
-              <h3 className="font-bold text-stone-800 dark:text-stone-100 mb-4 flex items-center gap-2">🐕 {t("barfGuideDogTitle")}</h3>
-              <ul className="space-y-2 text-base text-stone-600 dark:text-stone-400">
-                {["barfGuideDog1", "barfGuideDog2", "barfGuideDog3", "barfGuideDog4", "barfGuideDog5", "barfGuideDog6", "barfGuideDog7"].map((key) => (
-                  <li key={key}>• {t(key)}</li>
+              <h3 className="font-bold text-stone-800 dark:text-stone-100 mb-3">{t("rawAnywayTitle")}</h3>
+              <ul className="list-disc pl-5 space-y-2 text-stone-600 dark:text-stone-400 text-base">
+                {["rawAnyway1", "rawAnyway2", "rawAnyway3", "rawAnyway4", "barfGuideConsider1"].map((key) => (
+                  <li key={key}>{t(key)}</li>
                 ))}
               </ul>
             </div>
-            <div className="p-5 rounded-xl bg-violet-50/50 dark:bg-violet-950/20 border border-violet-200 dark:border-violet-800">
-              <h3 className="font-bold text-stone-800 dark:text-stone-100 mb-4 flex items-center gap-2">🐈 {t("barfGuideCatTitle")}</h3>
-              <ul className="space-y-2 text-base text-stone-600 dark:text-stone-400">
-                {["barfGuideCat1", "barfGuideCat2", "barfGuideCat3", "barfGuideCat4", "barfGuideCat5"].map((key) => (
-                  <li key={key}>• {t(key)}</li>
-                ))}
-              </ul>
-              <div className="mt-4 p-3 rounded-lg bg-amber-100/80 dark:bg-amber-900/30 border border-amber-300 dark:border-amber-700">
-                <p className="text-amber-900 dark:text-amber-100 text-sm font-bold">⚠️ {t("barfGuideTaurine")}</p>
-                <p className="text-amber-800 dark:text-amber-200 text-sm mt-1">{t("barfGuideTaurineText")}</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Voordelen BARF */}
-        <section className="mb-16 rounded-2xl p-6 md:p-10 bg-gradient-to-br from-green-50 to-emerald-50 dark:from-green-950/30 dark:to-emerald-950/30 border-2 border-stone-200 dark:border-stone-700 shadow-lg">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6" style={{ color: ACCENT_GREEN }}>
-            ✨ {t("barfGuideBenefitsTitle")}
-          </h2>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {[1, 2, 3, 4, 5, 6, 7, 8].map((i) => (
-              <div key={i} className="p-4 rounded-xl bg-white/80 dark:bg-stone-800/50 border border-stone-200 dark:border-stone-600 flex items-start gap-2">
-                <span className="text-xl shrink-0">✓</span>
-                <p className="text-stone-600 dark:text-stone-400 text-sm">{t(`barfGuideBenefit${i}`)}</p>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        {/* Aandachtspunten & nadelen */}
-        <section className="mb-16 rounded-2xl p-6 md:p-10 bg-white dark:bg-stone-900 border-2 border-stone-200 dark:border-stone-700 shadow-lg">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6" style={{ color: ACCENT_GREEN }}>
-            ⚖️ {t("barfGuideConsiderTitle")}
-          </h2>
-          <div className="space-y-4">
-            {[
-              { key: "barfGuideConsider1", emoji: "🧼" },
-              { key: "barfGuideConsider2", emoji: "📊" },
-              { key: "barfGuideConsider3", emoji: "⏱️" },
-              { key: "barfGuideConsider4", emoji: "💰" },
-            ].map(({ key, emoji }) => (
-              <div key={key} className="flex gap-3 p-4 rounded-xl bg-stone-50 dark:bg-stone-800/50 border border-stone-200 dark:border-stone-600">
-                <span className="text-xl shrink-0">{emoji}</span>
-                <p className="text-stone-600 dark:text-stone-400 text-sm">{t(key)}</p>
-              </div>
-            ))}
-          </div>
-          <p className="mt-4 text-stone-500 dark:text-stone-500 text-sm italic">{t("barfGuideConsiderTip")}</p>
-        </section>
-
-        {/* Stappenplan starten */}
-        <section className="mb-16 rounded-2xl p-6 md:p-10 bg-gradient-to-br from-sky-50 to-blue-50 dark:from-sky-950/30 dark:to-blue-950/30 border-2 border-stone-200 dark:border-stone-700 shadow-lg">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6" style={{ color: ACCENT_GREEN }}>
-            🚀 {t("barfGuideStartTitle")}
-          </h2>
-          <div className="space-y-4">
-            {[1, 2, 3, 4, 5].map((i) => (
-              <div key={i} className="flex gap-4 p-4 rounded-xl bg-white/80 dark:bg-stone-800/50 border border-stone-200 dark:border-stone-600">
-                <span className="flex-shrink-0 w-8 h-8 rounded-full flex items-center justify-center font-bold text-white text-sm" style={{ backgroundColor: ACCENT_GREEN }}>{i}</span>
-                <div>
-                  <p className="font-bold text-stone-800 dark:text-stone-100 text-sm">{t(`barfGuideStep${i}Title`)}</p>
-                  <p className="text-stone-600 dark:text-stone-400 text-sm mt-1">{t(`barfGuideStep${i}Text`)}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-          <div className="mt-6 p-4 rounded-xl bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800">
-            <p className="font-bold text-amber-800 dark:text-amber-200 text-sm mb-2">{t("barfGuideTransitionTitle")}</p>
-            <p className="text-stone-600 dark:text-stone-400 text-sm">{t("barfGuideTransitionText")}</p>
-          </div>
-        </section>
-
-        {/* Praktische tips */}
-        <section className="mb-16 rounded-2xl p-6 md:p-10 bg-white dark:bg-stone-900 border-2 border-stone-200 dark:border-stone-700 shadow-lg">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6" style={{ color: ACCENT_GREEN }}>
-            📐 {t("barfGuidePracticalTitle")}
-          </h2>
-          <div className="grid md:grid-cols-2 gap-6">
-            <div>
-              <h3 className="font-bold text-stone-800 dark:text-stone-100 mb-3">{t("barfGuideAmountsTitle")}</h3>
-              <ul className="space-y-1 text-stone-600 dark:text-stone-400 text-sm">
-                {["barfGuideAmount1", "barfGuideAmount2", "barfGuideAmount3", "barfGuideAmount4", "barfGuideAmount5"].map((key) => (
-                  <li key={key}>• {t(key)}</li>
-                ))}
-              </ul>
-            </div>
-            <div>
-              <h3 className="font-bold text-stone-800 dark:text-stone-100 mb-3">{t("barfGuideEquipmentTitle")}</h3>
-              <ul className="space-y-1 text-stone-600 dark:text-stone-400 text-sm">
-                {["barfGuideEquip1", "barfGuideEquip2", "barfGuideEquip3", "barfGuideEquip4"].map((key) => (
-                  <li key={key}>• {t(key)}</li>
-                ))}
-              </ul>
-              <p className="mt-4 text-stone-600 dark:text-stone-400 text-sm italic">💩 {t("barfGuideStoolTip")}</p>
-            </div>
-          </div>
-        </section>
-
-        {/* Mythes ontkracht */}
-        <section className="mb-16 rounded-2xl p-6 md:p-10 bg-gradient-to-br from-amber-50 to-orange-50 dark:from-amber-950/30 dark:to-orange-950/30 border-2 border-stone-200 dark:border-stone-700 shadow-lg">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6" style={{ color: ACCENT_GREEN }}>
-            🎭 {t("barfGuideMythsTitle")}
-          </h2>
-          <div className="grid sm:grid-cols-2 gap-4">
-            {[1, 2, 3, 4, 5].map((i) => (
-              <div key={i} className="p-4 rounded-xl bg-white/80 dark:bg-stone-800/50 border border-stone-200 dark:border-stone-600">
-                <p className="text-stone-500 dark:text-stone-500 text-sm line-through mb-1">{t(`barfGuideMyth${i}`)}</p>
-                <p className="text-stone-700 dark:text-stone-300 text-sm font-medium">✓ {t(`barfGuideMyth${i}Truth`)}</p>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        {/* Wanneer niet geschikt + levensfases + supplementen */}
-        <section className="mb-16 rounded-2xl p-6 md:p-10 bg-white dark:bg-stone-900 border-2 border-stone-200 dark:border-stone-700 shadow-lg">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6" style={{ color: ACCENT_GREEN }}>
-            📌 {t("barfGuideExtraTitle")}
-          </h2>
-          <div className="grid md:grid-cols-3 gap-6">
-            <div className="p-4 rounded-xl bg-red-50/50 dark:bg-red-950/20 border border-red-200 dark:border-red-800">
-              <h3 className="font-bold text-red-800 dark:text-red-200 mb-2">{t("barfGuideNotSuitableTitle")}</h3>
-              <ul className="space-y-1 text-stone-600 dark:text-stone-400 text-sm">
-                {[1, 2, 3, 4].map((i) => (
-                  <li key={i}>• {t(`barfGuideNotSuitable${i}`)}</li>
-                ))}
-              </ul>
-            </div>
-            <div className="p-4 rounded-xl bg-sky-50/50 dark:bg-sky-950/20 border border-sky-200 dark:border-sky-800">
-              <h3 className="font-bold text-sky-800 dark:text-sky-200 mb-2">{t("barfGuideLifeStagesTitle")}</h3>
-              <ul className="space-y-1 text-stone-600 dark:text-stone-400 text-sm">
-                {[1, 2, 3, 4].map((i) => (
-                  <li key={i}>• {t(`barfGuideLifeStage${i}`)}</li>
-                ))}
-              </ul>
-            </div>
-            <div className="p-4 rounded-xl bg-green-50/50 dark:bg-green-950/20 border border-green-200 dark:border-green-800">
-              <h3 className="font-bold text-green-800 dark:text-green-200 mb-2">{t("barfGuideSupplementsTitle")}</h3>
-              <ul className="space-y-1 text-stone-600 dark:text-stone-400 text-sm">
-                {[1, 2, 3].map((i) => (
-                  <li key={i}>• {t(`barfGuideSupplement${i}`)}</li>
-                ))}
-              </ul>
-            </div>
-          </div>
-        </section>
-
-        {/* FAQ */}
-        <section className="mb-16 rounded-2xl p-6 md:p-10 bg-stone-50 dark:bg-stone-800/50 border-2 border-stone-200 dark:border-stone-700 shadow-lg">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6" style={{ color: ACCENT_GREEN }}>
-            ❓ {t("barfGuideFaqTitle")}
-          </h2>
-          <div className="space-y-4">
-            {[1, 2, 3, 4, 5, 6, 7, 8].map((i) => (
-              <div key={i} className="p-4 rounded-xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-600">
-                <p className="font-bold text-stone-800 dark:text-stone-100 text-sm">{t(`barfGuideFaqQ${i}`)}</p>
-                <p className="text-stone-600 dark:text-stone-400 text-sm mt-1">{t(`barfGuideFaqA${i}`)}</p>
-              </div>
-            ))}
+            <a href={WSAVA_RAW_URL} target="_blank" rel="noopener noreferrer" className="inline-block text-sm underline hover:no-underline text-stone-600 dark:text-stone-400">
+              {t("rawSource")}
+            </a>
           </div>
         </section>
 
