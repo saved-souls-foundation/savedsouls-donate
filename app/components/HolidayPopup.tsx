@@ -96,6 +96,14 @@ function hasCookieChoice(): boolean {
   }
 }
 
+/** Staat er voor deze bezoeker nu een feestgroet klaar? Dan wachten andere pop-ups. */
+export function holidayPopupDue(): boolean {
+  const holiday = getActiveHoliday(new Date());
+  if (!holiday) return false;
+  const seen = readSeen();
+  return !(seen.key === holiday.key && (seen.donated || Date.now() - (seen.at ?? 0) < REPEAT_AFTER_MS));
+}
+
 function HolidayPopup() {
   const locale = useLocale();
   const pathname = usePathname() ?? "";

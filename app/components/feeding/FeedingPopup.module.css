@@ -1,0 +1,23 @@
+.dialog { width: min(460px, calc(100vw - 32px)); max-width: none; max-height: calc(100dvh - 32px); margin: auto; padding: 0; border: 0; border-radius: 22px; background: #030303; color: #fff; overflow: auto; animation: in .35s ease-out; }
+.dialog::backdrop { background: #05070cb3; }
+.card { position: relative; }
+.photo { position: relative; height: 270px; transition: height .4s; }
+.photo img { object-fit: cover; object-position: 50% 38%; }
+.photo::after { content: ""; position: absolute; inset: 50% 0 0; background: linear-gradient(transparent, #030303); }
+.card[data-answered] .photo { height: 190px; }
+.close { position: absolute; top: 12px; right: 12px; z-index: 1; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; background: #000000a6; color: #fff; }
+.text { padding: 4px 26px 28px; }
+.text h2 { font-size: clamp(26px, 6vw, 34px); font-weight: 720; line-height: 1.2; text-wrap: balance; }
+.text p { margin-top: 10px; font-size: 18px; line-height: 1.55; color: #d9dde6; }
+.choices { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 20px; }
+.choices button, .primary { min-height: 52px; padding: 10px 14px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: #ff9a1f; color: #14110a; font-size: 17px; font-weight: 700; text-align: center; transition: background .2s; }
+.choices button:hover, .primary:hover { background: #ffb352; }
+.primary { margin-top: 20px; }
+.dialog :focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+@keyframes in { from { opacity: 0; transform: translateY(24px); } }
+@media (max-width: 600px) {
+  .dialog { width: calc(100vw - 20px); margin: auto auto 10px; }
+  .photo { height: 190px; }
+  .card[data-answered] .photo { height: 130px; }
+}
+@media (prefers-reduced-motion: reduce) { .dialog, .photo { animation: none; transition: none; } }

@@ -11,6 +11,7 @@ import ImpactTicker from "@/app/components/ImpactTicker";
 import ThemeRoot from "@/app/components/ThemeRoot";
 import ExitIntentPopup from "@/app/components/ExitIntentPopup";
 import HolidayPopup from "@/app/components/HolidayPopup";
+import FeedingPopup from "@/app/components/feeding/FeedingPopup";
 import CookieConsent from "@/app/components/CookieConsent";
 import AuthErrorRedirect from "./AuthErrorRedirect";
 import HtmlLangSync from "@/app/components/HtmlLangSync";
@@ -158,6 +159,7 @@ export default async function LocaleLayout({ children, params }: Props) {
       {children}
       <ExitIntentPopup />
       <HolidayPopup />
+      <FeedingPopup />
       <CookieConsent />
       <ThemeRoot />
       </div>
