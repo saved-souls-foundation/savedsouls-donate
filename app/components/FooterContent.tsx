@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import { useTranslations, useLocale } from "next-intl";
-import { themeLink } from "@/lib/theme-links";
+import { feedingLink, themeLink } from "@/lib/theme-links";
 import { usePathname } from "@/i18n/navigation";
 import DonateQrSeal from "@/components/trust-impact/DonateQrSeal";
 import { TI_IMAGES } from "@/components/trust-impact/images";
@@ -90,6 +90,7 @@ export default function FooterContent() {
   useEffect(() => setMounted(true), []);
   const isTrustImpact = mounted && pathname.includes("/trust-impact");
   const base = `/${locale}`;
+  const feeding = feedingLink(locale);
   const themeLinks = [themeLink("medical", locale), themeLink("assistance", locale)].filter((l) => l !== null);
 
   return (
@@ -227,6 +228,7 @@ export default function FooterContent() {
                 <li key={slug}><a href={`${base}/adopt/${slug}`} className="text-sm text-white/70 hover:text-white transition-colors"><span suppressHydrationWarning>{label}</span></a></li>
               ))}
               <li key="gidsen"><a href={`${base}/gidsen`} className="text-sm text-white/70 hover:text-white transition-colors"><span suppressHydrationWarning>{t("gidsen")}</span></a></li>
+              {feeding && <li key="feeding-guide"><a href={`${base}${feeding.href}`} className="text-sm text-white/70 hover:text-white transition-colors"><span suppressHydrationWarning>{feeding.label}</span></a></li>}
               <li key="dog-not-eating"><a href={`${base}/dog-not-eating`} className="text-sm text-white/70 hover:text-white transition-colors"><span suppressHydrationWarning>{t("dogNotEating")}</span></a></li>
               <li key="links"><a href={`${base}/links`} className="text-sm text-white/70 hover:text-white transition-colors"><span suppressHydrationWarning>{t("usefulLinks")}</span></a></li>
               <li key="street-dogs-thailand"><a href={`${base}/street-dogs-thailand`} className="text-sm text-white/70 hover:text-white transition-colors"><span suppressHydrationWarning>{t("streetDogsThailand")}</span></a></li>

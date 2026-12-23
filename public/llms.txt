@@ -35,6 +35,24 @@ Saved Souls Foundation (SSF) is a registered non-profit (registration 1/2560) fo
 - [Dog and cat together](https://www.savedsouls-foundation.org/en/dog-and-cat-together): Introducing a dog and a cat
 - [Street dogs in Thailand](https://www.savedsouls-foundation.org/en/street-dogs-thailand): Background and how to help
 
+## Feeding guide for dogs and cats (English and Thai)
+
+A sourced, interactive guide (MSD Veterinary Manual, ASPCA, Cornell Feline Health Center, WSAVA, UC Davis). General information, not a veterinary diagnosis.
+
+- [Feeding guide](https://www.savedsouls-foundation.org/en/feeding-guide): Overview, portion calculator, and how dogs and cats see and taste food. Thai: [คู่มืออาหารหมาแมว](https://www.savedsouls-foundation.org/th/feeding-guide)
+- [Feeding a dog](https://www.savedsouls-foundation.org/en/feeding-guide/dogs): How much per day, meals by age, reading labels, changing food, hot climates. Thai: [หมากินอะไรดี วันละกี่กรัม](https://www.savedsouls-foundation.org/th/feeding-guide/dogs)
+- [Feeding a cat](https://www.savedsouls-foundation.org/en/feeding-guide/cats): Portions, wet versus dry, taurine, water, and why a cat that stops eating is urgent. Thai: [แมวกินอะไรดี](https://www.savedsouls-foundation.org/th/feeding-guide/cats)
+- [Can dogs eat this?](https://www.savedsouls-foundation.org/en/feeding-guide/can-dogs-eat): 47 foods with a yes, a little or never, including mango, durian, sticky rice, moo ping and grapes. Thai: [หมากินได้ไหม](https://www.savedsouls-foundation.org/th/feeding-guide/can-dogs-eat)
+- [Can cats eat this?](https://www.savedsouls-foundation.org/en/feeding-guide/can-cats-eat): The same 47 foods judged for cats, including tuna, milk, raw fish and onion. Thai: [แมวกินได้ไหม](https://www.savedsouls-foundation.org/th/feeding-guide/can-cats-eat)
+- [Homemade dog and cat food](https://www.savedsouls-foundation.org/en/feeding-guide/homemade-food): What home-cooked recipes miss, safe toppers, and the evidence on raw feeding. Thai: [ทำอาหารหมาแมวเอง](https://www.savedsouls-foundation.org/th/feeding-guide/homemade-food)
+- [Feeding a starving street dog](https://www.savedsouls-foundation.org/en/feeding-guide/hungry-street-dogs): First three days, refeeding syndrome, rabies safety and feeding strays responsibly. Thai: [ให้อาหารหมาจรที่อดอยาก](https://www.savedsouls-foundation.org/th/feeding-guide/hungry-street-dogs)
+
+Short answers:
+- A neutered adult dog of 10 kg needs about 630 kcal a day; a neutered adult cat of 4 kg about 240 kcal. Formula: 70 x kg^0.75, times 1.6 (dog) or 1.2 (cat).
+- Never feed dogs or cats grapes, raisins, chocolate, onion, garlic, xylitol, alcohol, raw yeast dough or macadamia nuts.
+- Do not give a starving dog a large meal. Shelters following the ASPCA protocol give 1/3 of resting energy on day 1, 2/3 on day 2 and the full amount on day 3, with veterinary supervision.
+- Cats cannot live on dog food or on rice with fish: they need taurine, arachidonic acid and vitamin A from their diet.
+
 ## Donate & support
 
 - [Donate](https://www.savedsouls-foundation.org/en/donate): One-time or recurring donations via Mollie

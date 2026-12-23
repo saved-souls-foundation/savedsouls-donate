@@ -1,6 +1,7 @@
 import { Link } from "@/i18n/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import ParallaxPage from "../../components/ParallaxPage";
+import FeedingBanner from "../../components/feeding/FeedingBanner";
 import Footer from "../../components/Footer";
 import { GIDSEN_GROUPS } from "@/lib/gidsen-data";
 import GidsenHub from "./GidsenHub";
@@ -37,6 +38,7 @@ export default async function GidsenPage({
 
           {/* Search + Category cards */}
           <section className="py-8">
+            <div className="px-6"><FeedingBanner locale={locale} /></div>
             <GidsenHub groups={GIDSEN_GROUPS} />
           </section>
 

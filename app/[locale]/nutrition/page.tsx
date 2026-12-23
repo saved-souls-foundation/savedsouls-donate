@@ -4,6 +4,7 @@ import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { useTranslations, useLocale } from "next-intl";
 import ParallaxPage from "@/app/components/ParallaxPage";
+import FeedingBanner from "@/app/components/feeding/FeedingBanner";
 import Footer from "@/app/components/Footer";
 import TrackedDonateLink from "@/app/components/TrackedDonateLink";
 
@@ -38,6 +39,8 @@ export default function NutritionPage() {
             {t("subtitle")}
           </p>
         </header>
+
+        <FeedingBanner locale={locale} />
 
         {/* Intro met afbeelding */}
         <section className="mb-16 flex flex-col md:flex-row gap-8 items-center">

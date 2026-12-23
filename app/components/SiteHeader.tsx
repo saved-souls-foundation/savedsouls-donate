@@ -28,7 +28,7 @@ import type { NavDropdownItem } from "./NavDropdown";
 import SiteSearch from "./SiteSearch";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { showSponsor } from "@/lib/features";
-import { themeLink } from "@/lib/theme-links";
+import { feedingLink, themeLink } from "@/lib/theme-links";
 import { gtagReportConversion, resolveDonationNavigationUrl } from "@/lib/gtag";
 
 // Zorg dat LanguageSwitcher in de bundle blijft (voorkomt ReferenceError in client chunk)
@@ -135,6 +135,7 @@ export default function SiteHeader({ scrollToSection }: SiteHeaderProps) {
   const getInvolvedItems: NavDropdownItem[] = useMemo(() => {
     const medical = themeLink("medical", locale);
     const assistance = themeLink("assistance", locale);
+    const feeding = feedingLink(locale);
     const all: NavDropdownItem[] = [
       { href: "/get-involved", label: t("getInvolved"), description: tNav("getInvolvedDesc"), icon: Home },
       { href: "/sponsor", label: t("sponsor"), description: tNav("sponsorDesc"), icon: Heart },
@@ -144,6 +145,7 @@ export default function SiteHeader({ scrollToSection }: SiteHeaderProps) {
       { href: "/influencers", label: t("influencers"), description: tNav("influencerDesc"), icon: Megaphone, highlight: true },
       { href: "/dierenvriend-partner", label: t("dierenvriendPartner"), description: tNav("dierenvriendPartnerDesc"), icon: PawPrint },
       { href: "/gidsen", label: t("menuGidsenLabel"), description: tNav("guidesDesc"), icon: BookOpen, highlightYellow: true, badgeLabel: t("menuInformativeBadge") },
+      ...(feeding ? [{ ...feeding, icon: Cat }] : []),
       { href: "/shop", label: t("shop"), description: tNav("shopDesc"), icon: ShoppingBag },
       { href: "/street-dogs-thailand", label: t("menuStreetDogsShort"), description: tNav("streetDogsDesc"), icon: MapPin },
       { href: "/thank-you", label: t("thankYou"), description: tNav("thankYouDesc"), icon: Star },

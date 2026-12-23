@@ -22,3 +22,13 @@ export function themeLink(id: keyof typeof THEME_LINKS, locale: string): { href:
   const text = label[(locale === "de-CH" ? "de" : locale) as NewsLang];
   return text ? { href, label: text } : null;
 }
+
+/** Voedingsgids: alleen in het Engels en Thai, dus alleen daar in menu, footer en gidsen. */
+const FEEDING_LINK: Record<string, { label: string; description: string }> = {
+  en: { label: "Feeding guide for dogs and cats", description: "See dinner through their eyes, work out the portion and check what they can eat." },
+  th: { label: "คู่มืออาหารหมาแมว", description: "มองมื้อเย็นผ่านสายตาเขา คำนวณปริมาณ และเช็กว่าอะไรกินได้" },
+};
+export function feedingLink(locale: string): { href: string; label: string; description: string } | null {
+  const text = FEEDING_LINK[locale];
+  return text ? { href: "/feeding-guide", ...text } : null;
+}
