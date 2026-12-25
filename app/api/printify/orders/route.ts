@@ -1,7 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
-import { capturePayPalOrder } from "@/lib/paypal";
+import { capturePayPalOrder, getPayPalOrder } from "@/lib/paypal";
 import { createPrintifyOrder, sendPrintifyOrderToProduction } from "@/lib/printify";
+import { expectedTotalUsdCents, isAmountSufficient } from "@/lib/shopPayment";
 
 const shippingSchema = z.object({
   first_name: z.string().min(1),
@@ -17,16 +18,17 @@ const shippingSchema = z.object({
 });
 
 const bodySchema = z.object({
-  paypal_order_id: z.string().min(1),
+  paypal_order_id: z.string().regex(/^[A-Z0-9]{10,30}$/),
   line_items: z
     .array(
       z.object({
         product_id: z.string().min(1),
         variant_id: z.number().int().positive(),
-        quantity: z.number().int().positive(),
+        quantity: z.number().int().positive().max(20),
       })
     )
-    .min(1),
+    .min(1)
+    .max(20),
   shipping_address: shippingSchema,
 });
 
@@ -46,8 +48,23 @@ export async function POST(request: NextRequest) {
 
     const { paypal_order_id, line_items, shipping_address } = parsed.data;
 
+    // Prijs komt van Printify, nooit uit de browser. Pas afschrijven als het bedrag klopt.
+    const expectedUsdCents = await expectedTotalUsdCents(line_items);
+    if (expectedUsdCents === null) {
+      return NextResponse.json({ error: "Product not available" }, { status: 400 });
+    }
+    const paypalOrder = await getPayPalOrder(paypal_order_id);
+    // Al afgeschreven = al besteld; zo kan één betaling niet meerdere bestellingen opleveren.
+    if (!paypalOrder || paypalOrder.status === "COMPLETED") {
+      return NextResponse.json({ error: "PayPal order cannot be used" }, { status: 409 });
+    }
+    const amount = paypalOrder.purchase_units?.[0]?.amount;
+    if (!(await isAmountSufficient(Number(amount?.value), amount?.currency_code, expectedUsdCents))) {
+      return NextResponse.json({ error: "Payment amount does not match the order" }, { status: 400 });
+    }
+
     const payment = await capturePayPalOrder(paypal_order_id);
-    if (!payment.ok) {
+    if (!payment.ok || payment.alreadyCaptured) {
       return NextResponse.json({ error: "PayPal payment not confirmed" }, { status: 402 });
     }
 

@@ -96,6 +96,8 @@ export async function getPayPalOrder(orderId: string): Promise<PayPalOrderDetail
 
 export async function capturePayPalOrder(orderId: string): Promise<{
   ok: boolean;
+  /** true als de betaling al eerder was afgeschreven */
+  alreadyCaptured?: boolean;
   captureId?: string;
   amount?: number;
   currency?: string;
@@ -109,6 +111,7 @@ export async function capturePayPalOrder(orderId: string): Promise<{
     const capture = unit?.payments?.captures?.[0];
     return {
       ok: true,
+      alreadyCaptured: true,
       captureId: capture?.id,
       amount: capture?.amount?.value ? parseFloat(capture.amount.value) : undefined,
       currency: capture?.amount?.currency_code,
