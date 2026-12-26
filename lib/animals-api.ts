@@ -10,7 +10,7 @@ const PER_PAGE = 100;
 
 /** Cache-tag voor on-demand revalidate via POST /api/revalidate. */
 export const ANIMALS_CACHE_TAG = "animals";
-export const ANIMALS_REVALIDATE_SECONDS = 3600;
+export const ANIMALS_REVALIDATE_SECONDS = 21600;
 
 export interface AnimalRecord {
   id: string;

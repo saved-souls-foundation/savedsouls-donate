@@ -2,7 +2,7 @@ import AdoptLandingPage, { adoptLandingMetadata } from "@/app/components/AdoptLa
 
 type Props = { params: Promise<{ locale: string }> };
 
-export const revalidate = 3600;
+export const revalidate = 21600;
 
 export const generateMetadata = (props: Props) => adoptLandingMetadata("puppies", props);
 

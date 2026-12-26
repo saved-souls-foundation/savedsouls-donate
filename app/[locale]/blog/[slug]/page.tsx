@@ -8,7 +8,7 @@ import BlogPostClient from "./BlogPostClient";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
-export const revalidate = 600;
+export const revalidate = 3600;
 
 const absolute = (src: string) => (src.startsWith("http") ? src : `${SITE_URL}${src}`);
 
