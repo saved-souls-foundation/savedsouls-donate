@@ -1,3 +1,4 @@
+import { refreshBlogCache } from "@/lib/revalidate-blog";
 import { createClient } from "@/lib/supabase/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { NextResponse } from "next/server";
@@ -92,6 +93,7 @@ export async function POST(req: Request) {
     console.error("[blog] POST DB error:", e);
     return NextResponse.json({ error: e.message }, { status: 500 });
   }
+  refreshBlogCache();
   console.log("[blog] POST success, id:", data?.id);
   return NextResponse.json({ post: data });
 }

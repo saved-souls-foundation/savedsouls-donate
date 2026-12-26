@@ -7,7 +7,7 @@ import {
 } from "@/lib/animals-api";
 
 /** Zelfde payload als vroeger /api/animals — alleen voor adopt detailpagina's (story, images). */
-export const revalidate = 21600;
+export const revalidate = 604800;
 
 const CACHE_CONTROL = "public, s-maxage=3600, stale-while-revalidate=7200";
 

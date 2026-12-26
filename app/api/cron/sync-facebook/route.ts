@@ -1,3 +1,4 @@
+import { refreshBlogCache } from "@/lib/revalidate-blog";
 /**
  * Cron: dagelijks 08:00 UTC. Sync Facebook published_posts naar Supabase posts.
  * Beveiligd met Vercel CRON_SECRET (Authorization: Bearer <CRON_SECRET>).
@@ -170,6 +171,7 @@ export async function GET(request: NextRequest) {
     return NextResponse.json({ error: error.message }, { status: 500 });
   }
 
+  refreshBlogCache();
   console.log("[cron/sync-facebook] Synced", data?.length ?? rows.length, "posts");
   return NextResponse.json({
     synced: data?.length ?? rows.length,

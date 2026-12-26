@@ -4,7 +4,7 @@ import { getDbPosts } from "@/lib/blog-db";
 import { WORLD_NEWS } from "@/data/world-news";
 import { getNewsArticle, newsUrl } from "@/lib/news";
 
-export const revalidate = 3600;
+export const revalidate = 604800;
 
 const BASE_URL = "https://www.savedsouls-foundation.org";
 

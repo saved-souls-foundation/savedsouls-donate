@@ -1,3 +1,4 @@
+import { refreshBlogCache } from "@/lib/revalidate-blog";
 import { createClient } from "@/lib/supabase/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { NextResponse } from "next/server";
@@ -81,6 +82,7 @@ export async function PUT(
     .single();
 
   if (e) return NextResponse.json({ error: e.message }, { status: 500 });
+  refreshBlogCache();
   return NextResponse.json({ post: data });
 }
 
@@ -96,5 +98,6 @@ export async function DELETE(
   const { error: e } = await admin.from("posts").delete().eq("id", id);
 
   if (e) return NextResponse.json({ error: e.message }, { status: 500 });
+  refreshBlogCache();
   return NextResponse.json({ success: true });
 }

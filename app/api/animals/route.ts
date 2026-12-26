@@ -7,7 +7,7 @@ import {
   toSlimAnimalRecord,
 } from "@/lib/animals-api";
 
-export const revalidate = 21600;
+export const revalidate = 604800;
 
 const CACHE_CONTROL = "public, s-maxage=3600, stale-while-revalidate=7200";
 

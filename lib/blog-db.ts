@@ -33,7 +33,7 @@ async function fetchPublishedPosts(): Promise<DbPost[]> {
   });
 }
 
-const getCachedPosts = unstable_cache(fetchPublishedPosts, ["blog-published-posts"], { revalidate: 3600, tags: ["blog"] });
+const getCachedPosts = unstable_cache(fetchPublishedPosts, ["blog-published-posts"], { revalidate: 604800, tags: ["blog"] });
 
 export async function getDbPosts(): Promise<DbPost[]> {
   return getCachedPosts();

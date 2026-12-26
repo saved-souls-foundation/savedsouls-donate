@@ -1,3 +1,4 @@
+import { refreshBlogCache } from "@/lib/revalidate-blog";
 import { NextRequest, NextResponse } from "next/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { callClaude } from "@/lib/ai/claude-client";
@@ -170,6 +171,7 @@ export async function POST(request: NextRequest) {
       continue;
     }
 
+    refreshBlogCache();
     console.log("[blog-generator] posts insert success:", post);
 
     await admin.from("spotlight_log").insert({
