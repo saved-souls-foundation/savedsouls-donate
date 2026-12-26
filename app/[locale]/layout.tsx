@@ -91,6 +91,31 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
+/**
+ * Teksten die alleen servercomponenten gebruiken. Die hoeven niet mee naar de browser en zouden elke pagina groter maken.
+ * Gaat een clientcomponent er een gebruiken, haal de naam dan uit deze lijst.
+ */
+const SERVER_ONLY_NAMESPACES = new Set([
+  "adoptionProcess",
+  "bedankt",
+  "bedanktDierenDoktersHaarlem",
+  "bedanktDonatieboxMedespelers",
+  "bedanktThalangAnimalHospital",
+  "disclaimer",
+  "freeHomeVisit",
+  "fullMedicalCheck",
+  "influencers",
+  "kids",
+  "lifelongSupport",
+  "links",
+  "neneroyal",
+  "press",
+  "privacyPolicy",
+  "schoolProject",
+  "seo",
+  "volunteer",
+]);
+
 export default async function LocaleLayout({ children, params }: Props) {
   const { locale } = await params;
 
@@ -109,6 +134,9 @@ export default async function LocaleLayout({ children, params }: Props) {
   if (messages == null || typeof messages !== "object") {
     messages = {};
   }
+  const clientMessages = Object.fromEntries(
+    Object.entries(messages).filter(([namespace]) => !SERVER_ONLY_NAMESPACES.has(namespace))
+  );
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -145,7 +173,7 @@ export default async function LocaleLayout({ children, params }: Props) {
 
   return (
     <RootDocument locale={locale}>
-    <NextIntlClientProvider key={locale} locale={locale} messages={messages}>
+    <NextIntlClientProvider key={locale} locale={locale} messages={clientMessages}>
       <HtmlLangSync />
       <div className={localeFontClass}>
       <script
