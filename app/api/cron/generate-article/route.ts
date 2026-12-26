@@ -1,3 +1,4 @@
+import { refreshBlogCache } from "@/lib/revalidate-blog";
 /**
  * Cron: dagelijks 07:00 UTC. Genereert en publiceert 1 SEO-blogartikel via Claude.
  * Beveiligd met Vercel CRON_SECRET (Authorization: Bearer <CRON_SECRET>).
@@ -122,6 +123,7 @@ export async function GET(request: NextRequest) {
     return NextResponse.json({ error: insertErr.message }, { status: 500 });
   }
 
+  refreshBlogCache();
   const nextIndex = (currentIndex + 1) % TOPIC_COUNT;
   const { error: upsertErr } = await admin.from("cron_state").upsert(
     {

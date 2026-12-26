@@ -1,3 +1,4 @@
+import { refreshBlogCache } from "@/lib/revalidate-blog";
 import { NextRequest, NextResponse } from "next/server";
 import { createClient } from "@/lib/supabase/server";
 import { createAdminClient } from "@/lib/supabase/admin";
@@ -48,6 +49,7 @@ export async function POST(request: NextRequest) {
     );
   }
 
+  refreshBlogCache();
   const postsArchived = (updated ?? []).length;
 
   return NextResponse.json({

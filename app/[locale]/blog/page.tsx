@@ -5,7 +5,7 @@ import { getNewsArticle } from "@/lib/news";
 import { WORLD_NEWS, newsLang } from "@/data/world-news";
 import BlogClient from "./BlogClient";
 
-export const revalidate = 600;
+export const revalidate = 604800;
 
 export default async function BlogPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;

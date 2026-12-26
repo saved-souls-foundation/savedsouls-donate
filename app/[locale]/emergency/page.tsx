@@ -16,7 +16,7 @@ async function getCampaignStats() {
   const base = BASE_URL.replace(/\/$/, "");
   try {
     const res = await fetch(`${base}/api/campaign-stats`, {
-      next: { revalidate: 3600 },
+      next: { revalidate: 604800 },
     });
     if (!res.ok) return { raised: 0, goal: 120_000, donations: [] as { name: string; amount: number; currency: string }[] };
     const data = await res.json();

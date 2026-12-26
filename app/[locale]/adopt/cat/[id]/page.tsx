@@ -7,7 +7,7 @@ import CatDetail from "./CatDetail";
 
 type Props = { params: Promise<{ locale: string; id: string }> };
 
-export const revalidate = 3600;
+export const revalidate = 604800;
 
 const find = async (id: string) => (await getCachedAnimals()).cats.find((a) => a.id === id);
 

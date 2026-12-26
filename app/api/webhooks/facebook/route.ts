@@ -1,3 +1,4 @@
+import { refreshBlogCache } from "@/lib/revalidate-blog";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { NextResponse } from "next/server";
 
@@ -44,6 +45,7 @@ export async function POST(req: Request) {
                 facebook_post_id: postId,
                 gepubliceerd_op: new Date().toISOString(),
               });
+              refreshBlogCache();
             }
           }
         }

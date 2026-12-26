@@ -1,3 +1,4 @@
+import { refreshBlogCache } from "@/lib/revalidate-blog";
 import { NextRequest, NextResponse } from "next/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { callClaude } from "@/lib/ai/claude-client";
@@ -148,6 +149,7 @@ Schrijf in het Nederlands. Warm, persoonlijk, geen clichés.`;
       { status: 500 }
     );
   }
+  refreshBlogCache();
 
   const postId = (post as { id: string })?.id;
   const newCount = postsToday + 1;
